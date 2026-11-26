@@ -10,7 +10,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from fastapi import Depends, FastAPI, HTTPException, Request, WebSocket, WebSocketDisconnect, status
-from fastapi.responses import HTMLResponse, JSONResponse, StreamingResponse
+from fastapi.responses import HTMLResponse, JSONResponse, Response, StreamingResponse
 from fastapi.security import HTTPBasic, HTTPBasicCredentials
 
 from app.clock import market_open, now_ist
@@ -35,7 +35,9 @@ def build_app(engine: Engine, password: str) -> FastAPI:
 
     @app.get("/health")
     async def health():
-        return {"ok": True, "status": engine.status, "mode": engine.mode}
+        # sme_asof: research date of the SME file the bot is showing (lets the daily research task confirm the bot picked it up)
+        return {"ok": True, "status": engine.status, "mode": engine.mode,
+                "sme_asof": engine.sme.snapshot()["asOf"] if engine.s.sme_enabled else None}
 
     @app.get("/", response_class=HTMLResponse, dependencies=[Depends(auth)])
     async def index():
@@ -101,6 +103,28 @@ def build_app(engine: Engine, password: str) -> FastAPI:
         if not q:
             raise HTTPException(400, "empty question")
         return {"answer": await engine.world.ask(q)}
+
+    @app.get("/api/sme", dependencies=[Depends(auth)])
+    async def sme():
+        return JSONResponse(engine.sme.snapshot())
+
+    @app.post("/api/sme/refresh", dependencies=[Depends(auth), Depends(same_origin)])
+    async def sme_refresh():
+        if engine.sme.running:
+            return {"msg": "Already checking for a new research file."}
+        if time.time() - engine.sme.checked_at < 60:
+            return {"msg": "Checked less than a minute ago — try again shortly."}
+        r = await engine.sme.refresh()
+        return {"msg": {"updated": "New research file loaded.", "no change": "No newer research file yet."}.get(r, r)}
+
+    SME_FILES = {"smebrain.js": "application/javascript; charset=utf-8", "sme.js": "application/javascript; charset=utf-8"}
+
+    @app.get("/sme/{name}", dependencies=[Depends(auth)])
+    async def sme_file(name: str):
+        if name not in SME_FILES:
+            raise HTTPException(404, "not found")
+        return Response((STATIC / "sme" / name).read_text(encoding="utf-8"), media_type=SME_FILES[name],
+                        headers={"Cache-Control": "no-cache"})
 
     @app.get("/api/test-report", dependencies=[Depends(auth)])
     async def test_report():

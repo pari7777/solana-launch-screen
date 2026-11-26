@@ -66,6 +66,11 @@ class Settings(BaseSettings):
     # World Market Brain (dashboard Deep Dive tab): world prices, news & sentiment, 24 h odds, self-grading. Display only.
     world_enabled: bool = True
     world_every_min: int = 60
+    # SME IPO Radar (dashboard SME tab): daily research file written by a scheduled Claude task to the sme-data branch,
+    # checked every sme_every_min minutes. Display only — the bot never applies for or trades SME IPOs.
+    sme_enabled: bool = True
+    sme_every_min: int = 15
+    sme_data_url: str = "https://raw.githubusercontent.com/pari7777/solana-launch-screen/sme-data/sme/sme_ipo_research.json"
     brain_min_samples: int = 300                # lessons needed before the first model
     brain_min_auc: float = 0.55                 # adopt a model only if it beats chance on unseen recent days
     brain_min_prob: float = 0.30                # skip signals whose win chance is below this (once a model is adopted)

@@ -27,6 +27,7 @@ one central risk manager can veto anything, and Claude reviews trades as an advi
 | Profit booking | Trailing from 1R, partial at 1.5R, stop only tightens, intraday square-off 15:12 | `app/execution/oms.py` |
 | Backtest | Same strategy code on 1-min history, next-bar fills, costs, walk-forward | `app/backtest/engine.py`, `scripts/backtest.py` |
 | Dashboard | Equity, gross → charges → net, positions, signals, regime, risk use, latency, Claude, buttons, CSV/Excel reports | `app/static/dashboard.html` |
+| SME IPO Radar tab | Display only. A scheduled Claude task researches NSE/BSE SME IPOs each trading day after the close and writes `sme/sme_ipo_research.json` to the `sme-data` branch (data commits never touch `main`, so they never rebuild the bot). The bot checks that file every 15 min (`SME_DATA_URL`, `SME_EVERY_MIN`), keeps the last good copy, and the SME Brain (`smebrain.js`) runs in the browser on it. Helper for the task: `scripts/sme_research_tool.py` | `app/ai/sme.py`, `app/static/sme/` |
 
 ## Going live — every gate must pass
 

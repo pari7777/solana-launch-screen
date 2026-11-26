@@ -24,7 +24,7 @@ th{color:var(--mut);font-weight:550;font-size:12px}.tw{overflow-x:auto}td.wrap{w
 .banner{padding:10px 14px;border-radius:10px;border:1px solid var(--a);color:var(--a);background:transparent}
 .ev{font-family:ui-monospace,Menlo,monospace;font-size:12px;max-height:260px;overflow:auto}
 a{color:var(--b)}
-.tabs{display:flex;gap:6px;margin-top:8px}.tabs button[aria-selected=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.tabs button[aria-selected=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
 .dd .hl{font-size:22px;font-weight:650;line-height:1.2;margin:0}
 .dd .board{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}
 .dd .cell{text-align:left;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);width:100%;display:block}
@@ -50,10 +50,22 @@ a{color:var(--b)}
 .dd .k3{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));margin-bottom:12px}
 .dd .k3>div{background:var(--bg);border-radius:8px;padding:10px 12px}.dd .k3 b{display:block;font-size:20px;font-variant-numeric:tabular-nums}
 .dd .cue{border-left:4px solid var(--a);padding:8px 12px;border-radius:6px;background:var(--bg)}
+.sme th.n,.sme td.n{text-align:right}.sme td.why{min-width:440px}.sme tr[data-sipo]{cursor:pointer}.sme tr[data-sipo]:hover td{background:var(--bg)}
+.sme .vp{display:inline-block;padding:1px 8px;border-radius:99px;border:1px solid currentColor;font-size:12px;font-weight:600;white-space:nowrap}.sme .vp.g{color:var(--g)}.sme .vp.r{color:var(--r)}.sme .vp.a{color:var(--a)}
+.sme .sb{display:inline-block;min-width:30px;text-align:center;padding:1px 4px;border-radius:4px;font-weight:600}.sme .sb.hi{background:color-mix(in srgb,var(--g) 20%,transparent)}.sme .sb.mid{background:color-mix(in srgb,var(--a) 20%,transparent)}.sme .sb.lo{background:color-mix(in srgb,var(--r) 20%,transparent)}
+.sme .card.in{background:var(--bg);margin-top:12px}.sme h3{font-size:14px;margin:0 0 6px}.sme .big{font-size:20px;font-weight:650;line-height:1.2}.sme .txt{max-width:80ch;line-height:1.5;margin:4px 0 0}
+.sme ol,.sme ul.l{margin:0;padding-left:1.2em;display:grid;gap:4px}.sme ul.flag li::marker{color:var(--r)}
+.sme .facts{display:grid;gap:8px 14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}.sme .facts div{min-width:0}.sme .facts .k{display:block;font-size:12px;color:var(--mut)}.sme .facts .v{overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.sme .g3{display:grid;gap:0 12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.sme .scen{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}.sme .scen>div{border:1px solid var(--line);border-top:3px solid var(--line);border-radius:8px;padding:10px;background:var(--card)}.sme .scen .bull{border-top-color:var(--g)}.sme .scen .base{border-top-color:var(--a)}.sme .scen .bear{border-top-color:var(--r)}
+.sme .sch{position:relative}.sme .sch svg{display:block;width:100%;height:auto;overflow:visible}.sme .sch text{fill:var(--mut);font-size:11px}
+.sme .tip{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:4px 8px;font-size:12px;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.15);z-index:3}
+.sme .lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--mut);margin:4px 0 6px}.sme .lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.sme .pick button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}.sme #sDeep{scroll-margin-top:120px}.sme details summary{cursor:pointer}
 [hidden]{display:none!important}
 </style></head><body>
 <header><div><h1>Angel Quant AI</h1><div class="sm mut" id="sub">connecting…</div>
-<div class="tabs" role="tablist"><button role="tab" id="tb-bot" aria-selected="true" onclick="tab('bot')">Bot</button><button role="tab" id="tb-deep" aria-selected="false" onclick="tab('deep')">Deep Dive · world brain</button></div></div>
+<div class="tabs" role="tablist"><button role="tab" id="tb-bot" aria-selected="true" onclick="tab('bot')">Bot</button><button role="tab" id="tb-deep" aria-selected="false" onclick="tab('deep')">Deep Dive · world brain</button><button role="tab" id="tb-sme" aria-selected="false" onclick="tab('sme')">SME IPO Radar</button></div></div>
 <div class="btns" id="botbtns">
 <button onclick="ctl('start')">Start bot</button><button onclick="ctl('pause')">Pause new entries</button>
 <button onclick="ctl('resume')">Resume bot</button><button onclick="ctl('disable_all')">Disable all strategies</button>
@@ -106,6 +118,7 @@ document.getElementById('bcopy').onclick=async()=>{try{await navigator.clipboard
 <form class="btns" id="dAsk" style="margin-top:8px"><input id="dIn" placeholder="Your question about this scan" aria-label="Question"><button>Ask</button></form><div class="ans" id="dAns">Answers appear here.</div></div>
 <div class="card"><h2>Scan log</h2><div class="ev" id="dLog"></div><div class="sm mut" style="margin-top:8px">Prices: Yahoo Finance daily data · Fear &amp; Greed: alternative.me · Headlines: Google News. Odds are statistical estimates, display only — the bot does not trade on them. Not investment advice.</div></div>
 </div>
+<div class="wrap dd sme" id="tab-sme" hidden><div class="card sm mut">loading the SME IPO radar…</div></div>
 <script>
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -158,8 +171,13 @@ $('tc').innerHTML=`<div class="s">Day ${t.day} of ${t.days} · ${t.start} → ${
 tcard();
 /* ───────── Deep Dive (world brain) ───────── */
 let DW=null,dOpen=null,dF='All',dT=null;
-function tab(t){const deep=t==='deep';$('tab-bot').hidden=deep;$('tab-deep').hidden=!deep;$('botbtns').hidden=deep;
- $('tb-bot').setAttribute('aria-selected',!deep);$('tb-deep').setAttribute('aria-selected',deep);history.replaceState(null,'',deep?'#deep':'#');if(deep)dLoad();}
+function tab(t){const T=['bot','deep','sme'];if(!T.includes(t))t='bot';T.forEach(x=>{$('tab-'+x).hidden=x!==t;$('tb-'+x).setAttribute('aria-selected',x===t)});$('botbtns').hidden=t!=='bot';
+ history.replaceState(null,'',t==='bot'?'#':'#'+t);if(t==='deep')dLoad();if(t==='sme')sLoad();}
+/* ───────── SME IPO Radar (scripts load on first open) ───────── */
+let sP=null;
+function sScript(src){return new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=()=>no(new Error(src));document.head.appendChild(s)})}
+function sLoad(){if(!sP)sP=sScript('/sme/smebrain.js').then(()=>sScript('/sme/sme.js'));
+ sP.then(()=>window.SME.open()).catch(()=>{sP=null;$('tab-sme').innerHTML='<div class="card mut">The SME radar could not load — reload the page to try again.</div>'})}
 async function dLoad(){clearTimeout(dT);try{const r=await fetch('/api/world');if(r.ok){DW=await r.json();dRender();}}catch(e){$('dStat').textContent='world brain not reachable — retrying'}
  if(!$('tab-deep').hidden)dT=setTimeout(dLoad,60000)}
 const pc=(v,d=2)=>v==null?'—':(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(d)+'%';
@@ -245,7 +263,7 @@ $('dScan').onclick=async()=>{const r=await fetch('/api/world/scan',{method:'POST
 async function dAsk(q){$('dAns').textContent='Thinking…';try{const r=await fetch('/api/world/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q})});$('dAns').textContent=r.ok?(await r.json()).answer:'Could not ask right now.'}catch(e){$('dAns').textContent='Could not ask right now.'}}
 $('dQ').addEventListener('click',e=>{const q=e.target.dataset.q;if(q)dAsk(q)});
 $('dAsk').addEventListener('submit',e=>{e.preventDefault();const v=$('dIn').value.trim();if(v)dAsk(v)});
-if(location.hash==='#deep')tab('deep');
+if(location.hash==='#deep'||location.hash==='#sme')tab(location.hash.slice(1));
 async function poll(){try{const r=await fetch('/api/state');if(r.ok)render(await r.json());}catch(e){$('sub').textContent='connection lost — retrying'}setTimeout(poll,1000)}
 poll();
 </script></body></html>

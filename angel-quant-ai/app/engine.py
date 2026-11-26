@@ -75,6 +75,8 @@ class Engine:
         self.brain = TradeBrain(self)                     # self-learning ML scorer: learns from every signal's real outcome
         from app.ai.world import WorldBrain
         self.world = WorldBrain(self)                     # world markets deep dive: hourly odds + self-grading (display only)
+        from app.ai.sme import SmeRadar
+        self.sme = SmeRadar(self)                         # SME IPO radar tab: daily research file + SME Brain (display only)
         from app.market.momentum import Momentum
         self.momentum = Momentum()                        # research rule: 20-day momentum rank of every universe stock
         self.running = True
@@ -278,6 +280,8 @@ class Engine:
         asyncio.create_task(self._persist_loop())
         if self.s.world_enabled:
             asyncio.create_task(self.world.loop())        # world deep dive needs no broker login
+        if self.s.sme_enabled:
+            asyncio.create_task(self.sme.loop())          # SME IPO radar needs no broker login either
         self.event("start", f"engine starting in {self.mode.upper()} mode; live blockers: {self.s.live_blockers() or 'none'}")
         if not self.s.has_angel_credentials:
             self.status = "waiting for Angel One credentials (set ANGEL_API_KEY, ANGEL_CLIENT_CODE, ANGEL_MPIN, ANGEL_TOTP_SECRET)"
