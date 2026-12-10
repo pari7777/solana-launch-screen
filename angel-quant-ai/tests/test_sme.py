@@ -126,7 +126,7 @@ def test_api_routes(settings, monkeypatch):
     assert c.post("/api/sme/refresh", auth=("any", "pw123")).json()["msg"].startswith("Checked less than a minute ago")
     assert c.get("/api/sme", auth=("any", "pw123")).json()["asOf"] == "2026-11-27"
     html = c.get("/", auth=("any", "pw123")).text
-    assert 'id="tb-sme"' in html and 'id="tab-sme"' in html and "sLoad()" in html
+    assert 'id="tab-sme"' in html and "smeLoad()" in html
 
 
 @pytest.mark.skipif(shutil.which("node") is None, reason="node not installed")

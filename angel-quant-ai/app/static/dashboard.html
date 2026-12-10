@@ -61,7 +61,7 @@ a{color:var(--b)}
 .sme .sch{position:relative}.sme .sch svg{display:block;width:100%;height:auto;overflow:visible}.sme .sch text{fill:var(--mut);font-size:11px}
 .sme .tip{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:4px 8px;font-size:12px;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.15);z-index:3}
 .sme .lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--mut);margin:4px 0 6px}.sme .lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
-.sme .pick button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}.sme #sDeep{scroll-margin-top:120px}.sme details summary{cursor:pointer}
+.sme .pick button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}.sme #smeDeep{scroll-margin-top:120px}.sme details summary{cursor:pointer}
 [hidden]{display:none!important}
 </style></head><body>
 <header><div><h1>Angel Quant AI</h1><div class="sm mut" id="sub">connecting…</div>
@@ -172,12 +172,12 @@ tcard();
 /* ───────── Deep Dive (world brain) ───────── */
 let DW=null,dOpen=null,dF='All',dT=null;
 function tab(t){const T=['bot','deep','sme'];if(!T.includes(t))t='bot';T.forEach(x=>{$('tab-'+x).hidden=x!==t;$('tb-'+x).setAttribute('aria-selected',x===t)});$('botbtns').hidden=t!=='bot';
- history.replaceState(null,'',t==='bot'?'#':'#'+t);if(t==='deep')dLoad();if(t==='sme')sLoad();}
+ history.replaceState(null,'',t==='bot'?'#':'#'+t);if(t==='deep')dLoad();if(t==='sme')smeLoad();}
 /* ───────── SME IPO Radar (scripts load on first open) ───────── */
-let sP=null;
-function sScript(src){return new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=()=>no(new Error(src));document.head.appendChild(s)})}
-function sLoad(){if(!sP)sP=sScript('/sme/smebrain.js').then(()=>sScript('/sme/sme.js'));
- sP.then(()=>window.SME.open()).catch(()=>{sP=null;$('tab-sme').innerHTML='<div class="card mut">The SME radar could not load — reload the page to try again.</div>'})}
+let smeP=null;
+function smeScript(src){return new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=()=>no(new Error(src));document.head.appendChild(s)})}
+function smeLoad(){if(!smeP)smeP=smeScript('/sme/smebrain.js').then(()=>smeScript('/sme/sme.js'));
+ smeP.then(()=>window.SME.open()).catch(()=>{smeP=null;$('tab-sme').innerHTML='<div class="card mut">The SME radar could not load — reload the page to try again.</div>'})}
 async function dLoad(){clearTimeout(dT);try{const r=await fetch('/api/world');if(r.ok){DW=await r.json();dRender();}}catch(e){$('dStat').textContent='world brain not reachable — retrying'}
  if(!$('tab-deep').hidden)dT=setTimeout(dLoad,60000)}
 const pc=(v,d=2)=>v==null?'—':(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(d)+'%';
