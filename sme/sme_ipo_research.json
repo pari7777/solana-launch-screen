@@ -1,52 +1,10 @@
 {
 "ipos": [
 {
-"ipo": "shree",
-"name": "Shree Siddhivinayak Greentech Industries",
-"exchange": "NSE SME",
-"status": "Open",
-"open": "2026-11-25",
-"close": "2026-11-27",
-"allotment": "2026-11-30",
-"listing": "2026-12-02",
-"priceLow": 130,
-"priceHigh": 142,
-"lot": 1000,
-"minRetail": 284000,
-"issueCr": 93.66,
-"freshCr": 93.66,
-"ofsCr": 0,
-"leadManager": "Erudore Capital Pvt Ltd",
-"marketMaker": "Not found (3,30,000 shares reserved)",
-"registrar": "MAS Services Ltd",
-"gmp": 20,
-"gmpAlt": "₹20 on both investorgain and ipomarket",
-"subTotal": 0.4,
-"subAsOf": "Day 1, 25 Nov 16:24 IST",
-"mcapCr": 267.61,
-"pePost": 23.1,
-"pePeer": "14–18x",
-"debtEquity": 3.59,
-"roe": 53.24,
-"roce": 19.76,
-"promoterPre": 100,
-"promoterPost": 65,
-"sector": "Jaggery & sugarcane processing",
-"verdict": "AVOID",
-"fundamentals": 4,
-"valuation": 4,
-"management": 4,
-"growth": 6,
-"sentiment": 4,
-"manipulationRisk": 3,
-"gmpPct": 14.08,
-"sharesCr": 1.8846
-},
-{
 "ipo": "airpro",
 "name": "Airpro Technology India",
 "exchange": "NSE SME",
-"status": "Opens 27 Nov",
+"status": "Listed 4 Dec",
 "open": "2026-11-27",
 "close": "2026-12-01",
 "allotment": "2026-12-02",
@@ -61,10 +19,10 @@
 "leadManager": "Horizon Management Pvt Ltd",
 "marketMaker": "Choice Equity Broking (per ipoplatform)",
 "registrar": "MUFG Intime India",
-"gmp": 4,
-"gmpAlt": "₹4 investorgain vs ₹0 ipomarket",
-"subTotal": null,
-"subAsOf": "Not open yet",
+"gmp": 0,
+"gmpAlt": "₹0 final (investorgain GMP tracker); ipogyani also ₹0",
+"subTotal": 1.9,
+"subAsOf": "Final, 1 Dec",
 "mcapCr": 123.77,
 "pePost": 20.36,
 "pePeer": "14–22x (SME peers)",
@@ -81,14 +39,14 @@
 "growth": 6,
 "sentiment": 3,
 "manipulationRisk": 4,
-"gmpPct": 4.04,
+"gmpPct": 0.0,
 "sharesCr": 1.2502
 },
 {
 "ipo": "ajpack",
 "name": "A J Packaging",
 "exchange": "NSE SME",
-"status": "Opens 1 Dec",
+"status": "Listed 8 Dec",
 "open": "2026-12-01",
 "close": "2026-12-03",
 "allotment": "2026-12-04",
@@ -103,10 +61,10 @@
 "leadManager": "D & A Financial Services Pvt Ltd",
 "marketMaker": "R. K. Stockholding (P) Ltd",
 "registrar": "MUFG Intime India",
-"gmp": 24,
-"gmpAlt": "₹24 investorgain vs ₹18 ipomarket",
-"subTotal": null,
-"subAsOf": "Not open yet (anchor book 30 Nov)",
+"gmp": 13,
+"gmpAlt": "Final ₹13 investorgain (7 Dec and 8 Dec 9:41 AM); peak ₹26 on 30 Nov–1 Dec",
+"subTotal": 28.71,
+"subAsOf": "Final, 3 Dec",
 "mcapCr": 189.09,
 "pePost": 23.9,
 "pePeer": "6.6x–70x (Rajeshwari 6.6, Shetron 26.1, Kaira 69.8)",
@@ -123,93 +81,515 @@
 "growth": 6,
 "sentiment": 5,
 "manipulationRisk": 4,
-"gmpPct": 13.33,
+"gmpPct": 7.22,
 "sharesCr": 1.0505
 },
 {
-"ipo": "watrana",
-"name": "Watrana Rentals",
+"ipo": "aditya",
+"name": "Aditya Creative Ornaments",
 "exchange": "NSE SME",
-"status": "Closed · lists 27 Nov",
-"open": "2026-11-19",
-"close": "2026-11-23",
-"allotment": "2026-11-25",
-"listing": "2026-11-27",
-"priceLow": 232,
-"priceHigh": 245,
-"lot": 600,
-"minRetail": 294000,
-"issueCr": 120.1,
-"freshCr": 120.1,
-"ofsCr": 0,
-"leadManager": "Oneview Corporate Advisors (ex-Guiness)",
-"marketMaker": "Basan Equity Broking Ltd",
-"registrar": "Maashitla Securities",
-"gmp": 20,
-"gmpAlt": "₹20 at 9:02 PM 25 Nov (investorgain), down from ₹41 that morning and ₹67 peak",
-"subTotal": 150.48,
-"subAsOf": "Final, 23 Nov",
-"mcapCr": 400.34,
-"pePost": 13.73,
-"pePeer": "12–19x",
-"debtEquity": 1.92,
-"roe": 41.08,
-"roce": 19.06,
-"promoterPre": 100,
-"promoterPost": 70,
-"sector": "Forklift & aerial platform rental",
+"status": "Open",
+"open": "2026-12-09",
+"close": "2026-12-11",
+"allotment": "2026-12-14",
+"listing": "2026-12-16",
+"priceLow": 101,
+"priceHigh": 106,
+"lot": 1200,
+"issueCr": 55.08,
+"freshCr": 55.08,
+"ofsCr": 0.0,
+"leadManager": "SVK Finvalue Advisors Pvt Ltd",
+"marketMaker": "SKSE Securities Ltd",
+"registrar": "Integrated Registry Management Services Pvt Ltd",
+"gmp": 2,
+"gmpAlt": "₹2 investorgain vs ₹2 ipomarket vs ₹2 stockezee",
+"subTotal": 0.7,
+"subAsOf": "Day 2, 10 Dec 5:55 PM IST",
+"sharesCr": 1.7976,
+"mcapCr": 190.55,
+"pePost": 15.05,
+"pePeer": "10.3x–46.4x (Shanti Gold 10.3, RBZ 11.7, Khazanchi 19.6, Utssav CZ 24.3, Advit 29.8, Sky Gold 46.4)",
+"debtEquity": 1.07,
+"roe": 41.89,
+"roce": 28.81,
+"promoterPre": 97.41,
+"promoterPost": 69.26,
+"sector": "Lightweight gold jewellery (B2B)",
 "verdict": "NEUTRAL",
-"fundamentals": 6,
-"valuation": 7,
+"fundamentals": 5,
+"valuation": 6,
+"management": 4,
+"growth": 7,
+"sentiment": 4,
+"manipulationRisk": 4,
+"gmpPct": 1.89,
+"minRetail": 254400
+},
+{
+"ipo": "alps",
+"name": "Alps Digital Devices",
+"exchange": "NSE SME",
+"status": "Opens 15 Dec",
+"open": "2026-12-15",
+"close": "2026-12-17",
+"allotment": "2026-12-18",
+"listing": "2026-12-22",
+"priceLow": 112,
+"priceHigh": 118,
+"lot": 1200,
+"issueCr": 56.75,
+"freshCr": 56.75,
+"ofsCr": 0.0,
+"leadManager": "Hem Securities Ltd & Indcap Advisors Pvt Ltd",
+"marketMaker": "Hem Finlease Pvt Ltd",
+"registrar": "Cameo Corporate Services Ltd",
+"gmp": 0,
+"gmpAlt": "₹0 investorgain vs ₹0 ipomarket (grey market only just started)",
+"subTotal": null,
+"subAsOf": "Not open yet (anchor book 14 Dec)",
+"sharesCr": 1.78096,
+"mcapCr": 210.15,
+"pePost": 12.71,
+"pePeer": "HP Telecom India 33.4x (only RHP peer); Chanakya cites Wiscon 15.7x and Nanta Tech 17.0x issue P/Es",
+"debtEquity": 1.17,
+"roe": 45.73,
+"roce": 31.11,
+"promoterPre": 100.0,
+"promoterPost": 72.99,
+"sector": "Smartphone & digital device distribution (Kerala/TN)",
+"verdict": "NEUTRAL",
+"fundamentals": 5,
+"valuation": 6,
 "management": 5,
+"growth": 7,
+"sentiment": 3,
+"manipulationRisk": 5,
+"gmpPct": 0.0,
+"minRetail": 283200
+},
+{
+"ipo": "balajeetapes",
+"name": "Shree Balajee Tapes & Packaging",
+"exchange": "NSE SME",
+"status": "Closed · lists 11 Dec",
+"open": "2026-12-04",
+"close": "2026-12-08",
+"allotment": "2026-12-09",
+"listing": "2026-12-11",
+"priceLow": 114,
+"priceHigh": 114,
+"lot": 1200,
+"issueCr": 16.54,
+"freshCr": 16.54,
+"ofsCr": 0.0,
+"leadManager": "Credora Partners Pvt Ltd",
+"marketMaker": "Mansi Share and Stock Broking Pvt Ltd",
+"registrar": "MAS Services Ltd",
+"gmp": 0,
+"gmpAlt": "₹0 investorgain (10 Dec 5:56 PM) vs ₹0 ipomarket (8 Dec)",
+"subTotal": 2.61,
+"subAsOf": "Final, 8 Dec",
+"sharesCr": 0.5473,
+"mcapCr": 62.39,
+"pePost": 22.3,
+"pePeer": "31.3x–57.8x (Srivasavi Adhesive Tapes 31.3, Sonal Adhesives 57.8); offer document cited 19.6–20.7x",
+"debtEquity": 0.38,
+"roe": 51.57,
+"roce": 42.15,
+"promoterPre": 98.37,
+"promoterPost": 72.3,
+"sector": "BOPP tapes, paper tubes & packaging",
+"verdict": "AVOID",
+"fundamentals": 4,
+"valuation": 4,
+"management": 4,
 "growth": 6,
-"sentiment": 6,
-"manipulationRisk": 6,
-"gmpPct": 8.16,
-"sharesCr": 1.634
+"sentiment": 2,
+"manipulationRisk": 3,
+"gmpPct": 0.0,
+"minRetail": 273600
+},
+{
+"ipo": "cloudint",
+"name": "Cloud Interiors",
+"exchange": "BSE SME",
+"status": "Closed · lists 14 Dec",
+"open": "2026-12-07",
+"close": "2026-12-09",
+"allotment": "2026-12-10",
+"listing": "2026-12-14",
+"priceLow": 64,
+"priceHigh": 66,
+"lot": 2000,
+"issueCr": 43.03,
+"freshCr": 36.43,
+"ofsCr": 6.6,
+"leadManager": "Axial Capital Pvt Ltd",
+"marketMaker": "Giriraj Stock Broking Pvt Ltd",
+"registrar": "Bigshare Services Pvt Ltd",
+"gmp": 0,
+"gmpAlt": "₹0 investorgain (10 Dec) vs ₹0 ipomarket (9 Dec); multibagg ₹2, ipoguru ₹3 (undated)",
+"subTotal": 21.19,
+"subAsOf": "Final, 9 Dec",
+"sharesCr": 1.82118,
+"mcapCr": 120.2,
+"pePost": 14.2,
+"pePeer": "16.0x–28.6x (Propshop Events 15.97, Eventions 18.61, Mopshop 28.57 per ipoplatform; RHP sector avg 17.91)",
+"debtEquity": 0.92,
+"roe": 39.28,
+"roce": 32.04,
+"promoterPre": 86.67,
+"promoterPost": 54.91,
+"sector": "Office interior fit-outs",
+"verdict": "AVOID",
+"fundamentals": 4,
+"valuation": 6,
+"management": 3,
+"growth": 6,
+"sentiment": 3,
+"manipulationRisk": 3,
+"gmpPct": 0.0,
+"minRetail": 264000
+},
+{
+"ipo": "dasra",
+"name": "Dasra Healthcare",
+"exchange": "NSE SME",
+"status": "Opens 15 Dec",
+"open": "2026-12-15",
+"close": "2026-12-17",
+"allotment": "2026-12-18",
+"listing": "2026-12-22",
+"priceLow": 184,
+"priceHigh": 194,
+"lot": 600,
+"issueCr": 72.75,
+"freshCr": 72.75,
+"ofsCr": 0.0,
+"leadManager": "Mark Corporate Advisors Pvt Ltd",
+"marketMaker": null,
+"registrar": "Bigshare Services Pvt Ltd",
+"gmp": 0,
+"gmpAlt": "₹0 investorgain vs ₹0 ipomarket (grey market only just started)",
+"subTotal": null,
+"subAsOf": "Not open yet",
+"sharesCr": 1.14288,
+"mcapCr": 221.72,
+"pePost": null,
+"pePeer": "Asarfi Hospital 18.8x, Sangani Hospitals 33.3x, Aashka Hospitals 69.1x (RHP peers). Dasra: 19.6x on FY25 PAT post-issue; FY26 PAT not found",
+"debtEquity": 1.16,
+"roe": 42.77,
+"roce": null,
+"promoterPre": 100.0,
+"promoterPost": 67.19,
+"sector": "Single 150-bed multispecialty hospital (Bhilwara, Rajasthan)",
+"verdict": "AVOID",
+"fundamentals": 5,
+"valuation": 5,
+"management": 4,
+"growth": 4,
+"sentiment": 2,
+"manipulationRisk": 3,
+"gmpPct": 0.0,
+"minRetail": 232800
+},
+{
+"ipo": "govindah",
+"name": "Govindah Nutrition",
+"exchange": "BSE SME",
+"status": "Opens 11 Dec",
+"open": "2026-12-11",
+"close": "2026-12-15",
+"allotment": "2026-12-16",
+"listing": "2026-12-18",
+"priceLow": 169,
+"priceHigh": 178,
+"lot": 800,
+"issueCr": 72.08,
+"freshCr": 72.08,
+"ofsCr": 0.0,
+"leadManager": "Corpwis Advisors Pvt Ltd",
+"marketMaker": "Giriraj Stock Broking",
+"registrar": "Bigshare Services",
+"gmp": 0,
+"gmpAlt": "₹0 investorgain (10 Dec 5:58 PM) vs ₹0 ipomarket (10 Dec)",
+"subTotal": null,
+"subAsOf": "Not open yet",
+"sharesCr": 1.5291,
+"mcapCr": 272.17,
+"pePost": 22.3,
+"pePeer": "21.9x–67.1x large listed dairies (Dodla 21.9, Heritage 22.7, Parag 28.5, Hatsun 67.1); SME food IPOs 9.9–12.3x",
+"debtEquity": 1.17,
+"roe": 37.58,
+"roce": null,
+"promoterPre": 88.22,
+"promoterPost": 64.85,
+"sector": "Dairy — packaged milk & milk products",
+"verdict": "AVOID",
+"fundamentals": 5,
+"valuation": 5,
+"management": 4,
+"growth": 6,
+"sentiment": 3,
+"manipulationRisk": 4,
+"gmpPct": 0.0,
+"minRetail": 284800
+},
+{
+"ipo": "metatech",
+"name": "Meta Tech Ventures",
+"exchange": "BSE SME",
+"status": "Opens 15 Dec",
+"open": "2026-12-15",
+"close": "2026-12-17",
+"allotment": "2026-12-18",
+"listing": "2026-12-22",
+"priceLow": 77,
+"priceHigh": 77,
+"lot": 1600,
+"issueCr": 16.18,
+"freshCr": 12.95,
+"ofsCr": 3.23,
+"leadManager": "Finshore Management Services Ltd",
+"marketMaker": "Anant Securities",
+"registrar": "KFin Technologies Ltd",
+"gmp": 0,
+"gmpAlt": "₹0 investorgain vs ₹0 ipomarket",
+"subTotal": null,
+"subAsOf": "Not open yet (fixed price, no anchor book)",
+"sharesCr": 0.79536,
+"mcapCr": 61.24,
+"pePost": 14.72,
+"pePeer": "Route Mobile 20.8x (Transique) / 19.3x (investorgain); Veranda Learning loss-making",
+"debtEquity": 0.0,
+"roe": 38.34,
+"roce": 53.26,
+"promoterPre": 89.68,
+"promoterPost": 65.45,
+"sector": "EdTech + SaaS business messaging (WhatsApp/RCS)",
+"verdict": "AVOID",
+"fundamentals": 5,
+"valuation": 5,
+"management": 4,
+"growth": 6,
+"sentiment": 2,
+"manipulationRisk": 3,
+"gmpPct": 0.0,
+"minRetail": 246400
+},
+{
+"ipo": "motheragri",
+"name": "Mother Agri Food",
+"exchange": "BSE SME",
+"status": "Closed · lists 15 Dec",
+"open": "2026-12-08",
+"close": "2026-12-10",
+"allotment": "2026-12-11",
+"listing": "2026-12-15",
+"priceLow": 40,
+"priceHigh": 42,
+"lot": 3000,
+"issueCr": 26.57,
+"freshCr": 26.57,
+"ofsCr": 0.0,
+"leadManager": "Finshore Management Services Ltd",
+"marketMaker": "Bullpulse Marketedge Pvt Ltd",
+"registrar": "Purva Sharegistry (India) Pvt Ltd",
+"gmp": 0,
+"gmpAlt": "₹0 investorgain vs ₹0 stockezee vs ₹0 ipowatch",
+"subTotal": 3.79,
+"subAsOf": "Day 3, 10 Dec 5:54 PM IST (final not yet out)",
+"sharesCr": 2.1055,
+"mcapCr": 88.43,
+"pePost": 12.44,
+"pePeer": "12.3x–25.9x (Green Asia 12.3, Papadmalji Agro 13.0, Shree Siddhivinayak 25.9); ipoplatform sector avg 17.3x",
+"debtEquity": 0.68,
+"roe": 30.19,
+"roce": 46.02,
+"promoterPre": 100.0,
+"promoterPost": 69.95,
+"sector": "Agro-commodity processing (B2B)",
+"verdict": "NEUTRAL",
+"fundamentals": 4,
+"valuation": 6,
+"management": 4,
+"growth": 5,
+"sentiment": 3,
+"manipulationRisk": 4,
+"gmpPct": 0.0,
+"minRetail": 252000
+},
+{
+"ipo": "shreyas",
+"name": "Shreyas Fabtech",
+"exchange": "NSE SME",
+"status": "Closed · lists 14 Dec",
+"open": "2026-12-07",
+"close": "2026-12-09",
+"allotment": "2026-12-10",
+"listing": "2026-12-14",
+"priceLow": 66,
+"priceHigh": 70,
+"lot": 2000,
+"issueCr": 40.4,
+"freshCr": 40.4,
+"ofsCr": 0,
+"leadManager": "Gretex Corporate Services Ltd",
+"marketMaker": "Rikhav Securities Ltd",
+"registrar": "MUFG Intime India",
+"gmp": 3,
+"gmpAlt": "₹3 investorgain vs ₹3 ipomarket (10 Dec)",
+"subTotal": 7.76,
+"subAsOf": "Final, 9 Dec",
+"sharesCr": 2.0614953,
+"mcapCr": 144.3,
+"pePost": 11.0,
+"pePeer": "24.8x (Sambhv Steel Tubes, only RHP peer); ipoplatform: Metalic Technoforge 14.9x, Krupalu Metals 19.7x, Narmadesh Brass 19.9x",
+"debtEquity": 0.4,
+"roe": 40.6,
+"roce": 37.02,
+"promoterPre": 99.93,
+"promoterPost": 71.97,
+"sector": "Galvanised steel fabrication (telecom)",
+"verdict": "NEUTRAL",
+"fundamentals": 5,
+"valuation": 6,
+"management": 4,
+"growth": 4,
+"sentiment": 4,
+"manipulationRisk": 4,
+"gmpPct": 4.29,
+"minRetail": 280000
+},
+{
+"ipo": "sobo",
+"name": "Sobo Films Holding",
+"exchange": "BSE SME",
+"status": "Open",
+"open": "2026-12-09",
+"close": "2026-12-11",
+"allotment": "2026-12-14",
+"listing": "2026-12-16",
+"priceLow": 81,
+"priceHigh": 81,
+"lot": 1600,
+"issueCr": 27.8,
+"freshCr": 27.8,
+"ofsCr": 0.0,
+"leadManager": "Comfort Securities Ltd",
+"marketMaker": "Comfort Securities Ltd",
+"registrar": "Bigshare Services Pvt Ltd",
+"gmp": 12,
+"gmpAlt": "₹12 investorgain (10 Dec 6 PM) vs ₹7 ipomarket (10 Dec 9 AM) vs ₹7 ipoguru (9 Dec)",
+"subTotal": 0.24,
+"subAsOf": "Day 2, 10 Dec 5:06 PM IST",
+"sharesCr": 1.1442,
+"mcapCr": 92.68,
+"pePost": 46.34,
+"pePeer": "7.8x–10.2x (Baweja Studios 7.8, Picturepost Studios 10.2); Sunshine Pictures issue P/E 23.7x",
+"debtEquity": 0.65,
+"roe": 10.36,
+"roce": 10.1,
+"promoterPre": 100.0,
+"promoterPost": 70.01,
+"sector": "TV/OTT content production",
+"verdict": "AVOID",
+"fundamentals": 3,
+"valuation": 3,
+"management": 4,
+"growth": 4,
+"sentiment": 4,
+"manipulationRisk": 4,
+"gmpPct": 14.81,
+"minRetail": 259200
+},
+{
+"ipo": "vishwas",
+"name": "Vishwas Refoils & Consumer",
+"exchange": "BSE SME",
+"status": "Listed 10 Dec",
+"open": "2026-12-03",
+"close": "2026-12-07",
+"allotment": "2026-12-08",
+"listing": "2026-12-10",
+"priceLow": 85,
+"priceHigh": 90,
+"lot": 1600,
+"issueCr": 25.78,
+"freshCr": 25.78,
+"ofsCr": 0.0,
+"leadManager": "Cumulative Capital Pvt Ltd",
+"marketMaker": "Market-Hub Stock Broking",
+"registrar": "MUFG Intime India",
+"gmp": 2.5,
+"gmpAlt": "₹2.5 investorgain (9 Dec night & 10 Dec 9:37 AM) vs ₹1 ipomarket; listed at ₹96 (+6.7%)",
+"subTotal": 9.65,
+"subAsOf": "Final, 7 Dec",
+"sharesCr": 0.9549,
+"mcapCr": 85.94,
+"pePost": 17.0,
+"pePeer": "12.4x–23x (Kriti Nutrients 12.4, M K Proteins 23)",
+"debtEquity": 0.72,
+"roe": 45.91,
+"roce": 33.86,
+"promoterPre": 84.34,
+"promoterPost": 59.04,
+"sector": "Edible oil processing & packing",
+"verdict": "NEUTRAL",
+"fundamentals": 4,
+"valuation": 5,
+"management": 4,
+"growth": 5,
+"sentiment": 5,
+"manipulationRisk": 4,
+"gmpPct": 2.78,
+"minRetail": 288000
+},
+{
+"ipo": "yogiraj",
+"name": "Yogiraj Powertech",
+"exchange": "NSE SME",
+"status": "Closed · lists 14 Dec",
+"open": "2026-12-07",
+"close": "2026-12-09",
+"allotment": "2026-12-10",
+"listing": "2026-12-14",
+"priceLow": 81,
+"priceHigh": 81,
+"lot": 1600,
+"issueCr": 52.73,
+"freshCr": 52.73,
+"ofsCr": 0,
+"leadManager": "Finshore Management Services Ltd",
+"marketMaker": "Giriraj Stock Broking Pvt Ltd",
+"registrar": "Integrated Registry Management Services",
+"gmp": 1,
+"gmpAlt": "₹1 investorgain (10 Dec) vs ₹15 ipomarket (8 Dec, older); ipoguru ₹4 (undated)",
+"subTotal": 1.75,
+"subAsOf": "Final, 9 Dec",
+"sharesCr": 2.20699,
+"mcapCr": 178.77,
+"pePost": 15.7,
+"pePeer": "9.9x–44.0x (Lakshya Powertech 9.94, Parth Electricals 44.02; RHP says not strictly comparable)",
+"debtEquity": 1.21,
+"roe": 27.13,
+"roce": 48.09,
+"promoterPre": 99.96,
+"promoterPost": 70.48,
+"sector": "Power & electrical EPC (govt tenders)",
+"verdict": "AVOID",
+"fundamentals": 4,
+"valuation": 6,
+"management": 4,
+"growth": 5,
+"sentiment": 2,
+"manipulationRisk": 4,
+"gmpPct": 1.23,
+"minRetail": 259200
 }
 ],
 "financials": [
-{
-"ipo": "shree",
-"period": "FY24",
-"revenueCr": 36.28,
-"ebitdaCr": 8.61,
-"patCr": 3.08,
-"netWorthCr": 12.98,
-"borrowingsCr": 76.45,
-"cfoCr": -17.79
-},
-{
-"ipo": "shree",
-"period": "FY25",
-"revenueCr": 58.57,
-"ebitdaCr": 14.54,
-"patCr": 5.5,
-"netWorthCr": 18.48,
-"borrowingsCr": 72.76,
-"cfoCr": 13.24
-},
-{
-"ipo": "shree",
-"period": "FY26",
-"revenueCr": 75.27,
-"ebitdaCr": 20.46,
-"patCr": 11.59,
-"netWorthCr": 25.07,
-"borrowingsCr": 89.95,
-"cfoCr": 5.04
-},
-{
-"ipo": "shree",
-"period": "4M Jul-26",
-"revenueCr": 35.01,
-"ebitdaCr": 4.68,
-"patCr": 3.45,
-"netWorthCr": 28.52,
-"borrowingsCr": 74.72,
-"cfoCr": 16.72
-},
 {
 "ipo": "airpro",
 "period": "FY24",
@@ -291,82 +671,477 @@
 "cfoCr": 2.23
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
 "period": "FY24",
-"revenueCr": 130.12,
-"ebitdaCr": 37.98,
-"patCr": 18.05,
-"netWorthCr": 31.96,
-"borrowingsCr": 93.12,
-"cfoCr": 31.01
+"revenueCr": 58.0,
+"ebitdaCr": 4.68,
+"patCr": 2.53,
+"netWorthCr": 5.41,
+"borrowingsCr": 3.27,
+"cfoCr": null
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
 "period": "FY25",
-"revenueCr": 179.48,
-"ebitdaCr": 51.77,
-"patCr": 24.43,
-"netWorthCr": 56.39,
-"borrowingsCr": 110.54,
-"cfoCr": null
+"revenueCr": 70.57,
+"ebitdaCr": 11.47,
+"patCr": 8.0,
+"netWorthCr": 17.57,
+"borrowingsCr": 13.07,
+"cfoCr": -3.92
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
 "period": "FY26",
-"revenueCr": 211.36,
-"ebitdaCr": 65.01,
-"patCr": 29.16,
-"netWorthCr": 85.55,
-"borrowingsCr": 164.08,
+"revenueCr": 156.61,
+"ebitdaCr": 18.26,
+"patCr": 12.66,
+"netWorthCr": 30.23,
+"borrowingsCr": 32.3,
+"cfoCr": -17.63
+},
+{
+"ipo": "aditya",
+"period": "H1 Sep-26",
+"revenueCr": 101.8,
+"ebitdaCr": 13.2,
+"patCr": 8.61,
+"netWorthCr": 38.84,
+"borrowingsCr": 37.37,
 "cfoCr": null
 },
 {
-"ipo": "watrana",
-"period": "Q1 Jun-26",
-"revenueCr": 53.46,
-"ebitdaCr": 18.13,
-"patCr": 7.68,
-"netWorthCr": 93.24,
-"borrowingsCr": 164.72,
+"ipo": "alps",
+"period": "FY24",
+"revenueCr": 587.05,
+"ebitdaCr": 10.25,
+"patCr": 6.59,
+"netWorthCr": 10.87,
+"borrowingsCr": 15.87,
+"cfoCr": -9.23
+},
+{
+"ipo": "alps",
+"period": "FY25",
+"revenueCr": 684.76,
+"ebitdaCr": 12.95,
+"patCr": 7.77,
+"netWorthCr": 19.63,
+"borrowingsCr": 27.84,
+"cfoCr": 1.92
+},
+{
+"ipo": "alps",
+"period": "FY26",
+"revenueCr": 1159.36,
+"ebitdaCr": 23.15,
+"patCr": 16.53,
+"netWorthCr": 36.16,
+"borrowingsCr": 42.13,
+"cfoCr": -18.27
+},
+{
+"ipo": "alps",
+"period": "H1 Sep-26",
+"revenueCr": 1009.5,
+"ebitdaCr": 24.62,
+"patCr": 18.62,
+"netWorthCr": 54.77,
+"borrowingsCr": 27.96,
+"cfoCr": 15.25
+},
+{
+"ipo": "balajeetapes",
+"period": "FY24",
+"revenueCr": 8.0,
+"ebitdaCr": 1.35,
+"patCr": 0.79,
+"netWorthCr": 3.29,
+"borrowingsCr": 1.98,
+"cfoCr": -0.39
+},
+{
+"ipo": "balajeetapes",
+"period": "FY25",
+"revenueCr": 11.59,
+"ebitdaCr": 2.4,
+"patCr": 1.29,
+"netWorthCr": 4.02,
+"borrowingsCr": 1.47,
+"cfoCr": 1.43
+},
+{
+"ipo": "balajeetapes",
+"period": "FY26",
+"revenueCr": 14.01,
+"ebitdaCr": 3.92,
+"patCr": 2.8,
+"netWorthCr": 6.82,
+"borrowingsCr": 2.62,
+"cfoCr": 0.73
+},
+{
+"ipo": "balajeetapes",
+"period": "H1 Sep-26",
+"revenueCr": 8.24,
+"ebitdaCr": 2.98,
+"patCr": 2.01,
+"netWorthCr": 8.82,
+"borrowingsCr": 6.59,
 "cfoCr": null
+},
+{
+"ipo": "cloudint",
+"period": "FY24",
+"revenueCr": 28.27,
+"ebitdaCr": 2.69,
+"patCr": 1.09,
+"netWorthCr": 2.98,
+"borrowingsCr": 9.75,
+"cfoCr": -4.63
+},
+{
+"ipo": "cloudint",
+"period": "FY25",
+"revenueCr": 32.97,
+"ebitdaCr": 6.25,
+"patCr": 3.3,
+"netWorthCr": 6.28,
+"borrowingsCr": 10.16,
+"cfoCr": 5.9
+},
+{
+"ipo": "cloudint",
+"period": "FY26",
+"revenueCr": 51.15,
+"ebitdaCr": 13.59,
+"patCr": 8.49,
+"netWorthCr": 21.61,
+"borrowingsCr": 19.86,
+"cfoCr": -13.1
+},
+{
+"ipo": "cloudint",
+"period": "Q1 Jun-26",
+"revenueCr": 13.22,
+"ebitdaCr": 3.61,
+"patCr": 2.28,
+"netWorthCr": 23.89,
+"borrowingsCr": 24.99,
+"cfoCr": -5.7
+},
+{
+"ipo": "dasra",
+"period": "FY24",
+"revenueCr": 46.12,
+"ebitdaCr": 18.59,
+"patCr": 10.62,
+"netWorthCr": 2.93,
+"borrowingsCr": 18.88,
+"cfoCr": null
+},
+{
+"ipo": "dasra",
+"period": "FY25",
+"revenueCr": 51.09,
+"ebitdaCr": 18.93,
+"patCr": 11.29,
+"netWorthCr": 20.37,
+"borrowingsCr": 24.01,
+"cfoCr": null
+},
+{
+"ipo": "dasra",
+"period": "FY26",
+"revenueCr": null,
+"ebitdaCr": null,
+"patCr": null,
+"netWorthCr": null,
+"borrowingsCr": null,
+"cfoCr": null
+},
+{
+"ipo": "govindah",
+"period": "FY24",
+"revenueCr": 139.15,
+"ebitdaCr": 9.64,
+"patCr": 3.27,
+"netWorthCr": 8.91,
+"borrowingsCr": 43.7,
+"cfoCr": -1.97
+},
+{
+"ipo": "govindah",
+"period": "FY25",
+"revenueCr": 176.61,
+"ebitdaCr": 16.07,
+"patCr": 8.01,
+"netWorthCr": 26.61,
+"borrowingsCr": 47.01,
+"cfoCr": -0.08
+},
+{
+"ipo": "govindah",
+"period": "FY26",
+"revenueCr": 224.62,
+"ebitdaCr": 20.87,
+"patCr": 12.22,
+"netWorthCr": null,
+"borrowingsCr": 52.68,
+"cfoCr": -13.91
+},
+{
+"ipo": "govindah",
+"period": "Q1 Jun-26",
+"revenueCr": 64.3,
+"ebitdaCr": 6.96,
+"patCr": 4.26,
+"netWorthCr": null,
+"borrowingsCr": 49.96,
+"cfoCr": 1.68
+},
+{
+"ipo": "metatech",
+"period": "FY24",
+"revenueCr": 5.42,
+"ebitdaCr": 0.63,
+"patCr": 0.1,
+"netWorthCr": 5.56,
+"borrowingsCr": 0.0,
+"cfoCr": 0.43
+},
+{
+"ipo": "metatech",
+"period": "FY25",
+"revenueCr": 10.1,
+"ebitdaCr": 2.48,
+"patCr": 1.23,
+"netWorthCr": 6.78,
+"borrowingsCr": 0.0,
+"cfoCr": 2.08
+},
+{
+"ipo": "metatech",
+"period": "FY26",
+"revenueCr": 14.87,
+"ebitdaCr": 6.89,
+"patCr": 4.16,
+"netWorthCr": 10.86,
+"borrowingsCr": 0.0,
+"cfoCr": 5.84
+},
+{
+"ipo": "metatech",
+"period": "Q1 Jun-26",
+"revenueCr": 3.32,
+"ebitdaCr": 2.23,
+"patCr": 1.36,
+"netWorthCr": 12.21,
+"borrowingsCr": 0.0,
+"cfoCr": 1.7
+},
+{
+"ipo": "motheragri",
+"period": "FY24",
+"revenueCr": 87.81,
+"ebitdaCr": 7.22,
+"patCr": 4.51,
+"netWorthCr": 10.42,
+"borrowingsCr": 10.01,
+"cfoCr": null
+},
+{
+"ipo": "motheragri",
+"period": "FY25",
+"revenueCr": 127.68,
+"ebitdaCr": 9.23,
+"patCr": 5.87,
+"netWorthCr": 16.43,
+"borrowingsCr": 11.89,
+"cfoCr": null
+},
+{
+"ipo": "motheragri",
+"period": "FY26",
+"revenueCr": 154.23,
+"ebitdaCr": 11.12,
+"patCr": 7.11,
+"netWorthCr": 23.55,
+"borrowingsCr": 16.01,
+"cfoCr": null
+},
+{
+"ipo": "motheragri",
+"period": "Q1 Jun-26",
+"revenueCr": 47.61,
+"ebitdaCr": 3.36,
+"patCr": 2.23,
+"netWorthCr": 25.78,
+"borrowingsCr": 16.69,
+"cfoCr": null
+},
+{
+"ipo": "shreyas",
+"period": "FY24",
+"revenueCr": 35.27,
+"ebitdaCr": 6.99,
+"patCr": 4.91,
+"netWorthCr": 16.49,
+"borrowingsCr": 4.56,
+"cfoCr": null
+},
+{
+"ipo": "shreyas",
+"period": "FY25",
+"revenueCr": 75.55,
+"ebitdaCr": 11.59,
+"patCr": 9.2,
+"netWorthCr": 25.69,
+"borrowingsCr": 6.36,
+"cfoCr": null
+},
+{
+"ipo": "shreyas",
+"period": "FY26",
+"revenueCr": 64.81,
+"ebitdaCr": 18.48,
+"patCr": 13.09,
+"netWorthCr": 38.79,
+"borrowingsCr": 15.66,
+"cfoCr": 22.25
+},
+{
+"ipo": "shreyas",
+"period": "Q1 Jun-26",
+"revenueCr": 16.69,
+"ebitdaCr": 2.76,
+"patCr": 2.45,
+"netWorthCr": 40.98,
+"borrowingsCr": 16.02,
+"cfoCr": -0.68
+},
+{
+"ipo": "sobo",
+"period": "FY24",
+"revenueCr": 18.47,
+"ebitdaCr": 3.09,
+"patCr": 1.93,
+"netWorthCr": 10.2,
+"borrowingsCr": 2.98,
+"cfoCr": null
+},
+{
+"ipo": "sobo",
+"period": "FY25",
+"revenueCr": 68.83,
+"ebitdaCr": 6.81,
+"patCr": 4.27,
+"netWorthCr": 14.41,
+"borrowingsCr": 6.41,
+"cfoCr": null
+},
+{
+"ipo": "sobo",
+"period": "FY26",
+"revenueCr": 22.35,
+"ebitdaCr": 3.89,
+"patCr": 2.0,
+"netWorthCr": 15.77,
+"borrowingsCr": 10.18,
+"cfoCr": null
+},
+{
+"ipo": "sobo",
+"period": "4M Jul-26",
+"revenueCr": 21.5,
+"ebitdaCr": 3.09,
+"patCr": 1.9,
+"netWorthCr": 17.55,
+"borrowingsCr": 11.56,
+"cfoCr": null
+},
+{
+"ipo": "vishwas",
+"period": "FY24",
+"revenueCr": 79.79,
+"ebitdaCr": 1.3,
+"patCr": 0.73,
+"netWorthCr": 3.88,
+"borrowingsCr": 8.47,
+"cfoCr": -8.05
+},
+{
+"ipo": "vishwas",
+"period": "FY25",
+"revenueCr": 237.3,
+"ebitdaCr": 4.55,
+"patCr": 2.74,
+"netWorthCr": 6.96,
+"borrowingsCr": 9.95,
+"cfoCr": -0.36
+},
+{
+"ipo": "vishwas",
+"period": "FY26",
+"revenueCr": 310.27,
+"ebitdaCr": 7.74,
+"patCr": 5.06,
+"netWorthCr": 15.06,
+"borrowingsCr": 10.79,
+"cfoCr": null
+},
+{
+"ipo": "vishwas",
+"period": "Q1 Jun-26",
+"revenueCr": 62.06,
+"ebitdaCr": 1.24,
+"patCr": 0.71,
+"netWorthCr": 15.74,
+"borrowingsCr": 10.44,
+"cfoCr": null
+},
+{
+"ipo": "yogiraj",
+"period": "FY24",
+"revenueCr": 86.54,
+"ebitdaCr": 10.32,
+"patCr": 2.67,
+"netWorthCr": 22.57,
+"borrowingsCr": 44.6,
+"cfoCr": -8.9
+},
+{
+"ipo": "yogiraj",
+"period": "FY25",
+"revenueCr": 91.79,
+"ebitdaCr": 16.43,
+"patCr": 8.07,
+"netWorthCr": 30.64,
+"borrowingsCr": 48.5,
+"cfoCr": 3.32
+},
+{
+"ipo": "yogiraj",
+"period": "FY26",
+"revenueCr": 96.52,
+"ebitdaCr": 22.0,
+"patCr": 11.41,
+"netWorthCr": 42.05,
+"borrowingsCr": 50.84,
+"cfoCr": 3.93
+},
+{
+"ipo": "yogiraj",
+"period": "H1 Sep-26",
+"revenueCr": 31.56,
+"ebitdaCr": 7.29,
+"patCr": 3.11,
+"netWorthCr": 45.16,
+"borrowingsCr": 54.83,
+"cfoCr": -0.5
 }
 ],
 "gmp": [
-{
-"ipo": "shree",
-"date": "2026-11-19",
-"gmp": 0
-},
-{
-"ipo": "shree",
-"date": "2026-11-20",
-"gmp": 0
-},
-{
-"ipo": "shree",
-"date": "2026-11-21",
-"gmp": 0
-},
-{
-"ipo": "shree",
-"date": "2026-11-22",
-"gmp": 0
-},
-{
-"ipo": "shree",
-"date": "2026-11-23",
-"gmp": 10
-},
-{
-"ipo": "shree",
-"date": "2026-11-24",
-"gmp": 20
-},
-{
-"ipo": "shree",
-"date": "2026-11-25",
-"gmp": 20
-},
 {
 "ipo": "airpro",
 "date": "2026-11-24",
@@ -398,184 +1173,553 @@
 "gmp": 24
 },
 {
-"ipo": "watrana",
-"date": "2026-11-13",
-"gmp": 16
+"ipo": "ajpack",
+"date": "2026-11-26",
+"gmp": 24
 },
 {
-"ipo": "watrana",
-"date": "2026-11-14",
-"gmp": 22
+"ipo": "ajpack",
+"date": "2026-11-27",
+"gmp": 24
 },
 {
-"ipo": "watrana",
-"date": "2026-11-15",
-"gmp": 22
+"ipo": "ajpack",
+"date": "2026-11-28",
+"gmp": 24
 },
 {
-"ipo": "watrana",
-"date": "2026-11-16",
-"gmp": 25
+"ipo": "ajpack",
+"date": "2026-11-29",
+"gmp": 24
 },
 {
-"ipo": "watrana",
-"date": "2026-11-17",
-"gmp": 25
+"ipo": "ajpack",
+"date": "2026-11-30",
+"gmp": 26
 },
 {
-"ipo": "watrana",
-"date": "2026-11-18",
-"gmp": 62
+"ipo": "ajpack",
+"date": "2026-12-01",
+"gmp": 26
 },
 {
-"ipo": "watrana",
-"date": "2026-11-19",
-"gmp": 67
+"ipo": "ajpack",
+"date": "2026-12-02",
+"gmp": 21
 },
 {
-"ipo": "watrana",
-"date": "2026-11-20",
-"gmp": 67
+"ipo": "ajpack",
+"date": "2026-12-03",
+"gmp": 14
 },
 {
-"ipo": "watrana",
-"date": "2026-11-21",
-"gmp": 65
+"ipo": "ajpack",
+"date": "2026-12-04",
+"gmp": 8
 },
 {
-"ipo": "watrana",
-"date": "2026-11-22",
-"gmp": 55
+"ipo": "ajpack",
+"date": "2026-12-05",
+"gmp": 8
 },
 {
-"ipo": "watrana",
-"date": "2026-11-23",
-"gmp": 40
+"ipo": "ajpack",
+"date": "2026-12-06",
+"gmp": 10
 },
 {
-"ipo": "watrana",
-"date": "2026-11-24",
-"gmp": 40
+"ipo": "ajpack",
+"date": "2026-12-07",
+"gmp": 13
 },
 {
-"ipo": "watrana",
-"date": "2026-11-25",
-"gmp": 20
+"ipo": "aditya",
+"date": "2026-12-09",
+"gmp": 2
+},
+{
+"ipo": "aditya",
+"date": "2026-12-10",
+"gmp": 2
+},
+{
+"ipo": "alps",
+"date": "2026-12-10",
+"gmp": 0
+},
+{
+"ipo": "balajeetapes",
+"date": "2026-12-01",
+"gmp": 0
+},
+{
+"ipo": "balajeetapes",
+"date": "2026-12-08",
+"gmp": 0
+},
+{
+"ipo": "balajeetapes",
+"date": "2026-12-10",
+"gmp": 0
+},
+{
+"ipo": "cloudint",
+"date": "2026-12-03",
+"gmp": 3
+},
+{
+"ipo": "cloudint",
+"date": "2026-12-04",
+"gmp": 0
+},
+{
+"ipo": "cloudint",
+"date": "2026-12-05",
+"gmp": 0
+},
+{
+"ipo": "cloudint",
+"date": "2026-12-06",
+"gmp": 0
+},
+{
+"ipo": "cloudint",
+"date": "2026-12-07",
+"gmp": 0
+},
+{
+"ipo": "cloudint",
+"date": "2026-12-08",
+"gmp": 5
+},
+{
+"ipo": "cloudint",
+"date": "2026-12-09",
+"gmp": 0
+},
+{
+"ipo": "cloudint",
+"date": "2026-12-10",
+"gmp": 0
+},
+{
+"ipo": "dasra",
+"date": "2026-12-10",
+"gmp": 0
+},
+{
+"ipo": "govindah",
+"date": "2026-12-10",
+"gmp": 0
+},
+{
+"ipo": "metatech",
+"date": "2026-12-10",
+"gmp": 0
+},
+{
+"ipo": "motheragri",
+"date": "2026-12-03",
+"gmp": 0
+},
+{
+"ipo": "motheragri",
+"date": "2026-12-10",
+"gmp": 0
+},
+{
+"ipo": "shreyas",
+"date": "2026-11-29",
+"gmp": 0
+},
+{
+"ipo": "shreyas",
+"date": "2026-12-02",
+"gmp": 3
+},
+{
+"ipo": "shreyas",
+"date": "2026-12-03",
+"gmp": 3
+},
+{
+"ipo": "shreyas",
+"date": "2026-12-04",
+"gmp": 2
+},
+{
+"ipo": "shreyas",
+"date": "2026-12-05",
+"gmp": 2
+},
+{
+"ipo": "shreyas",
+"date": "2026-12-06",
+"gmp": 2
+},
+{
+"ipo": "shreyas",
+"date": "2026-12-07",
+"gmp": 3
+},
+{
+"ipo": "shreyas",
+"date": "2026-12-08",
+"gmp": 3
+},
+{
+"ipo": "shreyas",
+"date": "2026-12-09",
+"gmp": 3
+},
+{
+"ipo": "shreyas",
+"date": "2026-12-10",
+"gmp": 3
+},
+{
+"ipo": "sobo",
+"date": "2026-12-04",
+"gmp": 0
+},
+{
+"ipo": "sobo",
+"date": "2026-12-09",
+"gmp": 7
+},
+{
+"ipo": "sobo",
+"date": "2026-12-10",
+"gmp": 12
+},
+{
+"ipo": "vishwas",
+"date": "2026-11-28",
+"gmp": 5
+},
+{
+"ipo": "vishwas",
+"date": "2026-11-29",
+"gmp": 3
+},
+{
+"ipo": "vishwas",
+"date": "2026-11-30",
+"gmp": 3
+},
+{
+"ipo": "vishwas",
+"date": "2026-12-01",
+"gmp": 3
+},
+{
+"ipo": "vishwas",
+"date": "2026-12-02",
+"gmp": 3
+},
+{
+"ipo": "vishwas",
+"date": "2026-12-03",
+"gmp": 3
+},
+{
+"ipo": "vishwas",
+"date": "2026-12-04",
+"gmp": 3
+},
+{
+"ipo": "vishwas",
+"date": "2026-12-05",
+"gmp": 3
+},
+{
+"ipo": "vishwas",
+"date": "2026-12-06",
+"gmp": 3
+},
+{
+"ipo": "vishwas",
+"date": "2026-12-07",
+"gmp": 1
+},
+{
+"ipo": "vishwas",
+"date": "2026-12-08",
+"gmp": 1
+},
+{
+"ipo": "vishwas",
+"date": "2026-12-09",
+"gmp": 2.5
+},
+{
+"ipo": "yogiraj",
+"date": "2026-12-02",
+"gmp": 0
+},
+{
+"ipo": "yogiraj",
+"date": "2026-12-04",
+"gmp": 4
+},
+{
+"ipo": "yogiraj",
+"date": "2026-12-05",
+"gmp": 4
+},
+{
+"ipo": "yogiraj",
+"date": "2026-12-06",
+"gmp": 8
+},
+{
+"ipo": "yogiraj",
+"date": "2026-12-07",
+"gmp": 15
+},
+{
+"ipo": "yogiraj",
+"date": "2026-12-08",
+"gmp": 14
+},
+{
+"ipo": "yogiraj",
+"date": "2026-12-09",
+"gmp": 1
+},
+{
+"ipo": "yogiraj",
+"date": "2026-12-10",
+"gmp": 1
 }
 ],
 "subscription": [
 {
-"ipo": "shree",
-"day": "Day 1 (25 Nov)",
-"qib": 4.27,
-"nii": 0.5,
-"retail": 0.21,
-"total": 0.4
-},
-{
-"ipo": "watrana",
-"day": "Day 1 (19 Nov)",
+"ipo": "airpro",
+"day": "Day 1 (27 Nov)",
 "qib": 0.0,
-"nii": 5.67,
-"retail": 5.14,
-"total": 3.78
+"nii": 0.59,
+"retail": 1.0,
+"total": 0.8
 },
 {
-"ipo": "watrana",
-"day": "Day 2 (20 Nov)",
+"ipo": "airpro",
+"day": "Day 2 (30 Nov)",
 "qib": 0.0,
-"nii": 20.0,
-"retail": 15.42,
-"total": 11.98
+"nii": 0.6,
+"retail": 1.47,
+"total": 1.04
 },
 {
-"ipo": "watrana",
-"day": "Day 3 midday",
-"qib": 14.94,
-"nii": 71.93,
-"retail": 41.28,
-"total": 40.29
+"ipo": "airpro",
+"day": "Day 3 final (1 Dec)",
+"qib": 0.0,
+"nii": 1.3,
+"retail": 2.5,
+"total": 1.9
 },
 {
-"ipo": "watrana",
-"day": "Day 3 final (23 Nov)",
-"qib": 161.11,
-"nii": 233.67,
-"retail": 108.71,
-"total": 150.48
+"ipo": "ajpack",
+"day": "Day 1 (1 Dec)",
+"qib": 11.65,
+"nii": 2.01,
+"retail": 2.59,
+"total": 5.02
+},
+{
+"ipo": "ajpack",
+"day": "Day 2 (2 Dec)",
+"qib": 11.65,
+"nii": 5.91,
+"retail": 7.5,
+"total": 8.33
+},
+{
+"ipo": "ajpack",
+"day": "Day 3 final (3 Dec)",
+"qib": 21.15,
+"nii": 40.59,
+"retail": 27.86,
+"total": 28.71
+},
+{
+"ipo": "aditya",
+"day": "Day 1 (9 Dec, 5 PM)",
+"qib": 0.83,
+"nii": 0.81,
+"retail": 0.31,
+"total": 0.49
+},
+{
+"ipo": "aditya",
+"day": "Day 2 (10 Dec, 5:55 PM)",
+"qib": 2.03,
+"nii": 0.96,
+"retail": 0.4,
+"total": 0.7
+},
+{
+"ipo": "balajeetapes",
+"day": "Day 1 (4 Dec)",
+"qib": 0.0,
+"nii": 0.12,
+"retail": 0.39,
+"total": 0.25
+},
+{
+"ipo": "balajeetapes",
+"day": "Day 2 (7 Dec)",
+"qib": 0.0,
+"nii": 0.06,
+"retail": 0.71,
+"total": 0.39
+},
+{
+"ipo": "balajeetapes",
+"day": "Day 3 final (8 Dec)",
+"qib": 0.0,
+"nii": 0.6,
+"retail": 4.59,
+"total": 2.61
+},
+{
+"ipo": "cloudint",
+"day": "Day 1 (7 Dec)",
+"qib": 9.74,
+"nii": 6.1,
+"retail": 0.04,
+"total": 1.65
+},
+{
+"ipo": "cloudint",
+"day": "Day 2 (8 Dec)",
+"qib": 9.74,
+"nii": 9.22,
+"retail": 0.1,
+"total": 2.47
+},
+{
+"ipo": "cloudint",
+"day": "Day 3 final (9 Dec)",
+"qib": 11.65,
+"nii": 77.22,
+"retail": 2.4,
+"total": 21.19
+},
+{
+"ipo": "motheragri",
+"day": "Day 1 (8 Dec)",
+"qib": 0.0,
+"nii": 0.16,
+"retail": 0.12,
+"total": 0.09
+},
+{
+"ipo": "motheragri",
+"day": "Day 2 (9 Dec)",
+"qib": 0.0,
+"nii": 2.55,
+"retail": 0.3,
+"total": 0.71
+},
+{
+"ipo": "motheragri",
+"day": "Day 3 (10 Dec, 5:54 PM)",
+"qib": 1.8,
+"nii": 7.16,
+"retail": 3.45,
+"total": 3.79
+},
+{
+"ipo": "shreyas",
+"day": "Day 1 (7 Dec)",
+"qib": 3.52,
+"nii": 5.14,
+"retail": 0.11,
+"total": 2.16
+},
+{
+"ipo": "shreyas",
+"day": "Day 2 (8 Dec)",
+"qib": 3.52,
+"nii": 5.69,
+"retail": 0.49,
+"total": 2.47
+},
+{
+"ipo": "shreyas",
+"day": "Day 3 final (9 Dec)",
+"qib": 3.52,
+"nii": 18.19,
+"retail": 5.68,
+"total": 7.76
+},
+{
+"ipo": "sobo",
+"day": "Day 1 (9 Dec, 5 PM)",
+"qib": 0.0,
+"nii": 0.0,
+"retail": 0.01,
+"total": 0.0
+},
+{
+"ipo": "sobo",
+"day": "Day 2 (10 Dec, 5 PM)",
+"qib": 0.0,
+"nii": 0.06,
+"retail": 0.42,
+"total": 0.24
+},
+{
+"ipo": "vishwas",
+"day": "Day 1 (3 Dec)",
+"qib": 1.05,
+"nii": 7.9,
+"retail": 1.7,
+"total": 2.91
+},
+{
+"ipo": "vishwas",
+"day": "Day 2 (4 Dec)",
+"qib": 1.05,
+"nii": 9.08,
+"retail": 2.54,
+"total": 3.6
+},
+{
+"ipo": "vishwas",
+"day": "Day 3 final (7 Dec)",
+"qib": 3.57,
+"nii": 19.01,
+"retail": 8.82,
+"total": 9.65
+},
+{
+"ipo": "yogiraj",
+"day": "Day 1 (7 Dec)",
+"qib": 0.0,
+"nii": 0.01,
+"retail": 0.09,
+"total": 0.05
+},
+{
+"ipo": "yogiraj",
+"day": "Day 2 (8 Dec)",
+"qib": 0.0,
+"nii": 0.1,
+"retail": 0.72,
+"total": 0.41
+},
+{
+"ipo": "yogiraj",
+"day": "Day 3 final (9 Dec)",
+"qib": 0.0,
+"nii": 0.56,
+"retail": 2.93,
+"total": 1.75
 }
 ],
 "profile": [
-{
-"ipo": "shree",
-"key": "business",
-"text": "Integrated sugarcane processor in Dharashiv (Osmanabad), Maharashtra, set up June 2022. Makes bulk jaggery powder (≈94% of product sales Apr–Jul 2026), khandsari sugar, cane seeds and 'Feel Guddy' jaggery premixes; sells bagasse, molasses and press mud. 1,250 TCD plant, 93.5% jaggery utilisation in FY26, 120 crushing days, 2.5 MW captive power. Factory and office are leased."
-},
-{
-"ipo": "shree",
-"key": "customers",
-"text": "Almost all B2B bulk buyers (98.7% of FY26 revenue); top 5 customers = 97.45% of revenue. Sales mostly in Maharashtra and Madhya Pradesh. Customer names not disclosed."
-},
-{
-"ipo": "shree",
-"key": "moat",
-"text": "Weak to moderate: close to cane supply, own seed nursery, captive power, by-product sales and Maharashtra PSI-2019 incentives. But jaggery is a commodity, the B2C brand is shrinking (0.1% of revenue) and it competes with a large unorganised sector."
-},
-{
-"ipo": "shree",
-"key": "debt",
-"text": "Borrowings ₹89.95 Cr at Mar-26 (D/E 3.59x), ₹74.72 Cr at Jul-26 (2.62x). Interest cover 1.88x (FY24) → 3.70x (FY26). ₹25.45 Cr of interest-free, repayable-on-demand promoter loans (34% of debt). Up to ₹48.5 Cr of IPO money repays HDFC Bank loans (ipomarket shows ₹37.5 Cr). Current ratio 0.90x."
-},
-{
-"ipo": "shree",
-"key": "management",
-"text": "MD Dipali Kulkarni (38) and her husband ED & CFO Dattatray Kulkarni (5+ yrs each in jaggery/sugar). Per the RHP he is BJP Dharashiv district president since June 2025. Board, CS and KMP were mostly appointed in 2026, just before the IPO. Promoters hold 100% → 65% post-issue; no pledge."
-},
-{
-"ipo": "shree",
-"key": "relatedParty",
-"text": "Promoters exited group company Shree Siddhivinayak Agritech (past related-party deals) on 8 Jul 2026, two days before the DRHP. Promoters personally guarantee bank loans. DRHP filed 10 Jul and refiled 24 Jul 2026 (reason not found). Auditor: not found."
-},
-{
-"ipo": "shree",
-"key": "legal",
-"text": "No SEBI or regulatory case found against company or promoters. Group company Agritech is complainant in 8 cheque-bounce cases (₹59 lakh). Contingent liabilities: not found."
-},
-{
-"ipo": "shree",
-"key": "market",
-"text": "Market share not found. Competes with sugar mills and unorganised jaggery/khandsari units. Listed peers: Dhampure Speciality Sugars (P/E ≈18x) and Dollex Agrotech (≈14x). No order book (seasonal spot sales)."
-},
-{
-"ipo": "shree",
-"key": "industry",
-"text": "IMARC: India packaged jaggery market ₹79.6 bn (2025) → ₹207.4 bn by 2034, ≈11% CAGR, driven by shift from refined sugar, organised retail and FSSAI norms. Risks: cane price/FRP hikes, monsoon, state controls on cane, sugar/ethanol policy shifts. RHP's industry report was paid for by the company."
-},
-{
-"ipo": "shree",
-"key": "bull",
-"text": "FY29 revenue ≈₹140 Cr, PAT ≈₹20 Cr: 2,000 TCD expansion on time by Dec 2027, lower interest after debt repayment, khandsari and seeds scale up."
-},
-{
-"ipo": "shree",
-"key": "base",
-"text": "FY29 revenue ≈₹110 Cr, PAT ≈₹12–14 Cr: expansion one season late, EBITDA margin back to 20–22% as FY26 proves partly cyclical."
-},
-{
-"ipo": "shree",
-"key": "bear",
-"text": "FY29 revenue ≈₹70–80 Cr (flat), PAT ≈₹4–6 Cr: poor monsoon or high cane prices, loss of a top customer, working-capital stretch, capex overrun."
-},
-{
-"ipo": "shree",
-"key": "profitJump",
-"text": "YES — PAT +111% in FY26 on +28.5% revenue; PAT margin 9.4% → 15.4% right before the IPO. FY24–26 operating cash flow totals ≈₹0.5 Cr vs ₹20.2 Cr PAT. Stub EBITDA margin fell to 13.4%."
-},
-{
-"ipo": "shree",
-"key": "reservation",
-"text": "Actual RHP split: QIB 1% (₹0.94 Cr), NII 47%, Retail 47%, market maker 5%. No anchor book."
-},
 {
 "ipo": "airpro",
 "key": "business",
@@ -717,167 +1861,847 @@
 "text": "QIB 50% (anchors up to 60% of it), NII 15%, Retail 35%; market maker 1,50,400 shares. Anchor bidding 30 Nov."
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
 "key": "business",
-"text": "Delhi company (2019) that rents forklifts, stackers, reach trucks and aerial work platforms; also trades new MHE (Hangcha), used machinery and batteries. Rental = 88–94% of revenue. Owned fleet 2,679 units at 515 sites in 24 states (Jun-26), 3,883 staff."
+"text": "Rajkot maker of lightweight and ultra-lightweight gold jewellery (14K–22K rings, earrings, pendants, necklaces, bracelets, CZ/stone pieces) sold B2B. 31,000+ designs, 14 in-house designers, capacity 265 kg/year at a 10,174 sq ft leased unit; 51 employees (Jul 2026). Became a company in 2024 from a partnership."
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
 "key": "customers",
-"text": "Automotive, tyre, beverage, glass, paper, food, logistics and warehousing clients. Top 10 = 33.7% of revenue (Apr–Jun 2026). Contracts can be ended at short notice."
+"text": "Wholesalers, retailers and showrooms; names not disclosed. Top 10 customers = 91.19% of H1 FY27 revenue, no long-term contracts. 81% of FY26 revenue from repeat orders; Gujarat ≈50% of FY26 sales. Top 10 suppliers = 76.73% of purchases."
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
 "key": "moat",
-"text": "Limited: scale, multi-brand fleet and trained operators, but the model is capital-heavy and easy to copy; part of the fleet is hired and maintenance is outsourced."
+"text": "Modest: a large design catalogue and lightweight designs suit buyers when gold is costly. But B2B jewellery making is crowded, margins are thin and customers can switch easily."
 },
 {
-"ipo": "watrana",
-"key": "debt",
-"text": "Borrowings ₹93 Cr (FY24) → ₹164.7 Cr (Jun-26); D/E ≈1.8–1.9x. FY24–26 capex ≈₹188 Cr vs operating cash flow ≈₹115 Cr (negative free cash flow). No IPO money for debt repayment; interest cover not found."
-},
-{
-"ipo": "watrana",
-"key": "management",
-"text": "Brothers Sanjeev (MD, 51) and Rajeev Watrana (WTD, 48), 15+ years in MHE. MD pay ₹1 Cr/yr. Promoters 100% → 70%. Pledge and auditor: not found."
-},
-{
-"ipo": "watrana",
-"key": "relatedParty",
-"text": "RHP risk factor: MHE bought from a promoter-group firm without a formal agreement and without e-way bills (GST risk). First DRHP (Jun 2025) not taken forward, refiled Aug 2026 without stated reason."
-},
-{
-"ipo": "watrana",
-"key": "legal",
-"text": "Unverified reports of ≈₹16 Cr of legal cases (details not found). No SEBI action found."
-},
-{
-"ipo": "watrana",
-"key": "market",
-"text": "Pan-India, 515+ rental sites. Peers: Sanghvi Movers (≈19.5x), Seemax (16.1x), Pooja Logistics (13.3x), Apana Logistics (17.9x), Sampark India (11.9x); sector average ≈15.7x."
-},
-{
-"ipo": "watrana",
-"key": "industry",
-"text": "Demand from warehousing, logistics, manufacturing and the shift to electric forklifts; PM Gati Shakti, National Logistics Policy and PLI help (analyst view — no market-size data found). Risks: industrial slowdown, duties on Chinese equipment, higher rates on a debt-funded fleet."
-},
-{
-"ipo": "watrana",
-"key": "bull",
-"text": "FY29 revenue ≈₹410 Cr, PAT ≈₹60 Cr: 25% CAGR, IPO-funded fleet fully used, AWP scales, leverage falls."
-},
-{
-"ipo": "watrana",
-"key": "base",
-"text": "FY29 revenue ≈₹345 Cr, PAT ≈₹47 Cr: 18% CAGR in line with FY26, margin ≈13.5%."
-},
-{
-"ipo": "watrana",
-"key": "bear",
-"text": "FY29 revenue ≈₹265 Cr, PAT ≈₹26 Cr: utilisation and rates fall in a slowdown; depreciation and interest squeeze profit."
-},
-{
-"ipo": "watrana",
+"ipo": "aditya",
 "key": "profitJump",
-"text": "No pre-IPO spike: PAT 18.05 → 24.43 → 29.16 Cr (+35%, +19%), margins steady 13.6–14.4%. Growth is slowing (revenue +38% FY25, +18% FY26)."
+"text": "YES — PAT 2.53 → 8.00 (3.2x) → 12.66 Cr; H1 FY27 ₹8.61 Cr annualises to ≈₹17 Cr (+36%). Income more than doubled in FY26 (+122%), yet operating cash flow was −₹17.63 Cr: profit is not turning into cash."
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
+"key": "debt",
+"text": "Borrowings jumped from ₹3.27 Cr (FY24) to ₹32.30 Cr (FY26) and ₹37.37 Cr (Sep-26). D/E 1.07x at Mar-26. Negative CFO in FY25 (−₹3.92 Cr) and FY26 (−₹17.63 Cr); FY24 CFO not found. ₹31.15 Cr of IPO money goes to working capital (gold inventory)."
+},
+{
+"ipo": "aditya",
+"key": "market",
+"text": "Listed peers trade at 10.3x (Shanti Gold) to 46.4x (Sky Gold). Issue is ≈10.7x pre-issue and ≈15.1x post-issue FY26 EPS; ≈11x on annualised H1 FY27. Post-issue market cap ₹190.55 Cr."
+},
+{
+"ipo": "aditya",
+"key": "management",
+"text": "Patadiya family: Jugalkumar Mukeshbhai Patadiya, Jaswantiben Mukeshbhai Patadia, Deepa Jugalbhai Patadiya; group holds 97.41% → 69.26%. Promoter experience details not found in free sources."
+},
+{
+"ipo": "aditya",
+"key": "relatedParty",
+"text": "Related-party transactions not found in free summaries. Office, factory, branches and design studio are all leased (lessors not found)."
+},
+{
+"ipo": "aditya",
+"key": "legal",
+"text": "Litigation details not found in free summaries; RHP not read directly."
+},
+{
+"ipo": "aditya",
+"key": "industry",
+"text": "Lightweight jewellery demand rises when gold prices are high. Risks: gold price swings change inventory value and working capital needs; hallmarking and gold import rules add cost."
+},
+{
+"ipo": "aditya",
+"key": "bull",
+"text": "Analyst estimate: FY29 revenue ≈₹350 Cr, PAT ≈₹28 Cr — 30% CAGR, new branches add buyers, margin ≈8%."
+},
+{
+"ipo": "aditya",
+"key": "base",
+"text": "Analyst estimate: FY29 revenue ≈₹260 Cr, PAT ≈₹18 Cr — 18% CAGR, margin ≈7%."
+},
+{
+"ipo": "aditya",
+"key": "bear",
+"text": "Analyst estimate: FY29 revenue ≈₹170 Cr, PAT ≈₹8 Cr — loss of 1–2 top buyers or a gold-price shock, margin ≈4.5%."
+},
+{
+"ipo": "aditya",
 "key": "reservation",
-"text": "QIB 50% (anchors ₹33.96 Cr: Old Bridge, MIT, SageOne, others), NII 15%, Retail 35%, market maker 2,52,000 shares."
+"text": "QIB 9,86,400 shares (20% of net offer) incl. anchor 5,91,600 at ₹106 (₹6.27 Cr: Zeal Global Opportunities Fund, MD Multitrade Scheme I, Krushnam Nexus Capital Scheme 1); NII 11,85,600 (24.04%; bNII 7,90,400, sNII 3,95,200); retail 27,60,000 (55.96%); market maker 2,64,000 (SKSE Securities). Minimum retail bid 2 lots (2,400 shares, ₹2,54,400)."
+},
+{
+"ipo": "alps",
+"key": "business",
+"text": "Kochi-based (since 2014) regional distributor of one global brand's smartphones, laptops, tablets, wearables and accessories, selling B2B to about 1,280 retailers in Kerala, Tamil Nadu and Puducherry through 9 branches. It buys only through the brand's authorised distributors and manufactures nothing. Smartphones are about 94% of sales. The brand (the 'Principal') is not named in the free summaries."
+},
+{
+"ipo": "alps",
+"key": "customers",
+"text": "Spread-out retailer base: top 10 customers were 26% of H1 FY27 sales (34.6% in FY26 per India IPO); 900+ repeat customers give 95% of revenue. No long-term contracts. Kerala ≈73%, Tamil Nadu ≈26% of H1 FY27 sales. Purchases: two suppliers = 99.96%."
+},
+{
+"ipo": "alps",
+"key": "moat",
+"text": "Weak. It is a reseller of one brand on a thin ≈2% EBITDA margin; the reseller agreement runs only to May 2029 and is governed by foreign law. Its edge is the retailer network and credit relationships in Kerala, which the brand could hand to someone else."
+},
+{
+"ipo": "alps",
+"key": "profitJump",
+"text": "YES — PAT 6.59 → 7.77 → 16.53 Cr (FY26 +113%), and H1 FY27 alone is 18.62 Cr, more than all of FY26. Revenue rose 69% in FY26 as it expanded into Tamil Nadu. Profit has not turned into cash: operating cash flow was −18.27 Cr in FY26 and −9.23 Cr in FY24 (+15.25 Cr in H1 FY27)."
+},
+{
+"ipo": "alps",
+"key": "debt",
+"text": "Borrowings 42.13 Cr at Mar-26 (D/E 1.17x), down to 27.96 Cr at Sep-26 (0.51x); 34.95 Cr bank debt at 31 Oct 2026, of which 18.30 Cr unsecured loans can be recalled any time. Receivables 60.65 Cr at Sep-26. IPO money all goes to working capital (43.50 Cr); FY27 plan also needs 46.24 Cr more short-term debt."
+},
+{
+"ipo": "alps",
+"key": "market",
+"text": "Valuation: 12.7x FY26 PAT on post-issue shares (210 Cr mcap), 5.6x on annualised H1 FY27; P/B ≈2.8x Sep-26. Only RHP peer is HP Telecom India at 33.4x. Revenue CAGR FY24–26 ≈40%. Market share not found."
+},
+{
+"ipo": "alps",
+"key": "management",
+"text": "Promoters George Thomas (CMD, ~30 yrs in IT/digital devices) and Geela George (WTD, ~12 yrs). 100% promoter-owned before the IPO, 72.99% after; promoters' average cost ₹0.53 and ₹1.42 per share after a 12:1 bonus in Apr 2026. 35.76 lakh shares locked in for 3 years. Auditor not found. Staff 87 (Mar-26) / 144 (Sep-26)."
+},
+{
+"ipo": "alps",
+"key": "relatedParty",
+"text": "FY26 sales of 92.17 Cr (7.95% of revenue) to promoter firm Aldous Glare Trade & Exports, falling to 2.22 Cr in H1 FY27. Registered office leased from George Thomas (₹2 lakh/month) and two branches from Geela George, with 10% yearly escalation. Non-compete with promoter group firm Aldous Glare Tech and Energy signed 28 Sep 2026, just before the IPO."
+},
+{
+"ipo": "alps",
+"key": "legal",
+"text": "No criminal cases against the company or promoters. Company has filed two cheque/non-payment complaints (₹0.94 Cr) and a writ on a debit freeze. NCLT application over delay in adopting audited accounts (hearing 15 Dec 2026). ROC penalty order (3 Sep 2026) under appeal. George Thomas: 3 tax matters (₹0.36 Cr)."
+},
+{
+"ipo": "alps",
+"key": "industry",
+"text": "Smartphone demand in India is mature and price-driven; distributor margins are set by the brand and are thin. Growth depends on the brand's share in South India and on retail credit. Online and direct-to-retailer brand channels are a long-term threat to middle-layer distributors."
+},
+{
+"ipo": "alps",
+"key": "bull",
+"text": "Analyst estimate: FY29 revenue ≈₹2,800 Cr and PAT ≈₹50 Cr — Tamil Nadu keeps scaling, the brand renews in 2029, margin edges to ≈1.8%."
+},
+{
+"ipo": "alps",
+"key": "base",
+"text": "Analyst estimate: FY29 revenue ≈₹2,300 Cr and PAT ≈₹35 Cr — growth slows after the H1 FY27 jump, PAT margin ≈1.5%."
+},
+{
+"ipo": "alps",
+"key": "bear",
+"text": "Analyst estimate: FY29 revenue ≈₹1,300 Cr and PAT ≈₹13 Cr — the brand cuts margins or territory, margin falls to ≈1%, working capital eats cash."
+},
+{
+"ipo": "alps",
+"key": "reservation",
+"text": "Net issue: QIB 22,78,800 shares (49.92%, includes any anchor part; anchor bidding 14 Dec, anchor size not found), NII 6,87,600 (15.06%), Retail 15,98,400 (35.02%). Market maker Hem Finlease 2,44,800 shares (5.09%). Retail minimum 2 lots = 2,400 shares = ₹2,83,200."
+},
+{
+"ipo": "balajeetapes",
+"key": "business",
+"text": "North-East focused maker of BOPP adhesive tapes, paper tubes, cores and cones, HM-HDPE bags and sleeves and box-strapping products. Started in 2005 as the partnership Shree Balajee Enterprises; became a public company only in March 2025. Plants in Assam and Rajasthan; in 2026 it bought 100% of Shree Balajee Tapes Pvt Ltd (price not found) and also has Jeripack LLP as a subsidiary. ISO 9001; first export order (Bhutan) in May 2026; about 40 staff."
+},
+{
+"ipo": "balajeetapes",
+"key": "customers",
+"text": "Sells to FMCG, textile, pharma, printing and industrial buyers, mainly in North-East India: Assam ≈81% of FY26 revenue. Concentration is rising fast: top 10 customers 39.8% (FY24) → 59.0% (FY26) → 68.5% (H1 Sep-26); the single largest customer was 41.8% of H1 Sep-26 revenue (14.2% in FY26). BOPP tape ≈49% of revenue. No long-term contracts with most customers."
+},
+{
+"ipo": "balajeetapes",
+"key": "moat",
+"text": "Weak: a small regional converter of commodity packaging with local freight advantage in the North-East. Products are easy to copy and BOPP film prices drive costs. Margins are high for the industry (FY26 EBITDA 28%), which is hard to sustain."
+},
+{
+"ipo": "balajeetapes",
+"key": "profitJump",
+"text": "YES — PAT 0.79 → 1.29 → 2.80 Cr (FY26 +117%, partly because FY26 is consolidated while earlier years are standalone). H1 Sep-26 PAT ₹2.01 Cr annualises to ≈₹4.0 Cr (+43%). PAT margin 9.8% → 11.2% → 20.0% → 24.4% just before the IPO, while operating cash flow was only ₹0.73 Cr in FY26 (≈26% of PAT)."
+},
+{
+"ipo": "balajeetapes",
+"key": "debt",
+"text": "Borrowings small but rising: ₹2.62 Cr at Mar-26 (D/E 0.38x) to ₹6.59 Cr at Sep-26 (≈0.75x of ₹8.82 Cr net worth, calculated). Receivable days rose to ≈144 in FY26 (per Chanakya review). No IPO money goes to repay debt."
+},
+{
+"ipo": "balajeetapes",
+"key": "market",
+"text": "Post-issue market cap ₹62.4 Cr at ₹114. P/E 22.3x FY26 PAT; ≈15.5x annualised H1 Sep-26 PAT (calculated). Listed peers Srivasavi Adhesive Tapes (31.3x) and Sonal Adhesives (57.8x) are tiny and not strictly comparable. Market share not disclosed."
+},
+{
+"ipo": "balajeetapes",
+"key": "management",
+"text": "Promoters Alok Sonthalia and Sinu Sonthalia (family business since 2005). Holding 98.37% pre-IPO → ≈72.3% post-issue; no OFS, so promoters sell nothing. Auditor and dividend record not found."
+},
+{
+"ipo": "balajeetapes",
+"key": "relatedParty",
+"text": "Details not found in the pages read; the offer document only says the company has related-party transactions and may continue them. The 2026 purchase of Shree Balajee Tapes Pvt Ltd (a similarly named group-linked firm) was made just before the IPO; price not found."
+},
+{
+"ipo": "balajeetapes",
+"key": "legal",
+"text": "Per the prospectus: company 5 tax cases (₹6.53 lakh); promoters 6 tax cases (₹81.55 lakh); subsidiaries 4 tax cases (₹6.53 lakh). Risk factors mention past delays in paying statutory dues and restrictive bank covenants. No criminal cases found."
+},
+{
+"ipo": "balajeetapes",
+"key": "industry",
+"text": "Demand comes from FMCG, e-commerce and industrial packaging, growing with consumption in the North-East. The segment is crowded with unorganised local players; BOPP film and paper prices swing with crude and pulp. Plastic-packaging rules could affect HDPE bag lines."
+},
+{
+"ipo": "balajeetapes",
+"key": "bull",
+"text": "Analyst estimate: FY29 revenue ≈₹30 Cr, PAT ≈₹5.5 Cr — new capacity runs well, H1 FY27 margins hold, customer base widens beyond Assam."
+},
+{
+"ipo": "balajeetapes",
+"key": "base",
+"text": "Analyst estimate: FY29 revenue ≈₹22 Cr, PAT ≈₹3.5 Cr — 15% revenue CAGR, margins fall back towards FY26 levels (≈16%)."
+},
+{
+"ipo": "balajeetapes",
+"key": "bear",
+"text": "Analyst estimate: FY29 revenue ≈₹15 Cr, PAT ≈₹1.2 Cr — loss of the top customer (42% of H1 sales), slow collections and margins back to FY25's ≈11% or lower."
+},
+{
+"ipo": "balajeetapes",
+"key": "reservation",
+"text": "Fixed-price issue: net offer 13,77,600 shares split 50% individual investors (6,88,800) and 50% NII/others (6,88,800); no QIB or anchor portion (subscription QIB shown as 0). Market maker Mansi Share and Stock Broking holds 73,200 shares (5.05%). Minimum individual application 2 lots = 2,400 shares = ₹2,73,600."
+},
+{
+"ipo": "cloudint",
+"key": "business",
+"text": "Chennai (Ramapuram) company set up in Sept 2014 that does turnkey interior fit-outs for offices, labs, hospitals, retail and co-working spaces: civil/interior, HVAC, electrical, furniture and finishing. Has a small in-house furniture and upholstery unit. 50+ projects done; ISO 9001:2015; 37 permanent staff (Feb 2026)."
+},
+{
+"ipo": "cloudint",
+"key": "customers",
+"text": "Top 10 clients were 99.25% of FY25 revenue and the largest client 32% of FY26 revenue (finology, from RHP). No long-term contracts; client names not found. About 36% of FY26 revenue (49% in Q1 FY27) came as a sub-contractor to other contractors."
+},
+{
+"ipo": "cloudint",
+"key": "moat",
+"text": "Weak. Fit-out work is won project by project against many unorganised rivals; the only edge is in-house furniture and a Tamil Nadu client base. Materials are about 84% of costs."
+},
+{
+"ipo": "cloudint",
+"key": "profitJump",
+"text": "YES — PAT 1.09 → 3.30 → 8.49 Cr (FY26 +157%) as EBITDA margin rose from ≈9.5% to 26.6%, unusually high for fit-out work. Profit is not turning into cash: operating cash flow was −₹13.1 Cr in FY26 and −₹5.7 Cr in Q1 FY27. (Chittorgarh's DRHP table shows FY25 PAT as 33.02, which looks like a data error; RHP-based sites give 3.30.)"
+},
+{
+"ipo": "cloudint",
+"key": "debt",
+"text": "Borrowings rose from ₹9.75 Cr (FY24) to ₹24.99 Cr (Jun-26); D/E ≈1.05x at Jun-26. ₹8.16 Cr HDFC working-capital line backed by director collateral; 37 separate loans (Feb-26). ₹3.40 Cr of IPO money repays unsecured loans (some sites say ₹2.40 Cr)."
+},
+{
+"ipo": "cloudint",
+"key": "market",
+"text": "Market share not found. Listed SME peers used by ipoplatform: Propshop Events (16.0x), Eventions (18.6x), Mopshop Distribution (28.6x) — not close matches. Post-issue P/E ≈14.2x on FY26 PAT; mcap ₹120 Cr."
+},
+{
+"ipo": "cloudint",
+"key": "management",
+"text": "Promoters Mugundhan Sekar (MD) and Ishwarya Packirysamy (WTD), each ≈43% pre-issue; three family members hold three of five board seats. Both promoters sell ₹6.6 Cr in the OFS. Holding falls 86.67% → 54.91%."
+},
+{
+"ipo": "cloudint",
+"key": "relatedParty",
+"text": "Details not found in free sources. 1.15 crore bonus shares were issued on 8 May 2026, a month before the DRHP, so most of the share count is bonus stock. Promoters selling via OFS at ₹66 after the bonus."
+},
+{
+"ipo": "cloudint",
+"key": "legal",
+"text": "Litigation details not found. RHP-based summaries list repeated delays in RoC filings, PF/ESIC (up to 54 days) and GST returns."
+},
+{
+"ipo": "cloudint",
+"key": "industry",
+"text": "Office and lab fit-out demand tracks commercial real estate leasing and GCC expansion in south India, which has been strong. Work is lumpy, cash-hungry (receivables and retention money) and price-competitive."
+},
+{
+"ipo": "cloudint",
+"key": "bull",
+"text": "Analyst estimate: FY29 revenue ≈₹90 Cr, PAT ≈₹14 Cr if order wins keep pace with GCC office growth and margins hold near 15–16%."
+},
+{
+"ipo": "cloudint",
+"key": "base",
+"text": "Analyst estimate: FY29 revenue ≈₹70 Cr, PAT ≈₹8 Cr as margins drift back to ≈11–12% and working capital keeps absorbing cash."
+},
+{
+"ipo": "cloudint",
+"key": "bear",
+"text": "Analyst estimate: FY29 revenue ≈₹45 Cr, PAT ≈₹2 Cr if one or two big clients stop ordering, receivables stretch and margins revert to fit-out norms (≈5%)."
+},
+{
+"ipo": "cloudint",
+"key": "reservation",
+"text": "Net offer: QIB 62,000 shares (1%), NII 15,48,000 (25%; bNII 10,32,000, sNII 5,16,000), retail 45,84,000 (74%). Market maker 3,26,000 shares (5%). No anchor book found."
+},
+{
+"ipo": "dasra",
+"key": "business",
+"text": "Runs Krishna Hospital, a 150-bed multispecialty hospital in Bhilwara, Rajasthan (cardiology, nephrology, oncology, neurology, orthopaedics, mother & child), with cath lab, CT, dialysis and ICUs. The hospital traces back to a 1997 clinic by promoter Dr Kailash Chandra Kabra; Dasra was formed in Mar 2024 and took over the hospital as a going concern on 31 Mar 2024 (agreement dated 3 Apr 2024). 32 doctors and 111 staff at DRHP time; NABH accreditation applied for."
+},
+{
+"ipo": "dasra",
+"key": "customers",
+"text": "Individual patients plus government schemes (ESIC, Rajasthan RGHS, MAA), corporates and insurers. Split between cash and scheme patients, occupancy and ARPOB: not found."
+},
+{
+"ipo": "dasra",
+"key": "moat",
+"text": "Local only: an established name in one district town with a doctor-promoter family. Single site means any disruption, doctor exit or scheme-payment delay hits everything."
+},
+{
+"ipo": "dasra",
+"key": "profitJump",
+"text": "Not clear — FY24 (predecessor business, annualised) PAT 10.62 Cr, FY25 11.29 Cr on 37% EBITDA margin, which is high for a tier-3 hospital. FY26 PAT not found; chittorgarh/investorgain show FY26 EPS ₹19.83 and RoNW 42.77%, which would imply roughly ₹15 Cr PAT (our calculation, not confirmed)."
+},
+{
+"ipo": "dasra",
+"key": "debt",
+"text": "Borrowings ₹24.01 Cr at Mar-25 (D/E 1.18x); investorgain shows D/E 1.16x at Mar-26 and 1.06x at Sep-26 (amounts not found). ₹21 Cr of IPO money repays bank loans."
+},
+{
+"ipo": "dasra",
+"key": "market",
+"text": "Price ₹194 = 19.6x FY25 PAT on post-issue shares (₹222 Cr mcap), 13.2x pre-issue; P/B 4.19x (Mar-26) / 3.38x (Sep-26) per investorgain. Listed SME hospital peers trade at 19–69x but earn far lower RoNW. Market share not found."
+},
+{
+"ipo": "dasra",
+"key": "management",
+"text": "Promoters Dr Kailash Chandra Kabra, Sangeeta Kabra and Prateek Kabra (several are doctors per company). 100% → 67.19% after the issue. Auditor, board and promoter cost per share: not found."
+},
+{
+"ipo": "dasra",
+"key": "relatedParty",
+"text": "Hospital premises are leased from the promoter (terms called material, not detailed in free sources). The whole business was bought from the promoters' earlier set-up under the Mar 2024 transfer; price and terms not found."
+},
+{
+"ipo": "dasra",
+"key": "legal",
+"text": "Not found in free sources (RHP not read). DRHP was first filed Dec 2024, withdrawn, and refiled Sep 2025."
+},
+{
+"ipo": "dasra",
+"key": "industry",
+"text": "Tier-2/3 private hospitals benefit from rising insurance and government scheme cover, but scheme rates are fixed and payments can lag. Bigger chains are entering smaller cities."
+},
+{
+"ipo": "dasra",
+"key": "bull",
+"text": "Analyst estimate (on FY25 base): FY29 revenue ≈₹95 Cr and PAT ≈₹20 Cr — new equipment lifts occupancy and higher-value procedures, debt repaid."
+},
+{
+"ipo": "dasra",
+"key": "base",
+"text": "Analyst estimate (on FY25 base): FY29 revenue ≈₹75 Cr and PAT ≈₹15 Cr — ≈10% yearly growth from one hospital."
+},
+{
+"ipo": "dasra",
+"key": "bear",
+"text": "Analyst estimate (on FY25 base): FY29 revenue ≈₹55 Cr and PAT ≈₹8 Cr — scheme-payment delays, doctor exits or a local competitor cut margins."
+},
+{
+"ipo": "dasra",
+"key": "reservation",
+"text": "Per investorgain/ipoplatform: QIB 37,800 shares (1.06% of net issue), NII 9,43,200 (26.49%), Retail 25,80,000 (72.45%); market maker 1,89,000 shares (5.04%, name not found). The DRHP said QIB ≤50%, NII ≥15%, Retail ≥35% — the RHP split was not verified. Anchor portion not found. Retail minimum 2 lots = 1,200 shares = ₹2,32,800."
+},
+{
+"ipo": "govindah",
+"key": "business",
+"text": "Indore-based dairy company (incorporated 2017, plant running since Aug 2020) selling packaged milk, curd, chaach, paneer and ghee under the 'Govin' brand. Automated SCADA plant at Village Chayani, Shajapur (MP) with 1 lakh litres/day capacity, expandable to 2 lakh. Buys milk from 4,000+ farmers via 150+ village centres; ≈98% of revenue is milk."
+},
+{
+"ipo": "govindah",
+"key": "customers",
+"text": "Sells through ≈90 distributors/agents across Madhya Pradesh, plus wholesale, HORECA and an app-based home-delivery subscription in Indore and Bhopal (3,000+ households). Top 5 customers were 70.8% of FY26 revenue and 65.7% in Q1 FY27 — very high for a consumer dairy brand. All procurement and sales are in MP."
+},
+{
+"ipo": "govindah",
+"key": "moat",
+"text": "Weak to moderate: own farmer network, chilling and automated plant give local cost and freshness advantages. But liquid milk is low-margin and fiercely competed by Amul, Sanchi (MP co-op) and private players; brand is small."
+},
+{
+"ipo": "govindah",
+"key": "profitJump",
+"text": "YES — PAT 3.27 → 8.01 → 12.22 Cr (FY25 +145%, FY26 +53%); Q1 FY27 PAT ₹4.26 Cr annualises to ≈₹17 Cr (+39%). EBITDA margin rose from 6.9% (FY24) to 10.8% (Q1 FY27) while operating cash flow was negative every full year (FY26 −₹13.9 Cr)."
+},
+{
+"ipo": "govindah",
+"key": "debt",
+"text": "Borrowings ₹52.7 Cr at Mar-26 and ₹50.0 Cr at Jun-26; D/E 1.17x (latest). FY26 net worth not given directly; RHP NAV ₹34.20 × 1.124 Cr pre-issue shares implies ≈₹38.4 Cr (calculated). ₹9.79 Cr of IPO money repays debt (Chanakya review says ₹14.60 Cr — sources differ)."
+},
+{
+"ipo": "govindah",
+"key": "market",
+"text": "Post-issue market cap ₹272.2 Cr at ₹178. P/E 22.3x FY26 PAT (16.4x pre-issue EPS ₹10.87); ≈16x on annualised Q1 FY27. Large listed dairies trade at 22–67x, but recent SME food IPOs priced at 10–12x. Market share not disclosed."
+},
+{
+"ipo": "govindah",
+"key": "management",
+"text": "Promoter and CMD Vishal Jaiswal. Promoter group 88.22% pre-IPO → 64.85% post-issue; fresh issue only, no promoter selling. An earlier DRHP filed with NSE Emerge (Sep 2025) was withdrawn before this BSE SME filing."
+},
+{
+"ipo": "govindah",
+"key": "relatedParty",
+"text": "Not found in the pages read (RHP related-party section not reviewed)."
+},
+{
+"ipo": "govindah",
+"key": "legal",
+"text": "Specific cases not found. Risk factors flag past delays in employee statutory dues, unregistered lease deeds, possible FSSAI labelling lapses and quarterly stock statements to banks that did not fully match the books."
+},
+{
+"ipo": "govindah",
+"key": "industry",
+"text": "India is the world's largest milk producer; packaged/branded milk is growing as households move from loose milk. Margins depend on procurement prices, which swing with fodder costs and seasons (flush vs lean). MP market is led by the Sanchi co-op and Amul."
+},
+{
+"ipo": "govindah",
+"key": "bull",
+"text": "Analyst estimate: FY29 revenue ≈₹380 Cr, PAT ≈₹25 Cr — capacity doubled to 2 lakh L/day, value-added share rises, margins hold at Q1 FY27 levels."
+},
+{
+"ipo": "govindah",
+"key": "base",
+"text": "Analyst estimate: FY29 revenue ≈₹320 Cr, PAT ≈₹18 Cr — 12–13% growth, margins ease slightly, cash flow turns mildly positive."
+},
+{
+"ipo": "govindah",
+"key": "bear",
+"text": "Analyst estimate: FY29 revenue ≈₹250 Cr, PAT ≈₹8 Cr — milk procurement cost spike, loss of a top customer, working capital keeps cash flow negative."
+},
+{
+"ipo": "govindah",
+"key": "reservation",
+"text": "Book-built 40,49,600 shares: individual investors 28,40,000 (≈70%), NII 9,64,800 (≈24%), QIB only 40,800 (≈1%, so effectively no anchor book), market maker Giriraj Stock Broking 2,04,000 (₹3.63 Cr). Minimum individual application 2 lots = 1,600 shares = ₹2,84,800."
+},
+{
+"ipo": "metatech",
+"key": "business",
+"text": "Varanasi/UP company (founded 2018) with two lines: 'Study At Home' (online courses, recorded lectures, e-books, mock tests) and 'LeminAi' (SaaS tools for WhatsApp Business API, RCS messages, chatbots and automation). LeminAi, launched in 2024, is now the main earner: 56% of FY26 and 74% of Q1 FY27 revenue. Study At Home revenue fell from ₹8.2 Cr (FY25) to ₹6.6 Cr (FY26)."
+},
+{
+"ipo": "metatech",
+"key": "customers",
+"text": "Customers are not named. Largest customer 9% of FY26 revenue but 18% in Q1 FY27; top 10 = 35% (FY26) and 50% (Q1 FY27). LeminAi paying customers rose from 297 to 1,071 in FY26. Uttar Pradesh ≈53% of revenue; exports ≈6%. Top 3 suppliers 61% of FY26 purchases, 91% in Q1 FY27."
+},
+{
+"ipo": "metatech",
+"key": "moat",
+"text": "Weak. LeminAi resells access to Meta's WhatsApp API and telecom RCS, a crowded field with big listed players (Route Mobile, Tanla) and many start-ups. Study At Home competes with large ed-tech firms and is shrinking."
+},
+{
+"ipo": "metatech",
+"key": "profitJump",
+"text": "YES — PAT 0.10 → 1.23 → 4.16 Cr in two years; EBITDA margin 11.5% (FY24) → 46% (FY26) → 67% (Q1 FY27). The prospectus itself warns this may not last. Cash flow supports it so far: CFO 0.43 → 2.08 → 5.84 Cr."
+},
+{
+"ipo": "metatech",
+"key": "debt",
+"text": "Debt-free in every period; no contingent liabilities. Net worth ₹12.21 Cr at Jun-26. FY26 investing outflow ₹6.21 Cr, mostly property advances and investments."
+},
+{
+"ipo": "metatech",
+"key": "market",
+"text": "Price ₹77 = 14.7x FY26 PAT on post-issue shares (₹61 Cr mcap), 11.3x annualised Q1 FY27; P/B 3.95x on Jun-26 NAV. Peer Route Mobile ≈20x but is far larger. Market share not found."
+},
+{
+"ipo": "metatech",
+"key": "management",
+"text": "Promoters Raj Kumar Agrawal (MD) and Megha Agrawal; 89.68% → 65.45% after the issue. Promoters' average cost ≈₹0.05 per share after a 200:1 bonus in Mar 2026. CFO Gagandeep Singh, CS Vaibhav Chauhan. Three close relatives of the promoters refused to give information; SEBI made them part of the promoter group anyway."
+},
+{
+"ipo": "metatech",
+"key": "relatedParty",
+"text": "Small: FY26 directors' pay ₹22.8 lakh, rent to Raj Kumar Agrawal ₹9 lakh, ₹18 lakh security deposit refunded by him. No related-party sales, purchases or loans. The OFS of ₹3.23 Cr goes to promoter Megha Agrawal, not the company."
+},
+{
+"ipo": "metatech",
+"key": "legal",
+"text": "Company: no pending cases (draft prospectus listed one ₹0.16 lakh tax case). Promoter: one tiny income-tax notice (₹7,409). ROC Kanpur fined the company ₹1 lakh and three directors ₹0.25 lakh each (Feb 2026) for doing IT/digital marketing work outside its objects clause. Prospectus also flags delayed ROC filings and tax returns."
+},
+{
+"ipo": "metatech",
+"key": "industry",
+"text": "Business messaging over WhatsApp/RCS is growing fast in India, but pricing is set by Meta and telecoms, and resellers face margin pressure. Online test-prep is crowded and has seen a sharp shake-out after 2022."
+},
+{
+"ipo": "metatech",
+"key": "bull",
+"text": "Analyst estimate: FY29 revenue ≈₹40 Cr and PAT ≈₹12 Cr — LeminAi keeps compounding and margins stay near 30%."
+},
+{
+"ipo": "metatech",
+"key": "base",
+"text": "Analyst estimate: FY29 revenue ≈₹28 Cr and PAT ≈₹7 Cr — growth continues but margins settle near 25%."
+},
+{
+"ipo": "metatech",
+"key": "bear",
+"text": "Analyst estimate: FY29 revenue ≈₹15 Cr and PAT ≈₹2 Cr — messaging margins compress, Study At Home keeps shrinking."
+},
+{
+"ipo": "metatech",
+"key": "reservation",
+"text": "Fixed-price issue with no QIB or anchor portion: Individual investors 9,98,400 shares (50.04% of net issue), other investors 9,96,800 (49.96%). Market maker Anant Securities 1,05,600 shares (5.03%). Retail minimum 2 lots = 3,200 shares = ₹2,46,400."
+},
+{
+"ipo": "motheragri",
+"key": "business",
+"text": "Buys, cleans, sorts, grades and packs farm commodities (groundnut, wheat, cumin, sesame, coriander, soyabean, castor, chickpeas) and sells B2B, from one plant at Dhoraji, Rajkot (32,400 MTPA). Utilisation rose from 35% (FY23) to ≈95% (Q1 FY26). Started as a proprietorship, then partnership 'Mother Agri Export', company since Sep 2023; 16 employees at DRHP."
+},
+{
+"ipo": "motheragri",
+"key": "customers",
+"text": "Customers not named. Top 10 customers = 70.9% of FY25 revenue and 89.8% in Q1 FY26; largest single customer fell from 28% (FY23) to 10.5% (FY25). Top 10 suppliers = 78% of FY25 purchases and 99% in Q1 FY26. Almost all business in Gujarat; no long-term contracts."
+},
+{
+"ipo": "motheragri",
+"key": "moat",
+"text": "Low: a trading-cum-processing business with thin margins (EBITDA ≈7%, PAT ≈4.6%). Strengths are promoter farm links, ISO/FSSAI/APEDA registrations and a plant running near full capacity."
+},
+{
+"ipo": "motheragri",
+"key": "profitJump",
+"text": "Partly — PAT went from ₹1.15 Cr (FY23) to ₹4.51 Cr (FY24, ≈4x), then grew steadily to ₹5.87 Cr and ₹7.11 Cr. Q1 FY27 ₹2.23 Cr annualises to ≈₹8.9 Cr, but the business is seasonal so annualising one quarter is unreliable."
+},
+{
+"ipo": "motheragri",
+"key": "debt",
+"text": "Borrowings ₹10.01 Cr (FY24) → ₹16.01 Cr (FY26) → ₹16.69 Cr (Jun-26); D/E ≈0.68x. Promoters give personal guarantees for loans. Operating cash flow figures not found in free sources. One source shows FY25 borrowings ₹11.58 Cr vs ₹11.89 Cr elsewhere."
+},
+{
+"ipo": "motheragri",
+"key": "market",
+"text": "Issue P/E ≈8.7x pre-issue and ≈12.4x post-issue FY26 EPS (≈9.9x on annualised Q1). Peers: Green Asia 12.3x, Papadmalji Agro 13.0x, Shree Siddhivinayak 25.9x. Post-issue market cap ₹88.43 Cr."
+},
+{
+"ipo": "motheragri",
+"key": "management",
+"text": "Thesiya family (seven promoters, led by Atulbhai and Rameshbhai Nathabhai Thesiya) from a farming background; 100% → 69.95% after the IPO. Promoters guarantee company loans."
+},
+{
+"ipo": "motheragri",
+"key": "relatedParty",
+"text": "Buys from promoter-linked partnership firms Vasu Enterprise and Mother Industries; Vasu Enterprise alone was ≈30% of FY24 purchases. Later-year amounts not found."
+},
+{
+"ipo": "motheragri",
+"key": "legal",
+"text": "DRHP notes discrepancies in some ROC filings and delayed statutory filings and dues. One aggregator summary mentions pending criminal matters involving promoters; details not confirmed in a second source."
+},
+{
+"ipo": "motheragri",
+"key": "industry",
+"text": "Agri-processing demand is steady, but prices and supply swing with monsoon, Kharif/Rabi crops and government rules (stock limits, export bans). Margins depend on buying well at harvest."
+},
+{
+"ipo": "motheragri",
+"key": "bull",
+"text": "Analyst estimate: FY29 revenue ≈₹250 Cr, PAT ≈₹12 Cr — new oil mill adds value-added sales, 17% CAGR, margin ≈4.8%."
+},
+{
+"ipo": "motheragri",
+"key": "base",
+"text": "Analyst estimate: FY29 revenue ≈₹200 Cr, PAT ≈₹8.5 Cr — 9% CAGR, margin ≈4.3%."
+},
+{
+"ipo": "motheragri",
+"key": "bear",
+"text": "Analyst estimate: FY29 revenue ≈₹150 Cr, PAT ≈₹4 Cr — poor crop or price shock, oil mill under-used, margin ≈2.7%."
+},
+{
+"ipo": "motheragri",
+"key": "reservation",
+"text": "QIB 29,79,000 shares (≈50%) incl. anchor 17,82,000 at ₹42 (₹7.48 Cr: Krushnam Nexus 5.85 lakh, Longthrive/Trendview 4.77 lakh, North Star, Viney Growth, VBCube 2.4 lakh each); NII 9,18,000 (≈15%; bNII 6,12,000, sNII 3,06,000); retail 21,12,000 (≈35%); market maker 3,18,000 (Bullpulse Marketedge). Minimum retail bid 2 lots (6,000 shares, ₹2,52,000)."
+},
+{
+"ipo": "shreyas",
+"key": "business",
+"text": "Nashik company (incorporated 2022) that took over promoter Shreyas Patel's proprietorship Shreyas Engineers (founded 1993) from 1 May 2023. Makes hot-dip galvanised steel assemblies for telecom towers, aluminium fabrication, diesel-engine brackets, deep-drawn parts, weighbridges and solar mounting structures in four Nashik units. Capacity 18,279 MT a year but only ≈26% used in FY26."
+},
+{
+"ipo": "shreyas",
+"key": "customers",
+"text": "Only 21 customers in FY26. One US customer was 58% of revenue; top 5 = 93%, top 10 = 99%. Exports ≈59% of FY26 revenue. Customer names not disclosed. Top 10 suppliers ≈78% of purchases (97% in Q1 FY27)."
+},
+{
+"ipo": "shreyas",
+"key": "moat",
+"text": "Weak to moderate: 30 years of promoter experience, in-house tooling and an export customer that keeps reordering (97% repeat). But the product is commodity steel fabrication and one buyer drives most of the business."
+},
+{
+"ipo": "shreyas",
+"key": "profitJump",
+"text": "YES — FY26 revenue fell 14% but EBITDA rose 59% and PAT 42% (EBITDA margin 15.4% → 28.5%). In Q1 FY27 the margin dropped back to 16.5%; annualised PAT ≈₹9.8 Cr vs ₹13.1 Cr in FY26. FY26 operating cash flow was a healthy ₹22.3 Cr."
+},
+{
+"ipo": "shreyas",
+"key": "debt",
+"text": "Borrowings ₹16.0 Cr at Jun-26 (D/E 0.39x), of which ₹11.9 Cr is related-party loans; promoter loan ₹9.89 Cr at 12%, repayable on demand. Bank credit only ₹3.6 Cr. No IPO money goes to debt repayment."
+},
+{
+"ipo": "shreyas",
+"key": "market",
+"text": "Market share not found. Only RHP peer is Sambhv Steel Tubes (24.8x, not comparable in size). Post-issue P/E ≈11x on FY26 PAT, ≈14.7x on annualised Q1 FY27; mcap ₹144 Cr."
+},
+{
+"ipo": "shreyas",
+"key": "management",
+"text": "Shreyas K. Patel is chairman, MD and CFO (one person holding all three roles); 30+ years in fabrication. Family/associates hold the rest of the promoter stake. Promoter holding 99.93% → ≈72%. Patel's average cost ₹7.88/share."
+},
+{
+"ipo": "shreyas",
+"key": "relatedParty",
+"text": "Company bought land and factory buildings from Patel for ₹19.02 Cr in FY26 — almost all of that year's ₹20.8 Cr capex. Promoter loan ₹9.89 Cr at 12%. Promoter LLP Stru Fabtech supplied ₹4.36 Cr of raw material in FY26 before being acquired."
+},
+{
+"ipo": "shreyas",
+"key": "legal",
+"text": "Company: one tax case (amount not stated). Promoters: three material civil cases and 14 small tax cases (₹2.6 lakh). No criminal cases found. 254-day delay in a DIR-12 filing; US subsidiary not consolidated (compounding filed). ₹1.46 Cr derivative MTM provision."
+},
+{
+"ipo": "shreyas",
+"key": "industry",
+"text": "Demand comes from telecom tower roll-outs (5G, US rural broadband), power/solar structures and engines. Steel price swings and US tariff or trade policy directly hit an exporter with one big US buyer."
+},
+{
+"ipo": "shreyas",
+"key": "bull",
+"text": "Analyst estimate: FY29 revenue ≈₹110 Cr, PAT ≈₹15 Cr if spare capacity is filled with new export and solar customers and margins stay ≈18–20%."
+},
+{
+"ipo": "shreyas",
+"key": "base",
+"text": "Analyst estimate: FY29 revenue ≈₹85 Cr, PAT ≈₹10 Cr with steady US orders and margins near Q1 FY27 levels (≈15–16% EBITDA)."
+},
+{
+"ipo": "shreyas",
+"key": "bear",
+"text": "Analyst estimate: FY29 revenue ≈₹45 Cr, PAT ≈₹3 Cr if the main US customer cuts orders or tariffs bite; low utilisation keeps fixed costs heavy."
+},
+{
+"ipo": "shreyas",
+"key": "reservation",
+"text": "Net offer 54,82,000 shares: QIB 27,30,000 (49.8%, of which anchors 16,38,000 at ₹70 = ₹11.47 Cr), NII 8,28,000 (15.1%), retail 19,24,000 (35.1%). Market maker 2,90,000 shares. Anchors: Zeal Global Opportunities, Darwin Evolution Growth, Next Orbit Growth III, Finvesta First, Visionary Capital Appreciation."
+},
+{
+"ipo": "sobo",
+"key": "business",
+"text": "Mumbai producer (incorporated 2012) of TV, OTT and digital shows, from idea and writers' room to shooting, post-production and delivery. Works on commissioned shows (platform pays) and on shows where it keeps the IP. Only 12 employees as of 31 Jul 2026."
+},
+{
+"ipo": "sobo",
+"key": "customers",
+"text": "Named work: 'Dil Bekaraar' (Disney+ Hotstar, 2021) and 'Raisinghani vs Raisinghani' (Sony LIV, 2024, 102 episodes). The RHP says the business depends on a limited number of customers; exact concentration % not found."
+},
+{
+"ipo": "sobo",
+"key": "moat",
+"text": "Weak: a small studio that lives project-to-project. A hit show helps, but revenue swings hugely with how many commissions it wins in a year."
+},
+{
+"ipo": "sobo",
+"key": "profitJump",
+"text": "Not a jump — the reverse. PAT fell from ₹4.27 Cr (FY25) to ₹2.00 Cr (FY26, −53%) while income fell 67%. Then the 4 months to Jul-26 alone show ₹21.5 Cr income and ₹1.90 Cr PAT, almost all of FY26 — a sudden pre-IPO recovery that can't be checked yet."
+},
+{
+"ipo": "sobo",
+"key": "debt",
+"text": "Borrowings rose from ₹6.41 Cr (Mar-25) to ₹10.18 Cr (Mar-26) and ₹11.56 Cr (Jul-26). D/E ≈0.65x at Mar-26 on our calculation (ipowatch shows 0.54). Alice Blue's RHP summary says operating, investing and financing cash flows were negative; yearly CFO figures not found."
+},
+{
+"ipo": "sobo",
+"key": "market",
+"text": "Listed SME peers are tiny and cheap: Baweja Studios P/E 7.8x, Picturepost Studios 10.2x. Sobo's issue P/E is 32.4x pre-issue and ≈46x on post-issue shares (FY26 PAT)."
+},
+{
+"ipo": "sobo",
+"key": "management",
+"text": "Promoters Smruti Sushilkumar Shinde and Harvindar Singh Arora hold 100% before the IPO, 70.01% after. Background details not found in free sources. The RHP notes some promoter-group relatives did not give information for disclosure."
+},
+{
+"ipo": "sobo",
+"key": "relatedParty",
+"text": "RHP flags past related-party transactions and that a subsidiary and a group company are in similar businesses (conflict risk). Amounts and names not found in free sources."
+},
+{
+"ipo": "sobo",
+"key": "legal",
+"text": "Litigation details not found in free summaries. RHP risk: a secured lender's No Objection Certificate may not be obtained (loan covenant issue)."
+},
+{
+"ipo": "sobo",
+"key": "industry",
+"text": "Indian OTT and TV content demand is large, but platforms have cut commissioning budgets at times and pay late. Small producers face lumpy orders and receivable delays."
+},
+{
+"ipo": "sobo",
+"key": "bull",
+"text": "Analyst estimate: FY29 revenue ≈₹70 Cr, PAT ≈₹7 Cr — steady commissions return income to FY25 levels and owned IP adds royalties."
+},
+{
+"ipo": "sobo",
+"key": "base",
+"text": "Analyst estimate: FY29 revenue ≈₹45 Cr, PAT ≈₹4 Cr — 2–3 shows a year, PAT margin ≈9%."
+},
+{
+"ipo": "sobo",
+"key": "bear",
+"text": "Analyst estimate: FY29 revenue ≈₹20 Cr, PAT ≈₹1 Cr — few new commissions, working capital stuck in receivables."
+},
+{
+"ipo": "sobo",
+"key": "reservation",
+"text": "Fixed-price issue, no QIB or anchor book. NII 16,25,600 shares and individuals 16,32,000 shares (≈50:50 of net offer); market maker 1,74,400 shares (5.08%) with Comfort Securities, which is also the lead manager. Minimum individual bid 2 lots (3,200 shares, ₹2,59,200) per ipowatch/ipoji/DSIJ; ipomarket shows 1 lot."
+},
+{
+"ipo": "vishwas",
+"key": "business",
+"text": "Rajkot (Gujarat) company that processes, refines, packs and trades edible oils (incl. filtered mustard oil) under the 'Vishwas' brand, selling to wholesalers and food processors. Incorporated only in March 2023, though promoters market a 'three-decade legacy' in the trade. Existing processing capacity 18,900 TPA (73% used in FY26); mustard capacity 2,28,000 TPA only ≈30% used. Just 15 permanent employees."
+},
+{
+"ipo": "vishwas",
+"key": "customers",
+"text": "Sells through wholesalers/distributors and directly to food-processing units. Customer names and concentration figures not found in the pages read. Revenue is largely traded volume at very thin margins."
+},
+{
+"ipo": "vishwas",
+"key": "moat",
+"text": "Very weak: edible oil is a commodity business with ≈1.6% net margin and ≈2.5% EBITDA margin. Brand is regional; no pricing power against large refiners."
+},
+{
+"ipo": "vishwas",
+"key": "profitJump",
+"text": "YES — PAT 0.73 → 2.74 → 5.06 Cr (FY26 +85%) as revenue tripled from ₹80 Cr to ₹310 Cr in two years. But Q1 FY27 PAT of ₹0.71 Cr annualises to only ≈₹2.8 Cr, about 44% below FY26 — the pre-IPO peak looks hard to repeat."
+},
+{
+"ipo": "vishwas",
+"key": "debt",
+"text": "Borrowings ₹10.8 Cr at Mar-26 (D/E 0.72x) and ₹10.4 Cr at Jun-26. Operating cash flow was negative in FY24 (−₹8.05 Cr) and FY25 (−₹0.36 Cr); FY26 CFO not found. The ₹59.8 Cr refinery will need ₹40.5 Cr of internal accruals/bank loans on top of IPO money, so debt is likely to rise sharply."
+},
+{
+"ipo": "vishwas",
+"key": "market",
+"text": "Post-issue market cap ₹85.9 Cr at ₹90 (₹96.3 Cr at the ₹100.80 first-day close). P/E 17.0x FY26 PAT but ≈30x on annualised Q1 FY27 PAT. Peers M K Proteins (23x) and Kriti Nutrients (12.4x)."
+},
+{
+"ipo": "vishwas",
+"key": "management",
+"text": "Promoters Deepak Daulatram Mandhiyani (63.56% pre-IPO) and Honey Deepakkumar Mandhiyani (20.78%). Group holding 84.34% pre-IPO → ≈59.0% post-issue (calculated from share counts; fresh issue only). Auditor, dividend record and board depth not found."
+},
+{
+"ipo": "vishwas",
+"key": "relatedParty",
+"text": "Not found in the pages read. Headlines on multibagg mention family collateral for bank lines; details not verified."
+},
+{
+"ipo": "vishwas",
+"key": "legal",
+"text": "Not found in the pages read (RHP litigation section not reviewed)."
+},
+{
+"ipo": "vishwas",
+"key": "industry",
+"text": "India imports most of its edible oil; prices swing with global palm/soy/mustard prices and import duty changes. The organised branded segment is growing, but large players dominate and small processors earn wafer-thin margins."
+},
+{
+"ipo": "vishwas",
+"key": "bull",
+"text": "Analyst estimate: FY29 revenue ≈₹450 Cr, PAT ≈₹9 Cr — new 200 TPD refinery commissioned on time in FY28 and lifts margin to ≈2%."
+},
+{
+"ipo": "vishwas",
+"key": "base",
+"text": "Analyst estimate: FY29 revenue ≈₹380 Cr, PAT ≈₹6 Cr — refinery delayed into FY29, margin ≈1.6%."
+},
+{
+"ipo": "vishwas",
+"key": "bear",
+"text": "Analyst estimate: FY29 revenue ≈₹300 Cr, PAT ≈₹2 Cr — refinery cost overrun, higher interest, oil-price shock squeezes the ≈1% margin."
+},
+{
+"ipo": "vishwas",
+"key": "reservation",
+"text": "Book-built: QIB 13,31,200 shares (anchor 7,98,400 = ₹7.19 Cr on 2 Dec to Zeta Global Funds, Krushnam Nexus Capital, Venus Stellar Fund), NII 4,32,000, retail 9,56,800; market maker Market-Hub Stock Broking 1,44,000 shares (5.03%). Minimum retail application 2 lots = 3,200 shares = ₹2,88,000."
+},
+{
+"ipo": "yogiraj",
+"key": "business",
+"text": "Navi Mumbai electrical EPC contractor (incorporated 2010): electrification, substations up to 220 kV, cable laying, overhead lines, pumping-station mechanical work, SCADA and O&M. Works only through tenders. FY26 revenue: electrification 48%, mechanical 16%, O&M 14%, cabling 12%."
+},
+{
+"ipo": "yogiraj",
+"key": "customers",
+"text": "Government bodies and PSUs ≈79% of FY26 revenue; Maharashtra 98% (100% in H1 FY27). Largest customer 36%, top 5 = 83%. Top 5 suppliers 84% of purchases. Unexecuted order book ₹96–120 Cr (Sep/Oct 2026, unaudited) plus ₹65 Cr L1 bids."
+},
+{
+"ipo": "yogiraj",
+"key": "moat",
+"text": "Weak: government registrations and a 15-year record of 800+ projects, but tender work is won mainly on price. Tender win rate fell from 45% (FY26) to 15% (H1 FY27)."
+},
+{
+"ipo": "yogiraj",
+"key": "profitJump",
+"text": "YES — PAT 2.67 → 8.07 → 11.41 Cr (4x in two years) while revenue grew only ≈5–6% a year; EBITDA margin 11.9% → 22.8%, very high for tender EPC. Operating cash flow lags far behind (₹3.9 Cr in FY26; −₹0.5 Cr in H1 FY27)."
+},
+{
+"ipo": "yogiraj",
+"key": "debt",
+"text": "Borrowings ₹54.8 Cr at Sep-26 (D/E 1.21x) plus ₹18 Cr bank guarantees. Working-capital gap ₹90 Cr and projected to reach ₹131 Cr by FY28. Debtor days 227 (Mar-26); inventory days 573 (Mar-26) and 2,432 (Sep-26). None of the IPO money repays debt."
+},
+{
+"ipo": "yogiraj",
+"key": "market",
+"text": "Market share not found. Peers per RHP: Lakshya Powertech 9.9x and Parth Electricals 44.0x. Post-issue P/E ≈15.7x on FY26 PAT (≈28.7x on annualised H1 FY27); mcap ₹179 Cr."
+},
+{
+"ipo": "yogiraj",
+"key": "management",
+"text": "Founder-MD Ravindra Nene (≈99.9% pre-issue) with son Rohan Nene (CTO), Yogesh Deshmukh (COO), Prasanna Date and Madhura Nene. Promoter holding 99.96% → 70.48%. Board reshuffled in Dec 2025 before the IPO."
+},
+{
+"ipo": "yogiraj",
+"key": "relatedParty",
+"text": "Interest-free promoter loans ₹1.9 Cr (Sep-26). Suyog Associates, a proprietorship of the COO's wife, got ₹3.66 Cr of sub-contracting in H1 FY27 and owes ₹2.28 Cr of advances. 44.14 lakh bonus shares sit in the promoter lock-in."
+},
+{
+"ipo": "yogiraj",
+"key": "legal",
+"text": "Service-tax demands of ≈₹137.9 Cr plus interest from two old JVs with Pratibha Industries — more than 3x net worth; company says it held 0.01% and the lead partner is liable; stayed by Gujarat HC, next hearing 2 Feb 2027. Contingent liabilities ≈65% of net worth. 70 EPF remittance delays (one 1,175 days late)."
+},
+{
+"ipo": "yogiraj",
+"key": "industry",
+"text": "Power distribution upgrades (RDSS), smart-city and water-pumping projects keep government tender flow strong in Maharashtra. But state payments are slow, margins are competitive, and working capital is heavy."
+},
+{
+"ipo": "yogiraj",
+"key": "bull",
+"text": "Analyst estimate: FY29 revenue ≈₹150 Cr, PAT ≈₹17 Cr if the ₹185 Cr pipeline converts and margins stay near 20%."
+},
+{
+"ipo": "yogiraj",
+"key": "base",
+"text": "Analyst estimate: FY29 revenue ≈₹120 Cr, PAT ≈₹10 Cr with margins easing to ≈15% and receivables still heavy."
+},
+{
+"ipo": "yogiraj",
+"key": "bear",
+"text": "Analyst estimate: FY29 revenue ≈₹80 Cr, PAT ≈₹3 Cr if tender wins stay low, payments stall, or the service-tax case goes against the company."
+},
+{
+"ipo": "yogiraj",
+"key": "reservation",
+"text": "Fixed-price issue with no QIB or anchor quota. Net offer 61,76,000 shares: NII 30,88,000 (50%), retail 30,88,000 (50%). Market maker 3,34,400 shares (5.14%)."
 }
 ],
 "lists": [
-{
-"ipo": "shree",
-"kind": "reason",
-"n": 1,
-"text": "Weak earnings quality: FY26 profit doubled before the IPO but cumulative operating cash flow is near zero and stub margins halved."
-},
-{
-"ipo": "shree",
-"kind": "reason",
-"n": 2,
-"text": "Expensive: ≈23x post-issue P/E, 6.9x book, ≈17x EV/EBITDA vs listed peers at 14–18x, for a 3-year-old, highly indebted commodity processor with 97% top-5 customer concentration."
-},
-{
-"ipo": "shree",
-"kind": "reason",
-"n": 3,
-"text": "Weak demand: 0.40x on day 1 (retail 0.21x), almost no QIB/anchor validation, untested lead manager; ₹20 GMP isn't backed by subscription."
-},
-{
-"ipo": "shree",
-"kind": "risk",
-"n": 1,
-"text": "Agro-commodity and seasonal risk: cane supply, prices and monsoon drive crushing days and margins; ≈94% of sales from one product."
-},
-{
-"ipo": "shree",
-"kind": "risk",
-"n": 2,
-"text": "Leverage and liquidity: ₹75–90 Cr debt, current ratio below 1, ₹25 Cr on-demand promoter loans."
-},
-{
-"ipo": "shree",
-"kind": "risk",
-"n": 3,
-"text": "Governance and thin SME trading: concentrated customers, group-company history, politically active promoter, new board, GMP-driven listing swings."
-},
-{
-"ipo": "shree",
-"kind": "flag",
-"n": 1,
-"text": "Operating cash flow ≈₹0.5 Cr over FY24–26 vs ₹20.2 Cr PAT"
-},
-{
-"ipo": "shree",
-"kind": "flag",
-"n": 2,
-"text": "PAT +111% in FY26 just before the IPO; stub EBITDA margin then fell 27% → 13%"
-},
-{
-"ipo": "shree",
-"kind": "flag",
-"n": 3,
-"text": "D/E 3.59x; 52% of the issue goes to debt repayment, not growth"
-},
-{
-"ipo": "shree",
-"kind": "flag",
-"n": 4,
-"text": "Top 5 customers = 97.45% of revenue"
-},
-{
-"ipo": "shree",
-"kind": "flag",
-"n": 5,
-"text": "QIB quota only 1% and no anchor book — the 4.27x QIB print means little"
-},
-{
-"ipo": "shree",
-"kind": "flag",
-"n": 6,
-"text": "Lead manager has no SME listing record on chittorgarh (2024–26)"
-},
-{
-"ipo": "shree",
-"kind": "flag",
-"n": 7,
-"text": "Promoters left group company Agritech 2 days before DRHP; board formed in 2026; DRHP refiled"
-},
-{
-"ipo": "shree",
-"kind": "flag",
-"n": 8,
-"text": "GMP jumped ₹0 → ₹20 in two days while retail subscription was 0.21x"
-},
-{
-"ipo": "shree",
-"kind": "flag",
-"n": 9,
-"text": "Sources disagree on the debt-repayment amount (₹37.5 Cr vs ₹48.5 Cr)"
-},
 {
 "ipo": "airpro",
 "kind": "reason",
@@ -1053,94 +2877,1099 @@
 "text": "Top 10 customers 77% and top 10 suppliers 80%"
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
 "kind": "reason",
 "n": 1,
-"text": "Fair to cheap valuation: ≈13–14x post-issue P/E and ≈6.8x EV/EBITDA vs peers 12–19x, real revenue (₹211 Cr), steady 13–14% PAT margins and quality anchors (Old Bridge, SageOne, MIT)."
+"text": "Real fast growth with good returns (RoNW ≈42%) and a fair price: ≈15x post-issue FY26 earnings, at the low end of jewellery peers."
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
 "kind": "reason",
 "n": 2,
-"text": "Allottees: GMP has fallen to ₹20 (≈8%), so expect a modest listing gain; consider booking half on listing and exiting if it trades below ₹245."
+"text": "But cash flow is badly negative and debt has grown tenfold in two years — growth is being funded by borrowing."
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
 "kind": "reason",
 "n": 3,
-"text": "Non-allottees: don't chase on listing day; consider only after price settles, ideally near ₹260–270 (≈14–15x FY26), and after the first results confirm growth and lower debt."
+"text": "Weak listing signal: GMP only ₹2 (≈2%), and total subscription 0.70x by Day 2 evening (retail 0.40x)."
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
+"kind": "reason",
+"n": 4,
+"text": "First IPO for the lead manager and small, little-known anchors — wait for the final-day NII/QIB numbers."
+},
+{
+"ipo": "aditya",
 "kind": "risk",
 "n": 1,
-"text": "Debt-funded, asset-heavy model (₹164.7 Cr debt, D/E ≈1.8x, negative free cash flow) exposed to the industrial cycle and interest rates."
+"text": "Extreme customer concentration: top 10 = 91% of H1 FY27 revenue, no contracts."
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
 "kind": "risk",
 "n": 2,
-"text": "Compliance: equipment bought from a promoter-group firm without agreement or e-way bills; unverified ₹16 Cr legal cases; unexplained DRHP refiling."
+"text": "Gold price swings and working-capital strain (negative CFO, D/E 1.07x)."
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
 "kind": "risk",
 "n": 3,
-"text": "SME listing dynamics: thin liquidity, HNI-heavy last-day demand, falling GMP; anchor lock-ins end late Dec 2026 and Feb 2027."
+"text": "Regional concentration (≈50% Gujarat) and fully leased premises."
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
 "kind": "flag",
 "n": 1,
-"text": "GMP fell from ₹67 peak to ₹20 despite 150x subscription"
+"text": "Lead manager SVK Finvalue has no listed IPO before this one — no track record"
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
 "kind": "flag",
 "n": 2,
-"text": "NII 233.7x (bNII 286x) vs QIB 161x; most demand came on the last day"
+"text": "Income +122% and PAT 3x in two years just before the IPO, with negative operating cash flow"
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
 "kind": "flag",
 "n": 3,
-"text": "Related-party equipment purchases without agreement / e-way bills"
+"text": "Borrowings ₹3.27 Cr → ₹37.37 Cr in about 2.5 years"
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
 "kind": "flag",
 "n": 4,
-"text": "Capex ≈₹188 Cr vs CFO ≈₹115 Cr over FY24–26; debt up from ₹93 Cr to ₹165 Cr"
+"text": "Top 10 customers 91% of revenue, top 10 suppliers 77%"
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
 "kind": "flag",
 "n": 5,
-"text": "Unverified ₹16 Cr legal cases; 2025 DRHP not taken forward"
+"text": "Anchor book only ₹6.27 Cr from three small funds; Krushnam Nexus also anchors Mother Agri Food this week"
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
 "kind": "flag",
 "n": 6,
-"text": "Subscription totals differ across sources (139.8x vs 150.5x)"
+"text": "Company formed in 2024 from a partnership — short corporate history"
+},
+{
+"ipo": "aditya",
+"kind": "flag",
+"n": 7,
+"text": "Object amounts changed from DRHP (working capital ₹26.25 → ₹31.15 Cr; machinery ₹4.22 → ₹4.78 Cr)"
+},
+{
+"ipo": "alps",
+"kind": "reason",
+"n": 1,
+"text": "Real, fast-growing business at a low headline price: 12.7x FY26 PAT, 5.6x annualised H1 FY27, ROE ≈46%."
+},
+{
+"ipo": "alps",
+"kind": "reason",
+"n": 2,
+"text": "But it is a one-brand reseller on a ≈2% EBITDA margin, with negative operating cash flow in FY24 and FY26 — the low P/E reflects that risk."
+},
+{
+"ipo": "alps",
+"kind": "reason",
+"n": 3,
+"text": "Grey market shows no premium yet (₹0) and the lead manager's recent issues are mixed; wait for anchor names and QIB/NII demand."
+},
+{
+"ipo": "alps",
+"kind": "risk",
+"n": 1,
+"text": "Total dependence on one global brand (agreement to May 2029) and two suppliers (99.96% of purchases)."
+},
+{
+"ipo": "alps",
+"kind": "risk",
+"n": 2,
+"text": "Thin margins and heavy working capital: receivables ₹60.65 Cr, 18.30 Cr recallable unsecured loans, buyer-finance guarantee of 50% of dues."
+},
+{
+"ipo": "alps",
+"kind": "risk",
+"n": 3,
+"text": "Geographic and product concentration: Kerala ≈73%, smartphones ≈94% of sales."
+},
+{
+"ipo": "alps",
+"kind": "flag",
+"n": 1,
+"text": "H1 FY27 PAT (₹18.62 Cr) already exceeds full-year FY26 (₹16.53 Cr), which itself was +113% — sharp profit jump just before IPO"
+},
+{
+"ipo": "alps",
+"kind": "flag",
+"n": 2,
+"text": "₹92 Cr (8% of FY26 sales) sold to promoter firm Aldous Glare Trade & Exports; non-compete with another promoter firm signed only on 28 Sep 2026"
+},
+{
+"ipo": "alps",
+"kind": "flag",
+"n": 3,
+"text": "Operating cash flow negative in FY26 (−₹18.27 Cr) despite record profit"
+},
+{
+"ipo": "alps",
+"kind": "flag",
+"n": 4,
+"text": "NCLT application for delay in adopting audited accounts; ROC penalty (Sep 2026) under appeal"
+},
+{
+"ipo": "alps",
+"kind": "flag",
+"n": 5,
+"text": "Promoters' cost ₹0.53–1.42/share after 12:1 bonus in Apr 2026 vs IPO price ₹118"
+},
+{
+"ipo": "alps",
+"kind": "flag",
+"n": 6,
+"text": "Market maker Hem Finlease shares the Hem name with lead manager Hem Securities (check RHP for group link)"
+},
+{
+"ipo": "alps",
+"kind": "flag",
+"n": 7,
+"text": "Hem Securities' recent SME IPOs: 2 of last 5 listed flat and are down 34–40% (Century Business Media, Raksan Transformers)"
+},
+{
+"ipo": "alps",
+"kind": "flag",
+"n": 8,
+"text": "Free sources disagree on key ratios (e.g. D/E 0.51 vs 1.17, ROE 41–59%); principal brand not named"
+},
+{
+"ipo": "balajeetapes",
+"kind": "reason",
+"n": 1,
+"text": "Weak demand from informed money: NII portion only 0.60x subscribed; overall 2.61x came almost all from individual investors (4.59x)."
+},
+{
+"ipo": "balajeetapes",
+"kind": "reason",
+"n": 2,
+"text": "Grey market shows no premium (₹0 on investorgain and ipomarket), so no listing cushion."
+},
+{
+"ipo": "balajeetapes",
+"kind": "reason",
+"n": 3,
+"text": "Earnings quality is doubtful: PAT margin jumped from 11% to 20–24% just before the IPO while cash flow lagged and receivables stretched to ≈144 days."
+},
+{
+"ipo": "balajeetapes",
+"kind": "reason",
+"n": 4,
+"text": "One customer made up ≈42% of H1 Sep-26 revenue and Assam ≈81% — fragile base for a 22x P/E."
+},
+{
+"ipo": "balajeetapes",
+"kind": "reason",
+"n": 5,
+"text": "Lead manager's two recent SME IPOs are down 15–39% from issue price."
+},
+{
+"ipo": "balajeetapes",
+"kind": "risk",
+"n": 1,
+"text": "Customer concentration: top customer 41.8%, top 10 68.5% of H1 Sep-26 revenue, no long-term contracts."
+},
+{
+"ipo": "balajeetapes",
+"kind": "risk",
+"n": 2,
+"text": "Geographic and product concentration: Assam ≈81% of sales, BOPP tape ≈49%."
+},
+{
+"ipo": "balajeetapes",
+"kind": "risk",
+"n": 3,
+"text": "Execution risk: ₹9.35 Cr capex on plants not yet built; low utilisation on some existing lines."
+},
+{
+"ipo": "balajeetapes",
+"kind": "risk",
+"n": 4,
+"text": "Working-capital stress: receivables ≈144 days, borrowings up from ₹2.6 Cr to ₹6.6 Cr in six months."
+},
+{
+"ipo": "balajeetapes",
+"kind": "risk",
+"n": 5,
+"text": "Thin SME liquidity after listing with a ₹2.74 lakh minimum ticket."
+},
+{
+"ipo": "balajeetapes",
+"kind": "flag",
+"n": 1,
+"text": "Sudden profit and margin jump before IPO: PAT margin 11% (FY25) → 20% (FY26) → 24% (H1 FY27)"
+},
+{
+"ipo": "balajeetapes",
+"kind": "flag",
+"n": 2,
+"text": "Operating cash flow only ≈26% of FY26 PAT; negative in FY24"
+},
+{
+"ipo": "balajeetapes",
+"kind": "flag",
+"n": 3,
+"text": "Single customer jumped from 14% to 42% of revenue in H1 Sep-26"
+},
+{
+"ipo": "balajeetapes",
+"kind": "flag",
+"n": 4,
+"text": "Company converted to public limited only in March 2025; FY26 is consolidated vs standalone earlier years (not like-for-like)"
+},
+{
+"ipo": "balajeetapes",
+"kind": "flag",
+"n": 5,
+"text": "Group firm Shree Balajee Tapes Pvt Ltd acquired in 2026 just before IPO; price not found"
+},
+{
+"ipo": "balajeetapes",
+"kind": "flag",
+"n": 6,
+"text": "Promoters face 6 tax proceedings (₹81.55 lakh)"
+},
+{
+"ipo": "balajeetapes",
+"kind": "flag",
+"n": 7,
+"text": "NII portion undersubscribed (0.60x) — weak non-retail demand"
+},
+{
+"ipo": "balajeetapes",
+"kind": "flag",
+"n": 8,
+"text": "Lead manager Credora's last two SME IPOs: TNA Solutions −39%, Amtech Esters −15% from issue"
+},
+{
+"ipo": "cloudint",
+"kind": "reason",
+"n": 1,
+"text": "Final book was lopsided: bNII 113.8x but retail only 2.4x on a 74% retail quota — the grey market shows ₹0 premium despite '21x'."
+},
+{
+"ipo": "cloudint",
+"kind": "reason",
+"n": 2,
+"text": "Profits tripled just before the IPO while operating cash flow turned sharply negative (−₹13.1 Cr FY26)."
+},
+{
+"ipo": "cloudint",
+"kind": "reason",
+"n": 3,
+"text": "Lead manager's only earlier SME IPO (K K Silk Mills) listed −15.8% and is down ≈79%."
+},
+{
+"ipo": "cloudint",
+"kind": "reason",
+"n": 4,
+"text": "P/E ≈14x looks cheap only if the FY26 26.6% EBITDA margin is real and lasting."
+},
+{
+"ipo": "cloudint",
+"kind": "risk",
+"n": 1,
+"text": "Extreme client concentration (top 10 ≈99% of FY25 revenue) and no long-term contracts."
+},
+{
+"ipo": "cloudint",
+"kind": "risk",
+"n": 2,
+"text": "Working-capital drain: negative CFO, rising debt (₹25 Cr at Jun-26)."
+},
+{
+"ipo": "cloudint",
+"kind": "risk",
+"n": 3,
+"text": "Heavy reliance on sub-contracting and on Tamil Nadu; thin listing-day demand from retail."
+},
+{
+"ipo": "cloudint",
+"kind": "flag",
+"n": 1,
+"text": "Sudden profit jump: PAT +157% in FY26, EBITDA margin 9.5% → 26.6%"
+},
+{
+"ipo": "cloudint",
+"kind": "flag",
+"n": 2,
+"text": "Profit not backed by cash: CFO −₹13.1 Cr (FY26), −₹5.7 Cr (Q1 FY27)"
+},
+{
+"ipo": "cloudint",
+"kind": "flag",
+"n": 3,
+"text": "1.15 Cr bonus shares issued 8 May 2026, just before the DRHP"
+},
+{
+"ipo": "cloudint",
+"kind": "flag",
+"n": 4,
+"text": "Promoters selling ₹6.6 Cr in OFS"
+},
+{
+"ipo": "cloudint",
+"kind": "flag",
+"n": 5,
+"text": "Subscription driven by bNII (113.8x) with weak retail (2.4x); GMP ₹0"
+},
+{
+"ipo": "cloudint",
+"kind": "flag",
+"n": 6,
+"text": "Lead manager has one prior SME IPO, down ≈79%"
+},
+{
+"ipo": "cloudint",
+"kind": "flag",
+"n": 7,
+"text": "Compliance lapses: late RoC, PF/ESIC, GST filings"
+},
+{
+"ipo": "cloudint",
+"kind": "flag",
+"n": 8,
+"text": "Objects listed total only ≈₹26 Cr of ₹36.4 Cr fresh money; GCP amount not found"
+},
+{
+"ipo": "dasra",
+"kind": "reason",
+"n": 1,
+"text": "Key numbers missing from free sources: FY26 and H1 FY27 financials, cash flow, market maker and legal cases — not enough to judge."
+},
+{
+"ipo": "dasra",
+"kind": "reason",
+"n": 2,
+"text": "Lead manager Mark Corporate's recent SME IPOs listed at a loss (Panchatv −8%, Riyaasat −20%) and several are down 24–73%."
+},
+{
+"ipo": "dasra",
+"kind": "reason",
+"n": 3,
+"text": "No grey-market premium (₹0) and ₹27.7 Cr (38%) of the issue has no stated use in the summaries."
+},
+{
+"ipo": "dasra",
+"kind": "reason",
+"n": 4,
+"text": "Positives: profitable working hospital with 37% EBITDA margin and debt repayment from the IPO — worth a re-look if the RHP numbers are confirmed."
+},
+{
+"ipo": "dasra",
+"kind": "risk",
+"n": 1,
+"text": "Single hospital in one town: any disruption, doctor exit or new competitor hits all revenue."
+},
+{
+"ipo": "dasra",
+"kind": "risk",
+"n": 2,
+"text": "Dependence on government schemes (RGHS, MAA, ESIC) whose rates are fixed and payments can be slow."
+},
+{
+"ipo": "dasra",
+"kind": "risk",
+"n": 3,
+"text": "Premises leased from promoter; business only bought into the listed company in Mar 2024 — short history as a company."
+},
+{
+"ipo": "dasra",
+"kind": "flag",
+"n": 1,
+"text": "Lead manager Mark Corporate: Panchatv Bharat listed −8% and is −73%; LGT Business −67%; Riyaasat listed −20%"
+},
+{
+"ipo": "dasra",
+"kind": "flag",
+"n": 2,
+"text": "Reservation reported as only ≈1% QIB and ≈72% retail — unusual for a book-built issue; mostly small investors"
+},
+{
+"ipo": "dasra",
+"kind": "flag",
+"n": 3,
+"text": "₹27.7 Cr of the ₹72.75 Cr issue not allocated to any named object in free summaries"
+},
+{
+"ipo": "dasra",
+"kind": "flag",
+"n": 4,
+"text": "Hospital premises leased from promoter; business transferred from promoters' set-up in Mar 2024"
+},
+{
+"ipo": "dasra",
+"kind": "flag",
+"n": 5,
+"text": "EBITDA margin ≈37% and RoNW 43–55% are unusually high for a single tier-3 hospital"
+},
+{
+"ipo": "dasra",
+"kind": "flag",
+"n": 6,
+"text": "DRHP filed Dec 2024, withdrawn and refiled Sep 2025"
+},
+{
+"ipo": "dasra",
+"kind": "flag",
+"n": 7,
+"text": "Data conflicts: lot 600 vs 1,200 shares across sites; EPS ₹14.70 vs ₹19.83; FY26 financials not published on free pages"
+},
+{
+"ipo": "govindah",
+"kind": "reason",
+"n": 1,
+"text": "No grey-market premium (₹0) the day before opening, so little listing cushion."
+},
+{
+"ipo": "govindah",
+"kind": "reason",
+"n": 2,
+"text": "Profits rose fast but cash did not: operating cash flow negative in FY24–FY26 (FY26 −₹13.9 Cr vs PAT ₹12.2 Cr)."
+},
+{
+"ipo": "govindah",
+"kind": "reason",
+"n": 3,
+"text": "Lead manager Corpwis' last six SME IPOs are all below issue price (−21% to −83%)."
+},
+{
+"ipo": "govindah",
+"kind": "reason",
+"n": 4,
+"text": "Top 5 customers ≈71% of FY26 revenue and 100% of business in one state."
+},
+{
+"ipo": "govindah",
+"kind": "reason",
+"n": 5,
+"text": "22.3x FY26 P/E is rich next to recent SME food IPOs at 10–12x; wait for subscription and anchor-less QIB data."
+},
+{
+"ipo": "govindah",
+"kind": "risk",
+"n": 1,
+"text": "Working capital: ₹33 Cr of IPO money goes to working capital, showing cash is tied up; negative CFO may continue."
+},
+{
+"ipo": "govindah",
+"kind": "risk",
+"n": 2,
+"text": "Concentration: top 5 customers ≈71%, milk ≈98% of revenue, all in Madhya Pradesh."
+},
+{
+"ipo": "govindah",
+"kind": "risk",
+"n": 3,
+"text": "Milk procurement price and seasonal supply swings on a ≈5% net margin."
+},
+{
+"ipo": "govindah",
+"kind": "risk",
+"n": 4,
+"text": "Leverage: ≈₹50 Cr borrowings, D/E 1.17x before the IPO."
+},
+{
+"ipo": "govindah",
+"kind": "risk",
+"n": 5,
+"text": "Food-safety/FSSAI and contamination risk in dairy."
+},
+{
+"ipo": "govindah",
+"kind": "flag",
+"n": 1,
+"text": "Earlier DRHP with NSE Emerge withdrawn before refiling on BSE SME"
+},
+{
+"ipo": "govindah",
+"kind": "flag",
+"n": 2,
+"text": "Sharp profit jump before IPO: PAT ₹3.3 Cr (FY24) → ₹12.2 Cr (FY26) → ≈₹17 Cr annualised"
+},
+{
+"ipo": "govindah",
+"kind": "flag",
+"n": 3,
+"text": "Operating cash flow negative every full year (FY26 −₹13.9 Cr) despite rising profits"
+},
+{
+"ipo": "govindah",
+"kind": "flag",
+"n": 4,
+"text": "Lead manager Corpwis: 0 of last 6 SME IPOs above issue price (avg ≈−52%)"
+},
+{
+"ipo": "govindah",
+"kind": "flag",
+"n": 5,
+"text": "Bank stock statements did not fully match books (RHP risk factor)"
+},
+{
+"ipo": "govindah",
+"kind": "flag",
+"n": 6,
+"text": "Top 5 customers 70.8% of FY26 revenue — unusual for a retail milk brand"
+},
+{
+"ipo": "govindah",
+"kind": "flag",
+"n": 7,
+"text": "Bonus issue before IPO (per chittorgarh note on adjusted EPS); details not found"
+},
+{
+"ipo": "govindah",
+"kind": "flag",
+"n": 8,
+"text": "Sources disagree on objects (debt repayment ₹9.79 Cr vs ₹14.60 Cr) and FY25 EBITDA (₹16.07 vs ₹16.99 Cr)"
+},
+{
+"ipo": "metatech",
+"kind": "reason",
+"n": 1,
+"text": "Profit history is very short and margins jumped from 11% to 67% in two years — hard to trust for a ₹61 Cr company."
+},
+{
+"ipo": "metatech",
+"kind": "reason",
+"n": 2,
+"text": "Lead manager Finshore's 2026 SME IPOs have mostly fallen hard (Dudani −72%, Skytech −71%, Himalayan Solar −38%)."
+},
+{
+"ipo": "metatech",
+"kind": "reason",
+"n": 3,
+"text": "No grey-market premium (₹0), tiny issue, no institutional book to check demand quality; part of the money (₹3.23 Cr) goes to a promoter via OFS."
+},
+{
+"ipo": "metatech",
+"kind": "reason",
+"n": 4,
+"text": "Positives: debt-free and real operating cash flow (₹5.84 Cr in FY26) — keeps this a watch, not a hard no on the business itself."
+},
+{
+"ipo": "metatech",
+"kind": "risk",
+"n": 1,
+"text": "LeminAi depends on Meta's WhatsApp API and telecom RCS pricing; a policy change could hit most of revenue."
+},
+{
+"ipo": "metatech",
+"kind": "risk",
+"n": 2,
+"text": "Rising concentration: top 10 customers 50% and top 3 suppliers 91% in Q1 FY27; UP ≈53% of sales."
+},
+{
+"ipo": "metatech",
+"kind": "risk",
+"n": 3,
+"text": "Most IPO money (₹9.51 Cr) buys offices and studios; 53% to be spent in FY28–30, no orders placed, no appraisal."
+},
+{
+"ipo": "metatech",
+"kind": "flag",
+"n": 1,
+"text": "Sharp profit jump before IPO: PAT ₹0.10 Cr (FY24) → ₹4.16 Cr (FY26); EBITDA margin 11.5% → 67%"
+},
+{
+"ipo": "metatech",
+"kind": "flag",
+"n": 2,
+"text": "Lead manager Finshore's recent SME IPOs mostly down 38–72% (Dudani Retail, Skytech Infinite, Himalayan Solar)"
+},
+{
+"ipo": "metatech",
+"kind": "flag",
+"n": 3,
+"text": "Promoter OFS of ₹3.23 Cr; promoters' cost ≈₹0.05/share after 200:1 bonus (Mar 2026)"
+},
+{
+"ipo": "metatech",
+"kind": "flag",
+"n": 4,
+"text": "Three promoter relatives refused to share information; added to promoter group on SEBI direction"
+},
+{
+"ipo": "metatech",
+"kind": "flag",
+"n": 5,
+"text": "ROC penalty (Feb 2026) for business outside objects clause; delayed ROC filings and tax returns"
+},
+{
+"ipo": "metatech",
+"kind": "flag",
+"n": 6,
+"text": "Tiny float: ₹16 Cr issue, ≈₹21 Cr public holding at issue price — easy to move"
+},
+{
+"ipo": "metatech",
+"kind": "flag",
+"n": 7,
+"text": "Fresh issue figure differs: ₹12.95 Cr (prospectus) vs ₹12.14 Cr (investorgain)"
+},
+{
+"ipo": "motheragri",
+"kind": "reason",
+"n": 1,
+"text": "Cheap-looking valuation (≈12.4x post-issue FY26 earnings) and steady growth for three years with a plant near full capacity."
+},
+{
+"ipo": "motheragri",
+"kind": "reason",
+"n": 2,
+"text": "But it is a low-margin, highly concentrated Gujarat trading business with related-party purchases and compliance lapses."
+},
+{
+"ipo": "motheragri",
+"kind": "reason",
+"n": 3,
+"text": "Grey market shows no listing premium (GMP ₹0) and demand was modest: 3.79x on the last evening (NII 7.16x, retail 3.45x) per investorgain."
+},
+{
+"ipo": "motheragri",
+"kind": "reason",
+"n": 4,
+"text": "Lead manager Finshore's recent SME listings are mostly flat or negative — listing gain looks unlikely."
+},
+{
+"ipo": "motheragri",
+"kind": "risk",
+"n": 1,
+"text": "Customer and supplier concentration (top 10 customers ≈90% and top 10 suppliers ≈99% in Q1 FY26), single plant, Gujarat only."
+},
+{
+"ipo": "motheragri",
+"kind": "risk",
+"n": 2,
+"text": "Crop and price risk on ≈4–5% net margins; seasonal working capital needs."
+},
+{
+"ipo": "motheragri",
+"kind": "risk",
+"n": 3,
+"text": "Related-party purchases, delayed statutory dues and promoter guarantees."
+},
+{
+"ipo": "motheragri",
+"kind": "flag",
+"n": 1,
+"text": "Lead manager Finshore: 4 of its last 7 listed SME IPOs opened below issue price (Himalayan Solar −17.5%, Dudani Retail −13.8%)"
+},
+{
+"ipo": "motheragri",
+"kind": "flag",
+"n": 2,
+"text": "Purchases from promoter-linked firms (Vasu Enterprise ≈30% of FY24 purchases)"
+},
+{
+"ipo": "motheragri",
+"kind": "flag",
+"n": 3,
+"text": "ROC filing discrepancies and delayed statutory filings/dues"
+},
+{
+"ipo": "motheragri",
+"kind": "flag",
+"n": 4,
+"text": "PAT jumped ≈4x in FY24 right after incorporation (from ₹1.15 Cr to ₹4.51 Cr)"
+},
+{
+"ipo": "motheragri",
+"kind": "flag",
+"n": 5,
+"text": "Top 10 suppliers 99% and top 10 customers 90% in Q1 FY26"
+},
+{
+"ipo": "motheragri",
+"kind": "flag",
+"n": 6,
+"text": "Anchor book of small little-known funds (₹7.48 Cr); Krushnam Nexus also anchors Aditya Creative Ornaments"
+},
+{
+"ipo": "motheragri",
+"kind": "flag",
+"n": 7,
+"text": "Use of IPO money differs across sources: capex ₹12.40 Cr vs ₹10.36 Cr"
+},
+{
+"ipo": "motheragri",
+"kind": "flag",
+"n": 8,
+"text": "One aggregator mentions pending criminal matters involving promoters (unconfirmed)"
+},
+{
+"ipo": "shreyas",
+"kind": "reason",
+"n": 1,
+"text": "Real export business with positive FY26 operating cash flow (₹22 Cr) and low bank debt; P/E ≈11x on FY26."
+},
+{
+"ipo": "shreyas",
+"kind": "reason",
+"n": 2,
+"text": "But one US buyer is 58% of revenue and FY26 margins look like a peak — Q1 FY27 margin already fell back to 16.5%."
+},
+{
+"ipo": "shreyas",
+"kind": "reason",
+"n": 3,
+"text": "Modest demand: 7.8x overall, QIB only 3.5x, GMP flat at ₹3 (≈4%) — little listing cushion."
+},
+{
+"ipo": "shreyas",
+"kind": "reason",
+"n": 4,
+"text": "Lead manager Gretex has a long record (62 SME IPOs, 79% listed with gains) but ≈61% trade below issue price now."
+},
+{
+"ipo": "shreyas",
+"kind": "risk",
+"n": 1,
+"text": "Customer concentration: top customer 58%, top 10 99%, only 21 customers."
+},
+{
+"ipo": "shreyas",
+"kind": "risk",
+"n": 2,
+"text": "Export, tariff and steel-price exposure with ≈26% capacity use."
+},
+{
+"ipo": "shreyas",
+"kind": "risk",
+"n": 3,
+"text": "Related-party dealings with the promoter (property purchase, ₹9.9 Cr demand loan)."
+},
+{
+"ipo": "shreyas",
+"kind": "flag",
+"n": 1,
+"text": "Margin spike in FY26 (EBITDA 28.5%) while revenue fell 14%; reversed in Q1 FY27"
+},
+{
+"ipo": "shreyas",
+"kind": "flag",
+"n": 2,
+"text": "₹19 Cr land/factory bought from promoter in FY26"
+},
+{
+"ipo": "shreyas",
+"kind": "flag",
+"n": 3,
+"text": "Promoter demand loan ₹9.89 Cr at 12% interest"
+},
+{
+"ipo": "shreyas",
+"kind": "flag",
+"n": 4,
+"text": "One customer = 58% of revenue, top 10 = 99%"
+},
+{
+"ipo": "shreyas",
+"kind": "flag",
+"n": 5,
+"text": "Business is a 2023 takeover of the promoter's proprietorship — short standalone record"
+},
+{
+"ipo": "shreyas",
+"kind": "flag",
+"n": 6,
+"text": "Anchor book is small SME-focused funds only"
+},
+{
+"ipo": "shreyas",
+"kind": "flag",
+"n": 7,
+"text": "Promoter is chairman, MD and CFO at once; late DIR-12 filing; US subsidiary not consolidated"
+},
+{
+"ipo": "shreyas",
+"kind": "flag",
+"n": 8,
+"text": "Objects changed from DRHP (₹2.66 Cr capex, ₹35 Cr WC) to RHP (₹3 Cr, ₹27 Cr); GCP amount not disclosed"
+},
+{
+"ipo": "sobo",
+"kind": "reason",
+"n": 1,
+"text": "Earnings fell sharply in FY26 (income −67%, PAT −53%); the price assumes the 4-month recovery lasts."
+},
+{
+"ipo": "sobo",
+"kind": "reason",
+"n": 2,
+"text": "Expensive: ≈46x FY26 post-issue earnings vs 8–10x for listed SME peers."
+},
+{
+"ipo": "sobo",
+"kind": "reason",
+"n": 3,
+"text": "Weak demand so far: only 0.24x subscribed by Day 2 evening (retail 0.42x, NII 0.06x), even though GMP rose to ₹12."
+},
+{
+"ipo": "sobo",
+"kind": "reason",
+"n": 4,
+"text": "Chanakya rates it 'Wait and Watch' (2/5) citing volatile profits and rising debt."
+},
+{
+"ipo": "sobo",
+"kind": "risk",
+"n": 1,
+"text": "Revenue depends on a few platforms/broadcasters and on winning new commissions each year."
+},
+{
+"ipo": "sobo",
+"kind": "risk",
+"n": 2,
+"text": "Negative cash flows and rising borrowings; most IPO money goes to working capital."
+},
+{
+"ipo": "sobo",
+"kind": "risk",
+"n": 3,
+"text": "Thin trading after listing: small issue, fixed price, lead manager is also the market maker."
+},
+{
+"ipo": "sobo",
+"kind": "flag",
+"n": 1,
+"text": "Profit collapsed in FY26, then 4 months to Jul-26 nearly matched all of FY26 just before the IPO"
+},
+{
+"ipo": "sobo",
+"kind": "flag",
+"n": 2,
+"text": "GMP rose ₹0 → ₹12 while subscription stayed very low (0.24x) — grey-market price not backed by demand"
+},
+{
+"ipo": "sobo",
+"kind": "flag",
+"n": 3,
+"text": "Lead manager and market maker are the same firm (Comfort Securities)"
+},
+{
+"ipo": "sobo",
+"kind": "flag",
+"n": 4,
+"text": "Lead manager's last two SME IPOs listed flat (S.K. Offset +0.8%, Vinit Mobile −1.9%)"
+},
+{
+"ipo": "sobo",
+"kind": "flag",
+"n": 5,
+"text": "Negative operating cash flow; borrowings up ≈80% since Mar-25"
+},
+{
+"ipo": "sobo",
+"kind": "flag",
+"n": 6,
+"text": "Related-party dealings and group firms in the same business; some promoter-group relatives withheld disclosure information"
+},
+{
+"ipo": "sobo",
+"kind": "flag",
+"n": 7,
+"text": "Consolidated vs standalone figures differ (FY25 borrowings ₹6.41 vs ₹2.96 Cr; net worth ₹14.41 vs ₹13.76 Cr in different sources)"
+},
+{
+"ipo": "vishwas",
+"kind": "reason",
+"n": 1,
+"text": "Listed at ₹96 (+6.7%) and closed day 1 at ₹100.80 (+12%), above the ₹2.5 grey-market hint."
+},
+{
+"ipo": "vishwas",
+"kind": "reason",
+"n": 2,
+"text": "Healthy final demand: 9.65x overall with NII 19x, retail 8.8x."
+},
+{
+"ipo": "vishwas",
+"kind": "reason",
+"n": 3,
+"text": "FY26 P/E 17x is reasonable vs peers, but Q1 FY27 earnings imply ≈30x."
+},
+{
+"ipo": "vishwas",
+"kind": "reason",
+"n": 4,
+"text": "Commodity business with ≈1.6% net margin, negative cash flow and a big refinery still to be funded — hold view NEUTRAL."
+},
+{
+"ipo": "vishwas",
+"kind": "risk",
+"n": 1,
+"text": "Thin margins: ≈2.5% EBITDA, ≈1.6% PAT; small oil-price moves can wipe profit."
+},
+{
+"ipo": "vishwas",
+"kind": "risk",
+"n": 2,
+"text": "Refinery execution: ₹59.8 Cr project, no orders placed, several licences pending, ₹3.61 Cr funding gap unexplained."
+},
+{
+"ipo": "vishwas",
+"kind": "risk",
+"n": 3,
+"text": "Profit fall: Q1 FY27 annualised PAT ≈44% below FY26."
+},
+{
+"ipo": "vishwas",
+"kind": "risk",
+"n": 4,
+"text": "Negative operating cash flow in FY24 and FY25."
+},
+{
+"ipo": "vishwas",
+"kind": "risk",
+"n": 5,
+"text": "Low utilisation of existing mustard capacity (≈30%)."
+},
+{
+"ipo": "vishwas",
+"kind": "flag",
+"n": 1,
+"text": "Revenue tripled in FY25 and PAT +85% in FY26 just before the IPO; Q1 FY27 already slowing"
+},
+{
+"ipo": "vishwas",
+"kind": "flag",
+"n": 2,
+"text": "Company only incorporated March 2023 despite 'three-decade legacy' marketing"
+},
+{
+"ipo": "vishwas",
+"kind": "flag",
+"n": 3,
+"text": "Anchor book filled by three small, little-known funds (Zeta, Krushnam Nexus, Venus Stellar)"
+},
+{
+"ipo": "vishwas",
+"kind": "flag",
+"n": 4,
+"text": "Refinery funding: bank sanctions ₹3.61 Cr above plan, no reconciliation in RHP"
+},
+{
+"ipo": "vishwas",
+"kind": "flag",
+"n": 5,
+"text": "Negative operating cash flow FY24 (−₹8.05 Cr) and FY25"
+},
+{
+"ipo": "vishwas",
+"kind": "flag",
+"n": 6,
+"text": "Net worth table on aggregator sites printed in reverse order — check RHP figures"
+},
+{
+"ipo": "vishwas",
+"kind": "flag",
+"n": 7,
+"text": "Day-1 close at +5% upper circuit on thin SME volumes"
+},
+{
+"ipo": "yogiraj",
+"kind": "reason",
+"n": 1,
+"text": "Weak demand: only 1.75x overall and NII under-subscribed at 0.56x; GMP collapsed from ₹15 to ₹1."
+},
+{
+"ipo": "yogiraj",
+"kind": "reason",
+"n": 2,
+"text": "Reported profits have grown far faster than cash: CFO ₹3.9 Cr vs PAT ₹11.4 Cr in FY26."
+},
+{
+"ipo": "yogiraj",
+"kind": "reason",
+"n": 3,
+"text": "₹138 Cr stayed service-tax demand is over 3x net worth."
+},
+{
+"ipo": "yogiraj",
+"kind": "reason",
+"n": 4,
+"text": "Inventory and receivable days are extreme; working capital keeps rising."
+},
+{
+"ipo": "yogiraj",
+"kind": "risk",
+"n": 1,
+"text": "Single state (Maharashtra ≈98–100%) and government-payment dependence."
+},
+{
+"ipo": "yogiraj",
+"kind": "risk",
+"n": 2,
+"text": "Falling tender win rate (45% → 15%) and an unaudited order book."
+},
+{
+"ipo": "yogiraj",
+"kind": "risk",
+"n": 3,
+"text": "Lead manager Finshore: ≈60% of its SME IPOs trade below issue price; two of its last three are down 38–72%."
+},
+{
+"ipo": "yogiraj",
+"kind": "flag",
+"n": 1,
+"text": "Sudden profit jump: PAT 4x in two years on ≈11% revenue growth; EBITDA margin 11.9% → 22.8%"
+},
+{
+"ipo": "yogiraj",
+"kind": "flag",
+"n": 2,
+"text": "Profit not backed by cash (CFO ₹3.9 Cr vs PAT ₹11.4 Cr in FY26; negative in H1 FY27)"
+},
+{
+"ipo": "yogiraj",
+"kind": "flag",
+"n": 3,
+"text": "Inventory days 2,432 at Sep-26; debtor days 227 at Mar-26"
+},
+{
+"ipo": "yogiraj",
+"kind": "flag",
+"n": 4,
+"text": "₹137.9 Cr service-tax demand (stayed) vs ₹45 Cr net worth"
+},
+{
+"ipo": "yogiraj",
+"kind": "flag",
+"n": 5,
+"text": "Sub-contracting to COO's wife's firm (₹3.66 Cr in H1 FY27)"
+},
+{
+"ipo": "yogiraj",
+"kind": "flag",
+"n": 6,
+"text": "70 late EPF remittances"
+},
+{
+"ipo": "yogiraj",
+"kind": "flag",
+"n": 7,
+"text": "NII portion under-subscribed (0.56x); GMP fell from ₹15 to ₹1"
+},
+{
+"ipo": "yogiraj",
+"kind": "flag",
+"n": 8,
+"text": "Lead manager's recent IPOs: Himalayan Solar −38%, Dudani Retail −72%"
 }
 ],
 "objects": [
-{
-"ipo": "shree",
-"use": "Capex: expand plant 1,250 → 2,000 TCD",
-"cr": 23.54
-},
-{
-"ipo": "shree",
-"use": "Repay HDFC Bank loans",
-"cr": 48.5
-},
-{
-"ipo": "shree",
-"use": "General corporate purposes & issue costs (implied)",
-"cr": 21.62
-},
 {
 "ipo": "airpro",
 "use": "Working capital",
@@ -1192,14 +4021,209 @@
 "cr": 4.5
 },
 {
-"ipo": "watrana",
-"use": "Buy forklifts, aerial platforms & batteries",
-"cr": 98.13
+"ipo": "aditya",
+"use": "Working capital",
+"cr": 31.15
 },
 {
-"ipo": "watrana",
+"ipo": "aditya",
+"use": "Machinery and equipment",
+"cr": 4.78
+},
+{
+"ipo": "aditya",
+"use": "New branches & design studio",
+"cr": 2.1
+},
+{
+"ipo": "aditya",
+"use": "Jewellery design software",
+"cr": 0.62
+},
+{
+"ipo": "aditya",
 "use": "General corporate purposes & issue costs (implied)",
-"cr": 21.97
+"cr": 16.43
+},
+{
+"ipo": "alps",
+"use": "Working capital",
+"cr": 43.5
+},
+{
+"ipo": "alps",
+"use": "General corporate purposes & issue costs (implied)",
+"cr": 13.25
+},
+{
+"ipo": "balajeetapes",
+"use": "Capital expenditure (plant expansion, inks/adhesives, BOPP capacity, solar)",
+"cr": 9.35
+},
+{
+"ipo": "balajeetapes",
+"use": "Working capital",
+"cr": 3.0
+},
+{
+"ipo": "balajeetapes",
+"use": "General corporate purposes & issue costs (implied)",
+"cr": 4.19
+},
+{
+"ipo": "cloudint",
+"use": "Capex for new furniture manufacturing facility",
+"cr": 7.6
+},
+{
+"ipo": "cloudint",
+"use": "Incremental working capital",
+"cr": 15.0
+},
+{
+"ipo": "cloudint",
+"use": "Repay/prepay unsecured borrowings",
+"cr": 3.4
+},
+{
+"ipo": "cloudint",
+"use": "General corporate purposes & issue costs (implied)",
+"cr": 10.43
+},
+{
+"ipo": "cloudint",
+"use": "OFS by promoters Mugundhan Sekar & Ishwarya Packirysamy",
+"cr": 6.6
+},
+{
+"ipo": "dasra",
+"use": "Repay bank loans",
+"cr": 21.0
+},
+{
+"ipo": "dasra",
+"use": "Capital equipment for existing hospital",
+"cr": 10.9
+},
+{
+"ipo": "dasra",
+"use": "Renovation & interiors of existing hospital",
+"cr": 7.15
+},
+{
+"ipo": "dasra",
+"use": "Working capital",
+"cr": 6.0
+},
+{
+"ipo": "dasra",
+"use": "General corporate purposes & issue costs (implied, not itemised)",
+"cr": 27.7
+},
+{
+"ipo": "govindah",
+"use": "Working capital",
+"cr": 33.0
+},
+{
+"ipo": "govindah",
+"use": "Repay borrowings",
+"cr": 9.79
+},
+{
+"ipo": "govindah",
+"use": "Capex: milk collection units & bulk milk coolers",
+"cr": 4.5
+},
+{
+"ipo": "govindah",
+"use": "General corporate purposes & issue costs (implied)",
+"cr": 24.79
+},
+{
+"ipo": "metatech",
+"use": "Capex: offices (Noida, Lucknow), studios, IT equipment",
+"cr": 9.51
+},
+{
+"ipo": "metatech",
+"use": "General corporate purposes",
+"cr": 1.84
+},
+{
+"ipo": "metatech",
+"use": "Issue expenses (company share)",
+"cr": 1.61
+},
+{
+"ipo": "metatech",
+"use": "OFS by Megha Agrawal (promoter)",
+"cr": 3.23
+},
+{
+"ipo": "motheragri",
+"use": "Capex: oil mill, office civil works, solar plant",
+"cr": 12.4
+},
+{
+"ipo": "motheragri",
+"use": "Working capital",
+"cr": 8.83
+},
+{
+"ipo": "motheragri",
+"use": "General corporate purposes & issue costs (implied)",
+"cr": 5.34
+},
+{
+"ipo": "shreyas",
+"use": "Purchase of machinery",
+"cr": 3.0
+},
+{
+"ipo": "shreyas",
+"use": "Working capital",
+"cr": 27.0
+},
+{
+"ipo": "shreyas",
+"use": "General corporate purposes & issue costs (implied)",
+"cr": 10.4
+},
+{
+"ipo": "sobo",
+"use": "Working capital",
+"cr": 24.0
+},
+{
+"ipo": "sobo",
+"use": "General corporate purposes & issue costs (implied)",
+"cr": 3.8
+},
+{
+"ipo": "vishwas",
+"use": "Capex for new edible oil refinery (200 TPD, Rajkot)",
+"cr": 19.3
+},
+{
+"ipo": "vishwas",
+"use": "General corporate purposes & issue costs (implied)",
+"cr": 6.48
+},
+{
+"ipo": "yogiraj",
+"use": "Working capital",
+"cr": 40.29
+},
+{
+"ipo": "yogiraj",
+"use": "General corporate purposes",
+"cr": 7.0
+},
+{
+"ipo": "yogiraj",
+"use": "Issue expenses",
+"cr": 5.45
 }
 ],
 "leadTrack": [
@@ -1240,108 +4264,223 @@
 "currentReturnPct": -58.12
 },
 {
-"ipo": "watrana",
-"issue": "EverestIMS Technologies (Oct 2026)",
-"listingGainPct": 48.24,
-"currentReturnPct": -11.18
+"ipo": "alps",
+"issue": "HGS (India) (Nov 2026)",
+"listingGainPct": 33.3,
+"currentReturnPct": 42.7
 },
 {
-"ipo": "watrana",
-"issue": "FX Multitech (Sep 2026)",
-"listingGainPct": 6.08,
-"currentReturnPct": 4.05
+"ipo": "alps",
+"issue": "Acme India Industries (Oct 2026)",
+"listingGainPct": 12.8,
+"currentReturnPct": -23.0
 },
 {
-"ipo": "watrana",
-"issue": "Apsis Aerocom (Mar 2026)",
-"listingGainPct": 39.09,
-"currentReturnPct": 368.41
+"ipo": "alps",
+"issue": "Vans Electroengineerings (Oct 2026)",
+"listingGainPct": 90.0,
+"currentReturnPct": 476.2
 },
 {
-"ipo": "watrana",
-"issue": "CKK Retail Mart (Feb 2026)",
+"ipo": "alps",
+"issue": "Century Business Media (Sep 2026)",
 "listingGainPct": 0.0,
-"currentReturnPct": 49.69
+"currentReturnPct": -33.8
 },
 {
-"ipo": "watrana",
-"issue": "Mahamaya Lifesciences (Nov 2025)",
-"listingGainPct": 2.63,
-"currentReturnPct": 32.54
+"ipo": "alps",
+"issue": "Raksan Transformers (Sep 2026)",
+"listingGainPct": 0.0,
+"currentReturnPct": -39.5
 },
 {
-"ipo": "watrana",
-"issue": "Astonea Labs (Jun 2025)",
-"listingGainPct": 1.81,
-"currentReturnPct": 188.33
+"ipo": "balajeetapes",
+"issue": "TNA Solutions (Oct 2026)",
+"listingGainPct": -20.0,
+"currentReturnPct": -38.93
+},
+{
+"ipo": "balajeetapes",
+"issue": "Amtech Esters (Sep 2026)",
+"listingGainPct": 33.33,
+"currentReturnPct": -14.67
+},
+{
+"ipo": "cloudint",
+"issue": "K K Silk Mills (Dec 2025)",
+"listingGainPct": -15.79,
+"currentReturnPct": -79.37
+},
+{
+"ipo": "dasra",
+"issue": "Panchatv Bharat (Sep 2026)",
+"listingGainPct": -7.89,
+"currentReturnPct": -73.06
+},
+{
+"ipo": "dasra",
+"issue": "Riyaasat Lifestyle (Jul 2026)",
+"listingGainPct": -20.0,
+"currentReturnPct": 1.9
+},
+{
+"ipo": "dasra",
+"issue": "Shivashrit Foods (Sep 2025)",
+"listingGainPct": null,
+"currentReturnPct": -23.59
+},
+{
+"ipo": "dasra",
+"issue": "LGT Business Connextions (Aug 2025)",
+"listingGainPct": null,
+"currentReturnPct": -67.38
+},
+{
+"ipo": "dasra",
+"issue": "C2C Advanced Systems (Dec 2024)",
+"listingGainPct": 99.49,
+"currentReturnPct": -44.87
+},
+{
+"ipo": "govindah",
+"issue": "Axiom Gas Engineering (Sep 2026)",
+"listingGainPct": 1.39,
+"currentReturnPct": -21.32
+},
+{
+"ipo": "govindah",
+"issue": "Victory Electric Vehicles (Jan 2026)",
+"listingGainPct": -15.98,
+"currentReturnPct": -68.05
+},
+{
+"ipo": "govindah",
+"issue": "Game Changers Texfab (Nov 2025)",
+"listingGainPct": 5.88,
+"currentReturnPct": -23.53
+},
+{
+"ipo": "govindah",
+"issue": "Studio LSD (Aug 2025)",
+"listingGainPct": null,
+"currentReturnPct": -83.43
+},
+{
+"ipo": "govindah",
+"issue": "Happy Square Outsourcing (Jul 2025)",
+"listingGainPct": null,
+"currentReturnPct": -59.14
+},
+{
+"ipo": "metatech",
+"issue": "Sollfege Smart Electronics (Oct 2026)",
+"listingGainPct": 89.8,
+"currentReturnPct": 5.5
+},
+{
+"ipo": "metatech",
+"issue": "Himalayan Solar (Oct 2026)",
+"listingGainPct": -17.5,
+"currentReturnPct": -37.9
+},
+{
+"ipo": "metatech",
+"issue": "Dudani Retail (Oct 2026)",
+"listingGainPct": -13.8,
+"currentReturnPct": -72.4
+},
+{
+"ipo": "metatech",
+"issue": "Skytech Infinite Platform (Aug 2026)",
+"listingGainPct": -3.9,
+"currentReturnPct": -71.3
+},
+{
+"ipo": "metatech",
+"issue": "Sampark India Logistics (Jul 2026)",
+"listingGainPct": 6.0,
+"currentReturnPct": 50.4
+},
+{
+"ipo": "motheragri",
+"issue": "Sollfege Smart Electronics (Oct 2026)",
+"listingGainPct": 89.82,
+"currentReturnPct": null
+},
+{
+"ipo": "motheragri",
+"issue": "Dudani Retail (Oct 2026)",
+"listingGainPct": -13.79,
+"currentReturnPct": null
+},
+{
+"ipo": "motheragri",
+"issue": "Himalayan Solar (Oct 2026)",
+"listingGainPct": -17.48,
+"currentReturnPct": null
+},
+{
+"ipo": "motheragri",
+"issue": "Skytech Infinite Platform (Aug 2026)",
+"listingGainPct": -3.9,
+"currentReturnPct": null
+},
+{
+"ipo": "motheragri",
+"issue": "Sampark India Logistics (Jul 2026)",
+"listingGainPct": 5.95,
+"currentReturnPct": null
+},
+{
+"ipo": "shreyas",
+"issue": "Vama Wovenfab (Sep 2026)",
+"listingGainPct": 0.0,
+"currentReturnPct": null
+},
+{
+"ipo": "sobo",
+"issue": "S.K. Offset (Sep 2026)",
+"listingGainPct": 0.8,
+"currentReturnPct": null
+},
+{
+"ipo": "sobo",
+"issue": "Vinit Mobile (Jul 2026)",
+"listingGainPct": -1.9,
+"currentReturnPct": null
+},
+{
+"ipo": "vishwas",
+"issue": "Goldline Pharmaceutical (May 2026)",
+"listingGainPct": 39.0,
+"currentReturnPct": -29.1
+},
+{
+"ipo": "vishwas",
+"issue": "Mehul Telecom (Apr 2026)",
+"listingGainPct": 10.2,
+"currentReturnPct": 19.2
+},
+{
+"ipo": "yogiraj",
+"issue": "Sollfege Smart Electronics (Oct 2026)",
+"listingGainPct": 89.8,
+"currentReturnPct": 5.5
+},
+{
+"ipo": "yogiraj",
+"issue": "Himalayan Solar (Oct 2026)",
+"listingGainPct": -17.5,
+"currentReturnPct": -37.9
+},
+{
+"ipo": "yogiraj",
+"issue": "Dudani Retail (Oct 2026)",
+"listingGainPct": -13.8,
+"currentReturnPct": -72.4
 }
 ],
 "links": [
-{
-"ipo": "shree",
-"label": "ipomarket IPO page",
-"url": "https://www.ipomarket.in/ipo/shree-siddhivinayak-greentech-industries-sme-ipo"
-},
-{
-"ipo": "shree",
-"label": "Investorgain GMP",
-"url": "https://www.investorgain.com/gmp/shree-siddhivinayak-greentech-industries-ipo/2349/"
-},
-{
-"ipo": "shree",
-"label": "Investorgain IPO details",
-"url": "https://www.investorgain.com/ipo/shree-siddhivinayak-greentech-industries-ipo/2349/"
-},
-{
-"ipo": "shree",
-"label": "Chittorgarh IPO page",
-"url": "https://www.chittorgarh.com/ipo/shree-siddhivinayak-greentech-industries-ipo/3195/"
-},
-{
-"ipo": "shree",
-"label": "Chittorgarh subscription",
-"url": "https://www.chittorgarh.com/ipo_subscription/shree-siddhivinayak-greentech-industries-ipo/3195/"
-},
-{
-"ipo": "shree",
-"label": "Chittorgarh peers",
-"url": "https://www.chittorgarh.com/ipo-recommendation/shree-siddhivinayak-greentech-industries-ipo/3195/"
-},
-{
-"ipo": "shree",
-"label": "Chittorgarh lead-manager record (0 records)",
-"url": "https://www.chittorgarh.com/report/ipo-lead-manager-vs-listing-gain/99/sme/478/?year=2026"
-},
-{
-"ipo": "shree",
-"label": "ipowatch",
-"url": "https://ipowatch.in/shree-siddhivinayak-greentech-industries-ipo-details/"
-},
-{
-"ipo": "shree",
-"label": "Kotak Neo",
-"url": "https://www.kotakneo.com/ipo/shree-siddhivinayak-greentech-industries-ipo/"
-},
-{
-"ipo": "shree",
-"label": "Multibagg: debt & promoter loans (RHP)",
-"url": "https://www.multibagg.ai/market-pulse/articles/ipo/shree-siddhivinayak-greentech-debt-equity-rhp-cmwn6qpwr000k7bpe3w05l6hc"
-},
-{
-"ipo": "shree",
-"label": "Multibagg: cash flow (RHP)",
-"url": "https://www.multibagg.ai/market-pulse/articles/ipo/shree-siddhivinayak-greentech-cash-flow-rhp-cmwn6kstd000g7bpeoubhkd8g"
-},
-{
-"ipo": "shree",
-"label": "Chanakya Nipothi review",
-"url": "https://chanakyanipothi.com/sme-ipo-watch/shree-siddhivinayak-greentech-ipo/"
-},
-{
-"ipo": "shree",
-"label": "IMARC jaggery market",
-"url": "https://imarcgroup.com/india-packaged-jaggery-market"
-},
 {
 "ipo": "airpro",
 "label": "ipomarket IPO page",
@@ -1448,62 +4587,785 @@
 "url": "https://www.ipoplatform.com/sme-brlm-performance"
 },
 {
-"ipo": "watrana",
+"ipo": "airpro",
+"label": "IPOGyani listing data (open ₹99.90, close ₹100.20)",
+"url": "https://ipogyani.com/listed-ipo/2026/airpro-technology-india"
+},
+{
+"ipo": "airpro",
+"label": "HDFC Sky day 3 subscription",
+"url": "https://hdfcsky.com/news/airpro-technology-india-ipo-subscription-status-day-3"
+},
+{
+"ipo": "ajpack",
+"label": "HDFC Sky day 3 subscription",
+"url": "https://hdfcsky.com/news/a-j-packaging-ipo-subscription-status-day-3"
+},
+{
+"ipo": "ajpack",
+"label": "IPOGyani listing data (listed at ₹200)",
+"url": "https://ipogyani.com/listed-ipo/2026/a-j-packaging"
+},
+{
+"ipo": "aditya",
 "label": "Chittorgarh IPO page",
-"url": "https://www.chittorgarh.com/ipo/watrana-rentals-ipo/2503/"
+"url": "https://www.chittorgarh.com/ipo/aditya-creative-ornaments-ipo/3237/"
 },
 {
-"ipo": "watrana",
-"label": "Chittorgarh subscription & anchors",
-"url": "https://www.chittorgarh.com/ipo_subscription/watrana-rentals-ipo/2503/"
-},
-{
-"ipo": "watrana",
+"ipo": "aditya",
 "label": "Chittorgarh peers",
-"url": "https://www.chittorgarh.com/ipo-recommendation/watrana-rentals-ipo/2503/"
+"url": "https://www.chittorgarh.com/ipo-recommendation/aditya-creative-ornaments-ipo/3237/"
 },
 {
-"ipo": "watrana",
-"label": "Investorgain IPO page",
-"url": "https://www.investorgain.com/ipo/watrana-rentals-ipo/1818/"
-},
-{
-"ipo": "watrana",
+"ipo": "aditya",
 "label": "Investorgain GMP",
-"url": "https://www.investorgain.com/gmp/watrana-rentals-ipo/1818/"
+"url": "https://www.investorgain.com/gmp/aditya-creative-ornaments-ipo/2391/"
 },
 {
-"ipo": "watrana",
-"label": "ipowatch",
-"url": "https://ipowatch.in/watrana-rentals-ipo-details/"
+"ipo": "aditya",
+"label": "Investorgain IPO page",
+"url": "https://www.investorgain.com/ipo/aditya-creative-ornaments-ipo/2391/"
 },
 {
-"ipo": "watrana",
-"label": "ipomarket",
-"url": "https://www.ipomarket.in/ipo/watrana-rentals-sme-ipo"
+"ipo": "aditya",
+"label": "Investorgain subscription & anchors",
+"url": "https://www.investorgain.com/subscription/aditya-creative-ornaments-ipo/2391/"
 },
 {
-"ipo": "watrana",
-"label": "ipoplatform",
-"url": "https://www.ipoplatform.com/ipo/watrana-rentals-ipo/4186"
+"ipo": "aditya",
+"label": "Investorgain live subscription",
+"url": "https://www.investorgain.com/report/ipo-subscription-live/333/all/"
 },
 {
-"ipo": "watrana",
-"label": "ipoplatform: Oneview record",
-"url": "https://www.ipoplatform.com/merchant-banker/oneview-corporate-advisors-private-limited-(formerly-known-as-guiness-corporate-advisors)/2"
+"ipo": "aditya",
+"label": "ipomarket IPO page",
+"url": "https://www.ipomarket.in/ipo/aditya-creative-ornaments-sme-ipo"
 },
 {
-"ipo": "watrana",
-"label": "Multibagg debt analysis",
-"url": "https://www.multibagg.ai/market-pulse/articles/watrana-rentals-ipo-debt-analysis-cmwnqlqqw000928rw4dum9hto"
+"ipo": "aditya",
+"label": "ipowatch details",
+"url": "https://ipowatch.in/aditya-creative-ornaments-ipo-details/"
 },
 {
-"ipo": "watrana",
-"label": "Anand Rathi (RHP risks)",
-"url": "https://anandrathi.com/ipo/watrana-rentals-ltd-ipo-details"
+"ipo": "aditya",
+"label": "ipoji IPO page",
+"url": "https://www.ipoji.com/ipo/aditya-creative-ornaments-ipo"
+},
+{
+"ipo": "aditya",
+"label": "Stockezee subscription",
+"url": "https://www.stockezee.com/ipo/aditya-creative-ornaments-sme-ipo"
+},
+{
+"ipo": "aditya",
+"label": "Chanakya Nipothi",
+"url": "https://chanakyanipothi.com/sme-ipo-watch/aditya-creative-ornaments-ipo/"
+},
+{
+"ipo": "aditya",
+"label": "Univest review",
+"url": "https://univest.in/blogs/aditya-creative-ornaments-initial-public-offering-review"
+},
+{
+"ipo": "aditya",
+"label": "ipoplatform lead-manager page",
+"url": "https://www.ipoplatform.com/merchant-banker-mainboard/svk-finvalue-advisors-private-limited/241"
+},
+{
+"ipo": "alps",
+"label": "Investorgain IPO page",
+"url": "https://www.investorgain.com/ipo/alps-digital-devices-ipo/2514/"
+},
+{
+"ipo": "alps",
+"label": "Chanakya Nipothi review",
+"url": "https://chanakyanipothi.com/sme-ipo-watch/alps-digital-devices-ipo-review/"
+},
+{
+"ipo": "alps",
+"label": "Multibagg RHP analysis",
+"url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-alps-digital-devices-ipo-rhp-cmxh9qgc20001eomg8pj78hhb"
+},
+{
+"ipo": "alps",
+"label": "Multibagg product mix",
+"url": "https://www.multibagg.ai/market-pulse/articles/ipo/alps-digital-devices-smartphone-revenue-rhp-cmxhag8lz000feomg9omspodj"
+},
+{
+"ipo": "alps",
+"label": "ipoplatform financial report",
+"url": "https://www.ipoplatform.com/ipo/financial-report/alps-digital-devices-ipo/4887"
+},
+{
+"ipo": "alps",
+"label": "India IPO review",
+"url": "https://www.indiaipo.in/ipo-blogs/alps-digital-devices-ipo"
+},
+{
+"ipo": "alps",
+"label": "ipomarket IPO page (GMP)",
+"url": "https://www.ipomarket.in/ipo/alps-digital-devices-sme-ipo"
+},
+{
+"ipo": "alps",
+"label": "IPO Cracker – Hem Securities track record",
+"url": "https://ipocracker.com/lead-manager/hem-securities"
+},
+{
+"ipo": "alps",
+"label": "Chittorgarh IPO page (could not be read today)",
+"url": "https://www.chittorgarh.com/ipo/alps-digital-devices-ipo/3362/"
+},
+{
+"ipo": "balajeetapes",
+"label": "Prospectus (30 Nov 2026)",
+"url": "https://shreebalajeegroup.com/wp-content/uploads/2026/12/Prospectus_Shree-Balajee.pdf"
+},
+{
+"ipo": "balajeetapes",
+"label": "Chittorgarh IPO page",
+"url": "https://www.chittorgarh.com/ipo/shree-balajee-tapes-packaging-ipo/3232/"
+},
+{
+"ipo": "balajeetapes",
+"label": "Chittorgarh subscription",
+"url": "https://www.chittorgarh.com/ipo_subscription/shree-balajee-tapes-packaging-ipo/3232/"
+},
+{
+"ipo": "balajeetapes",
+"label": "Chittorgarh peers",
+"url": "https://www.chittorgarh.com/ipo-recommendation/shree-balajee-tapes-packaging-ipo/3232/"
+},
+{
+"ipo": "balajeetapes",
+"label": "Investorgain GMP",
+"url": "https://www.investorgain.com/gmp/shree-balajee-tapes-packaging-ipo/2386/"
+},
+{
+"ipo": "balajeetapes",
+"label": "Investorgain live GMP report",
+"url": "https://investorgain.com/report/live-ipo-gmp/331/"
+},
+{
+"ipo": "balajeetapes",
+"label": "ipomarket IPO page",
+"url": "https://www.ipomarket.in/ipo/shree-balajee-tapes-packaging-sme-ipo"
+},
+{
+"ipo": "balajeetapes",
+"label": "ipoji IPO page",
+"url": "https://www.ipoji.com/ipo/shree-balajee-tapes-packaging-ipo"
+},
+{
+"ipo": "balajeetapes",
+"label": "Chanakya Nipothi review",
+"url": "https://chanakyanipothi.com/sme-ipo-watch/shree-balajee-tapes-packaging-ipo/"
+},
+{
+"ipo": "balajeetapes",
+"label": "Finology analysis",
+"url": "https://ticker.finology.in/discover/market-update/shree-balajee-tapes-packaging-ipo-analysis"
+},
+{
+"ipo": "balajeetapes",
+"label": "Multibagg IPO note",
+"url": "https://www.multibagg.ai/market-pulse/articles/ipo/shree-balajee-tapes-packaging-ipo-cmx4d81h60000wrmtyk5efnwd"
+},
+{
+"ipo": "balajeetapes",
+"label": "Alice Blue review",
+"url": "https://aliceblueonline.com/news/shree-balajee-tapes-packaging-ltd-ipo-review-issue-price,-dates,-lot-size,-financials-and-risks"
+},
+{
+"ipo": "balajeetapes",
+"label": "iporise Credora Partners record",
+"url": "https://www.iporise.com/lead-manager/credora-partners-private-limited"
+},
+{
+"ipo": "balajeetapes",
+"label": "ipoplatform TNA Solutions performance",
+"url": "https://www.ipoplatform.com/ipo/performance-report/tna-solutions-ipo/4763"
+},
+{
+"ipo": "balajeetapes",
+"label": "ipoplatform Amtech Esters performance",
+"url": "https://www.ipoplatform.com/ipo/performance-report/amtech-esters-ipo/3868"
+},
+{
+"ipo": "cloudint",
+"label": "Investorgain GMP",
+"url": "https://www.investorgain.com/gmp/cloud-interiors-ipo/2300/"
+},
+{
+"ipo": "cloudint",
+"label": "Investorgain IPO page",
+"url": "https://www.investorgain.com/ipo/cloud-interiors-ipo/2300/"
+},
+{
+"ipo": "cloudint",
+"label": "ipomarket IPO page",
+"url": "https://www.ipomarket.in/ipo/cloud-interiors-sme-ipo"
+},
+{
+"ipo": "cloudint",
+"label": "ipoji IPO page",
+"url": "https://www.ipoji.com/ipo/cloud-interiors-ipo"
+},
+{
+"ipo": "cloudint",
+"label": "ipoguru subscription",
+"url": "https://www.ipoguru.in/ipo-subscription/cloud-interiors-sme-ipo"
+},
+{
+"ipo": "cloudint",
+"label": "ipowatch details",
+"url": "https://www.ipowatch.in/cloud-interiors-ipo-details/"
+},
+{
+"ipo": "cloudint",
+"label": "ipoplatform IPO page",
+"url": "https://www.ipoplatform.com/upcoming-ipo/cloud-interiors-ipo/4694"
+},
+{
+"ipo": "cloudint",
+"label": "ipoplatform Axial Capital record",
+"url": "https://www.ipoplatform.com/merchant-banker/axial-capital-private-limited/216"
+},
+{
+"ipo": "cloudint",
+"label": "Trendlyne",
+"url": "https://trendlyne.com/ipo/detail/2559/cloud-interiors-ltd/"
+},
+{
+"ipo": "cloudint",
+"label": "Finology analysis",
+"url": "https://ticker.finology.in/discover/market-update/cloud-interiors-ipo-analysis"
+},
+{
+"ipo": "cloudint",
+"label": "Multibagg",
+"url": "https://www.multibagg.ai/ipo/cloud-interiors-ltd-MBIPO914"
+},
+{
+"ipo": "cloudint",
+"label": "Chittorgarh IPO page (DRHP-stage copy)",
+"url": "https://www.chittorgarh.com/ipo/cloud-interiors-ipo/3146/"
+},
+{
+"ipo": "cloudint",
+"label": "RHP (company site)",
+"url": "https://cloudinteriors.in/Offer%20Documents/RHP_Cloud_01.12.2026.pdf"
+},
+{
+"ipo": "dasra",
+"label": "Investorgain IPO page",
+"url": "https://www.investorgain.com/ipo/dasra-healthcare-ipo/1680/"
+},
+{
+"ipo": "dasra",
+"label": "Investorgain GMP",
+"url": "https://www.investorgain.com/gmp/dasra-healthcare-ipo/1680/"
+},
+{
+"ipo": "dasra",
+"label": "Chanakya Nipothi review",
+"url": "https://chanakyanipothi.com/sme-ipo-watch/dasra-healthcare-ipo-review/"
+},
+{
+"ipo": "dasra",
+"label": "ipoplatform IPO page",
+"url": "https://www.ipoplatform.com/ipo/dasra-healthcare-ipo/3907"
+},
+{
+"ipo": "dasra",
+"label": "ipoplatform financial report",
+"url": "https://www.ipoplatform.com/ipo/financial-report/dasra-healthcare-ipo/3907"
+},
+{
+"ipo": "dasra",
+"label": "Chittorgarh IPO page",
+"url": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/"
+},
+{
+"ipo": "dasra",
+"label": "Chittorgarh peers",
+"url": "https://www.chittorgarh.com/ipo-recommendation/dasra-healthcare-ipo/2185/"
+},
+{
+"ipo": "dasra",
+"label": "Kotak Neo",
+"url": "https://www.kotakneo.com/ipo/dasra-healthcare-ltd-ipo/"
+},
+{
+"ipo": "dasra",
+"label": "ipomarket IPO page (GMP)",
+"url": "https://www.ipomarket.in/ipo/dasra-healthcare-sme-ipo"
+},
+{
+"ipo": "dasra",
+"label": "DRHP on NSE (Dec 2024)",
+"url": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_27122024194019_DasraDRHPFinal.pdf"
+},
+{
+"ipo": "dasra",
+"label": "ipoplatform – Mark Corporate track record",
+"url": "https://www.ipoplatform.com/merchant-banker/mark-corporate-advisors-private-limited/11"
+},
+{
+"ipo": "dasra",
+"label": "ipoguru – Mark Corporate listings",
+"url": "https://www.ipoguru.in/lead-manager/mark-corporate-advisors"
+},
+{
+"ipo": "govindah",
+"label": "Chittorgarh IPO page",
+"url": "https://www.chittorgarh.com/ipo/govindah-nutrition-ipo/2744/"
+},
+{
+"ipo": "govindah",
+"label": "Chittorgarh peers",
+"url": "https://www.chittorgarh.com/ipo-recommendation/govindah-nutrition-ipo/2744/"
+},
+{
+"ipo": "govindah",
+"label": "Investorgain GMP",
+"url": "https://www.investorgain.com/gmp/govindah-nutrition-ipo/2002/"
+},
+{
+"ipo": "govindah",
+"label": "Investorgain live GMP report",
+"url": "https://investorgain.com/report/live-ipo-gmp/331/"
+},
+{
+"ipo": "govindah",
+"label": "ipomarket IPO page",
+"url": "https://www.ipomarket.in/ipo/govindah-nutrition-sme-ipo"
+},
+{
+"ipo": "govindah",
+"label": "ipoplatform IPO page",
+"url": "https://www.ipoplatform.com/ipo/govindah-nutrition-ipo/4357"
+},
+{
+"ipo": "govindah",
+"label": "Chanakya Nipothi review",
+"url": "https://chanakyanipothi.com/sme-ipo-watch/govindah-nutrition-ipo-review/"
+},
+{
+"ipo": "govindah",
+"label": "Bajaj Broking IPO page",
+"url": "https://www.bajajbroking.in/ipo/govindah-nutrition-limited-ipo"
+},
+{
+"ipo": "govindah",
+"label": "Multibagg IPO note",
+"url": "https://www.multibagg.ai/market-pulse/articles/ipo/govindah-nutrition-ipo-december-2026-cmxebmu640000ycs0wxymr0j1"
+},
+{
+"ipo": "govindah",
+"label": "Outlook Business press release",
+"url": "https://www.outlookbusiness.com/spotlight/news-wire/govindah-nutrition-limited-ipo-opens-on-friday-december-11-2026"
+},
+{
+"ipo": "govindah",
+"label": "India IPO page",
+"url": "https://www.indiaipo.in/all-ipos/985"
+},
+{
+"ipo": "govindah",
+"label": "ipo4u IPO news",
+"url": "https://www.ipo4u.in/ipo-news/govindah-nutrition-ipo-dates-price-band-sebi-filing-details"
+},
+{
+"ipo": "govindah",
+"label": "ipoplatform Corpwis record",
+"url": "https://www.ipoplatform.com/merchant-banker/corpwis-advisors-private-limited/56"
+},
+{
+"ipo": "govindah",
+"label": "ipoplatform Victory EV performance",
+"url": "https://www.ipoplatform.com/ipo/performance-report/victory-electric-vehicles-ipo/3842"
+},
+{
+"ipo": "govindah",
+"label": "5paisa Axiom Gas listing",
+"url": "https://www.5paisa.com/blog/axiom-gas-engineering-ipo-listing"
+},
+{
+"ipo": "govindah",
+"label": "5paisa Game Changers listing",
+"url": "https://www.5paisa.com/news/game-changers-ipo-listing"
+},
+{
+"ipo": "metatech",
+"label": "Investorgain IPO page",
+"url": "https://www.investorgain.com/ipo/meta-tech-ventures-ipo/2363/"
+},
+{
+"ipo": "metatech",
+"label": "Transique fact sheet (prospectus 8 Dec 2026)",
+"url": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+},
+{
+"ipo": "metatech",
+"label": "Draft abridged prospectus (Finshore)",
+"url": "https://www.finshoregroup.com/assets/download_pdf/848850_Abridged_Prospectus.pdf"
+},
+{
+"ipo": "metatech",
+"label": "Draft prospectus (capitalmarket)",
+"url": "https://www.capitalmarket.com/pub/dp/dp97452.pdf"
+},
+{
+"ipo": "metatech",
+"label": "ipoplatform financial report",
+"url": "https://www.ipoplatform.com/ipo/financial-report/meta-tech-ventures-ipo/4753"
+},
+{
+"ipo": "metatech",
+"label": "ipomarket IPO page (GMP)",
+"url": "https://www.ipomarket.in/ipo/meta-tech-ventures-sme-ipo"
+},
+{
+"ipo": "metatech",
+"label": "IPO Cracker – Finshore track record",
+"url": "https://ipocracker.com/lead-manager/finshore-management-services"
+},
+{
+"ipo": "metatech",
+"label": "Chittorgarh IPO page (could not be read today)",
+"url": "https://www.chittorgarh.com/ipo/meta-tech-ventures-ipo/3209/"
+},
+{
+"ipo": "motheragri",
+"label": "Chittorgarh IPO page",
+"url": "https://www.chittorgarh.com/ipo_faqs/mother-agri-food-ipo/2814/"
+},
+{
+"ipo": "motheragri",
+"label": "Investorgain GMP",
+"url": "https://www.investorgain.com/gmp/mother-agri-food-ipo/2068/"
+},
+{
+"ipo": "motheragri",
+"label": "Investorgain live subscription",
+"url": "https://www.investorgain.com/report/ipo-subscription-live/333/all/"
+},
+{
+"ipo": "motheragri",
+"label": "Stockezee subscription & financials",
+"url": "https://www.stockezee.com/ipo/mother-agri-food-sme-ipo"
+},
+{
+"ipo": "motheragri",
+"label": "ipowatch details",
+"url": "https://ipowatch.in/mother-agri-food-ipo-details/"
+},
+{
+"ipo": "motheragri",
+"label": "ipoguru subscription",
+"url": "https://www.ipoguru.in/ipo-subscription/mother-agri-food-sme-ipo"
+},
+{
+"ipo": "motheragri",
+"label": "ipoplatform IPO page",
+"url": "https://www.ipoplatform.com/ipo/mother-agri-food-ipo/4539"
+},
+{
+"ipo": "motheragri",
+"label": "ipoplatform review",
+"url": "https://www.ipoplatform.com/ipo/review/mother-agri-food-ipo/4539"
+},
+{
+"ipo": "motheragri",
+"label": "ipoplatform financials",
+"url": "https://www.ipoplatform.com/ipo/financial-report/mother-agri-food-ipo/4539"
+},
+{
+"ipo": "motheragri",
+"label": "Chanakya Nipothi",
+"url": "https://chanakyanipothi.com/sme-ipo-watch/mother-agri-food-ipo/"
+},
+{
+"ipo": "motheragri",
+"label": "Univest review",
+"url": "https://univest.in/blogs/mother-agri-food-initial-public-offering-review"
+},
+{
+"ipo": "motheragri",
+"label": "ipoguru lead-manager record",
+"url": "https://www.ipoguru.in/lead-manager/finshore-management-services-limited"
+},
+{
+"ipo": "motheragri",
+"label": "ipomarket lead-manager page",
+"url": "https://www.ipomarket.in/merchant-bankers/finshore-management-services"
+},
+{
+"ipo": "shreyas",
+"label": "Investorgain GMP",
+"url": "https://www.investorgain.com/gmp/shreyas-fabtech-ipo/1797/"
+},
+{
+"ipo": "shreyas",
+"label": "ipomarket IPO page",
+"url": "https://www.ipomarket.in/ipo/shreyas-fabtech-sme-ipo"
+},
+{
+"ipo": "shreyas",
+"label": "ipoji IPO page",
+"url": "https://www.ipoji.com/ipo/shreyas-fabtech-ipo"
+},
+{
+"ipo": "shreyas",
+"label": "ipoguru subscription",
+"url": "https://www.ipoguru.in/ipo-subscription/shreyas-fabtech-sme-ipo"
+},
+{
+"ipo": "shreyas",
+"label": "HDFC Sky Day 2 subscription",
+"url": "https://hdfcsky.com/news/shreyas-fabtech-ipo-subscription-status-day-2"
+},
+{
+"ipo": "shreyas",
+"label": "ipoplatform IPO page",
+"url": "https://www.ipoplatform.com/ipo/Shreyas-Fabtech-Limited/4388"
+},
+{
+"ipo": "shreyas",
+"label": "ipoplatform review",
+"url": "https://www.ipoplatform.com/ipo/review/shreyas-fabtech-ipo/4388"
+},
+{
+"ipo": "shreyas",
+"label": "ipoplatform lead-manager tracker",
+"url": "https://www.ipoplatform.com/sme-brlm-performance"
+},
+{
+"ipo": "shreyas",
+"label": "ipoplatform Vama Wovenfab (Gretex)",
+"url": "https://www.ipoplatform.com/ipo/vama-wovenfab-ipo/4360"
+},
+{
+"ipo": "shreyas",
+"label": "Multibagg RHP analysis",
+"url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-shreyas-fabtech-ipo-rhp-cmx4e8ewl000fwrmtdtj4d2a1"
+},
+{
+"ipo": "shreyas",
+"label": "Chanakya Nipothi review",
+"url": "https://chanakyanipothi.com/sme-ipo-watch/shreyas-fabtech-ipo/"
+},
+{
+"ipo": "shreyas",
+"label": "Chittorgarh IPO page (DRHP-stage copy)",
+"url": "https://www.chittorgarh.com/ipo/shreyas-fabtech-ipo/2466/"
+},
+{
+"ipo": "shreyas",
+"label": "RHP",
+"url": "https://www.chittorgarh.net/reports/ipo_notes/rhp-shreyasfabtechlimited.pdf"
+},
+{
+"ipo": "sobo",
+"label": "Chittorgarh IPO page",
+"url": "https://www.chittorgarh.com/ipo/sobo-films-holdings-ipo/2717/"
+},
+{
+"ipo": "sobo",
+"label": "Chittorgarh peers",
+"url": "https://www.chittorgarh.com/ipo-recommendation/sobo-films-holdings-ipo/2717/"
+},
+{
+"ipo": "sobo",
+"label": "Investorgain GMP",
+"url": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/"
+},
+{
+"ipo": "sobo",
+"label": "Investorgain live subscription",
+"url": "https://www.investorgain.com/report/ipo-subscription-live/333/all/"
+},
+{
+"ipo": "sobo",
+"label": "ipomarket IPO page",
+"url": "https://www.ipomarket.in/ipo/sobo-films-holdings-sme-ipo"
+},
+{
+"ipo": "sobo",
+"label": "ipowatch details",
+"url": "https://ipowatch.in/sobo-films-ipo-details/"
+},
+{
+"ipo": "sobo",
+"label": "ipoji IPO page",
+"url": "https://www.ipoji.com/ipo/sobo-films-holdings-ipo"
+},
+{
+"ipo": "sobo",
+"label": "ipoguru GMP",
+"url": "https://www.ipoguru.in/ipo-gmp/sobo-films-holdings-sme-ipo"
+},
+{
+"ipo": "sobo",
+"label": "ipoguru subscription",
+"url": "https://www.ipoguru.in/ipo-subscription/sobo-films-holdings-sme-ipo"
+},
+{
+"ipo": "sobo",
+"label": "Chanakya Nipothi review",
+"url": "https://chanakyanipothi.com/sme-ipo-watch/sobo-films-holdings-ipo-review/"
+},
+{
+"ipo": "sobo",
+"label": "DSIJ article",
+"url": "https://insights.dsij.in/dsijarticledetail/raisinghani-vs-raisinghani-producer-sobo-films-holding-ipo-opens-on-december-9-check-details-60813"
+},
+{
+"ipo": "sobo",
+"label": "Alice Blue RHP review",
+"url": "https://aliceblueonline.com/news/sobo-films-holding-ltd-ipo-review-issue-price,-dates,-lot-size,-financials-and-risks"
+},
+{
+"ipo": "sobo",
+"label": "ipoguru lead-manager record",
+"url": "https://www.ipoguru.in/lead-manager/comfort-securities-limited"
+},
+{
+"ipo": "vishwas",
+"label": "Chittorgarh IPO page",
+"url": "https://www.chittorgarh.com/ipo/vishwas-refoils-consumer-ipo/3230/"
+},
+{
+"ipo": "vishwas",
+"label": "Chittorgarh subscription & anchors",
+"url": "https://www.chittorgarh.com/ipo_subscription/vishwas-refoils-consumer-ipo/3230/"
+},
+{
+"ipo": "vishwas",
+"label": "Investorgain GMP",
+"url": "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/"
+},
+{
+"ipo": "vishwas",
+"label": "Investorgain live GMP report",
+"url": "https://investorgain.com/report/live-ipo-gmp/331/"
+},
+{
+"ipo": "vishwas",
+"label": "ipomarket IPO page",
+"url": "https://www.ipomarket.in/ipo/vishwas-refoils-consumer-sme-ipo"
+},
+{
+"ipo": "vishwas",
+"label": "ipoji IPO page",
+"url": "https://www.ipoji.com/ipo/vishwas-refoils-consumer-ipo"
+},
+{
+"ipo": "vishwas",
+"label": "ipopremium listing",
+"url": "https://www.ipopremium.in/view/ipo/1456/vishwas-refoils-consumer-ltd"
+},
+{
+"ipo": "vishwas",
+"label": "ipoplatform listing performance",
+"url": "https://www.ipoplatform.com/ipo/performance-report/vishwas-refoils-and-consumer-ipo/4785"
+},
+{
+"ipo": "vishwas",
+"label": "Univest listing-day note",
+"url": "https://univest.in/blogs/vishwas-refoils-listing-today"
+},
+{
+"ipo": "vishwas",
+"label": "Chanakya Nipothi review",
+"url": "https://chanakyanipothi.com/sme-ipo-watch/vishwas-refoils-consumer-ipo-review/"
+},
+{
+"ipo": "vishwas",
+"label": "Multibagg refinery funding gap",
+"url": "https://www.multibagg.ai/market-pulse/articles/ipo/vishwas-refoils-refinery-funding-gap-rhp-cmx0ikje8000v1dqj5stich9g"
+},
+{
+"ipo": "vishwas",
+"label": "IPO Cracker Cumulative Capital record",
+"url": "https://ipocracker.com/lead-manager/cumulative-capital"
+},
+{
+"ipo": "yogiraj",
+"label": "Investorgain GMP",
+"url": "https://www.investorgain.com/gmp/yogiraj-powertech-ipo/2258/"
+},
+{
+"ipo": "yogiraj",
+"label": "Investorgain IPO page",
+"url": "https://www.investorgain.com/ipo/yogiraj-powertech-ipo/2258/"
+},
+{
+"ipo": "yogiraj",
+"label": "Investorgain closing-day news",
+"url": "https://www.investorgain.com/news-detail/ipo/ipo-closing/yogiraj-powertech-ipo/175/"
+},
+{
+"ipo": "yogiraj",
+"label": "ipomarket IPO page",
+"url": "https://www.ipomarket.in/ipo/yogiraj-powertech-sme-ipo"
+},
+{
+"ipo": "yogiraj",
+"label": "ipoji subscription",
+"url": "https://www.ipoji.com/ipo-subscription/yogiraj-powertech-ipo"
+},
+{
+"ipo": "yogiraj",
+"label": "Zerodha IPO page",
+"url": "https://zerodha.com/ipo/464467/yogiraj-powertech/"
+},
+{
+"ipo": "yogiraj",
+"label": "HDFC Sky Day 1 subscription",
+"url": "https://hdfcsky.com/news/yogiraj-powertech-ipo-subscription-status-day-1"
+},
+{
+"ipo": "yogiraj",
+"label": "Finology analysis",
+"url": "https://ticker.finology.in/discover/market-update/yogiraj-powertech-ipo-analysis"
+},
+{
+"ipo": "yogiraj",
+"label": "Multibagg",
+"url": "https://www.multibagg.ai/ipo/yogiraj-powertech-ltd-MBIPO913"
+},
+{
+"ipo": "yogiraj",
+"label": "IPO Cracker Finshore record",
+"url": "https://ipocracker.com/lead-manager/finshore-management-services"
+},
+{
+"ipo": "yogiraj",
+"label": "ipoplatform lead-manager tracker",
+"url": "https://www.ipoplatform.com/sme-brlm-performance"
+},
+{
+"ipo": "yogiraj",
+"label": "Chittorgarh IPO page (DRHP-stage copy)",
+"url": "https://www.chittorgarh.com/ipo/yogiraj-powertech-ipo/2996/"
 }
 ],
-"tracking": [],
+"tracking": [
+{
+"ipo": "airpro",
+"date": "2026-12-04",
+"open": 99.9,
+"close": 100.2
+},
+{
+"ipo": "vishwas",
+"date": "2026-12-10",
+"open": 96.0,
+"close": 100.8
+}
+],
 "training": [
 {
 "name": "TIPCO Engineering India",
@@ -4759,6 +8621,48 @@
 "listingClosePct": -24.0,
 "returnNowPct": -52.06,
 "sourceUrl": "https://www.chittorgarh.com/ipo/antala-industries-ipo/3221/"
+},
+{
+"name": "Watrana Rentals",
+"exchange": "NSE SME",
+"listingDate": "2026-11-27",
+"issuePrice": 245,
+"issueSizeCr": 120.1,
+"ofsPct": 0.0,
+"leadManager": "Oneview Corporate Advisors (ex-Guiness)",
+"sector": "Forklift & aerial platform rental",
+"finalGmpPct": 8.16,
+"gmpPeakPct": 27.35,
+"subTotal": 150.48,
+"subQib": 161.11,
+"subNii": 233.67,
+"subRetail": 108.71,
+"postIssuePe": 13.73,
+"listingOpenPct": -0.82,
+"listingClosePct": 2.1,
+"returnNowPct": 2.1,
+"sourceUrl": "https://www.chittorgarh.com/ipo/watrana-rentals-ipo/2503/"
+},
+{
+"name": "Shree Siddhivinayak Greentech Industries",
+"exchange": "NSE SME",
+"listingDate": "2026-12-02",
+"issuePrice": 142,
+"issueSizeCr": 93.66,
+"ofsPct": 0.0,
+"leadManager": "Erudore Capital Pvt Ltd",
+"sector": "Jaggery & sugarcane processing",
+"finalGmpPct": 0.7,
+"gmpPeakPct": 14.08,
+"subTotal": 1.69,
+"subQib": 4.27,
+"subNii": 0.97,
+"subRetail": 2.35,
+"postIssuePe": 23.1,
+"listingOpenPct": -0.7,
+"listingClosePct": -5.67,
+"returnNowPct": -5.67,
+"sourceUrl": "https://www.chittorgarh.com/ipo/shree-siddhivinayak-greentech-industries-ipo/3195/"
 }
 ],
 "themes": [
@@ -4856,28 +8760,28 @@
 "market": [
 {
 "key": "today",
-"value": "2026-11-25",
+"value": "2026-12-10",
 "src": "Run date"
 },
 {
 "key": "indiaMood",
-"value": 0.6,
-"src": "World Market Brain snapshot 2026-11-25 15:00 UTC (investor sentiment, India, -1..1)"
+"value": -0.45,
+"src": "World Market Brain snapshot 2026-12-10 12:00 UTC (investor sentiment, India, -1..1)"
 },
 {
 "key": "indiaVix",
-"value": 17.65,
-"src": "World Market Brain: India VIX close 25 Nov (HDFC Sky)"
+"value": 14.4,
+"src": "World Market Brain snapshot 2026-12-10 12:00 UTC: India VIX 14.4 (HDFC Sky, morning reading, marked stale)"
 },
 {
 "key": "niftyChgPct",
-"value": 1.85,
-"src": "World Market Brain: Nifty 50 close 25 Nov (HDFC Sky)"
+"value": -0.73,
+"src": "World Market Brain snapshot 2026-12-10 12:00 UTC: Nifty 50 close 10 Dec (TradingEconomics)"
 },
 {
 "key": "fiiCr",
-"value": 5672.99,
-"src": "World Market Brain: NSE provisional FII net, 23 Nov"
+"value": 3412.23,
+"src": "World Market Brain snapshot 2026-12-10 12:00 UTC: India FII net flow"
 }
 ],
 "calls": [
@@ -4889,7 +8793,9 @@
 "suggestion": "NEUTRAL",
 "expectedListingPct": 10.5,
 "gmpPct": 14.1,
-"pAboveIssue": 83
+"pAboveIssue": 83,
+"name": "Shree Siddhivinayak Greentech Industries",
+"actualListingPct": -0.7
 },
 {
 "ipo": "airpro",
@@ -4919,12 +8825,135 @@
 "suggestion": "NEUTRAL",
 "expectedListingPct": 6.2,
 "gmpPct": 8.2,
-"pAboveIssue": 76
+"pAboveIssue": 76,
+"name": "Watrana Rentals",
+"actualListingPct": -0.82
+},
+{
+"ipo": "aditya",
+"name": "Aditya Creative Ornaments",
+"madeOn": "2026-12-10",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -1,
+"gmpPct": 1.9,
+"pAboveIssue": 54
+},
+{
+"ipo": "alps",
+"name": "Alps Digital Devices",
+"madeOn": "2026-12-10",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -3.7,
+"gmpPct": 0,
+"pAboveIssue": 33
+},
+{
+"ipo": "balajeetapes",
+"name": "Shree Balajee Tapes & Packaging",
+"madeOn": "2026-12-10",
+"stage": "After subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -6.1,
+"gmpPct": 0,
+"pAboveIssue": 21
+},
+{
+"ipo": "cloudint",
+"name": "Cloud Interiors",
+"madeOn": "2026-12-10",
+"stage": "After subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -6.1,
+"gmpPct": 0,
+"pAboveIssue": 21
+},
+{
+"ipo": "dasra",
+"name": "Dasra Healthcare",
+"madeOn": "2026-12-10",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -5.6,
+"gmpPct": 0,
+"pAboveIssue": 24
+},
+{
+"ipo": "govindah",
+"name": "Govindah Nutrition",
+"madeOn": "2026-12-10",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -4.6,
+"gmpPct": 0,
+"pAboveIssue": 26
+},
+{
+"ipo": "metatech",
+"name": "Meta Tech Ventures",
+"madeOn": "2026-12-10",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -4.9,
+"gmpPct": 0,
+"pAboveIssue": 25
+},
+{
+"ipo": "motheragri",
+"name": "Mother Agri Food",
+"madeOn": "2026-12-10",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -5.1,
+"gmpPct": 0,
+"pAboveIssue": 25
+},
+{
+"ipo": "shreyas",
+"name": "Shreyas Fabtech",
+"madeOn": "2026-12-10",
+"stage": "After subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": 1.7,
+"gmpPct": 4.3,
+"pAboveIssue": 71
+},
+{
+"ipo": "sobo",
+"name": "Sobo Films Holding",
+"madeOn": "2026-12-10",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "NEUTRAL",
+"expectedListingPct": 11.9,
+"gmpPct": 14.8,
+"pAboveIssue": 85
+},
+{
+"ipo": "yogiraj",
+"name": "Yogiraj Powertech",
+"madeOn": "2026-12-10",
+"stage": "After subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -3.9,
+"gmpPct": 1.2,
+"pAboveIssue": 31
 }
 ],
 "meta": {
-"updatedAt": "2026-11-25T18:33:27Z",
-"by": "Claude (web research)",
-"notes": "First research file, copied from the claude.ai SME IPO Radar (research of 25 Nov 2026)."
+"updatedAt": "2026-12-10T13:27:26Z",
+"by": "Claude daily SME research",
+"notes": "First daily run after 25 Nov: 12 new SME IPOs added (Sobo Films, Aditya Creative, Mother Agri, Cloud Interiors, Shreyas Fabtech, Yogiraj Powertech, Shree Balajee Tapes, Vishwas Refoils, Govindah Nutrition, Alps Digital, Meta Tech, Dasra Healthcare); Shree Siddhivinayak, Airpro and A J Packaging listing results and final subscription filled in; Watrana and Shree Siddhivinayak moved to history; market inputs from 10 Dec snapshot."
 }
 }
