@@ -1,13 +1,13 @@
 {
 "meta": {
-"updatedAt": "2026-12-11T02:17:21Z",
+"updatedAt": "2026-12-11T03:05:44Z",
 "asOf": "2026-12-11",
 "scan": "Pre-open 11 Dec (10 Dec close data)",
 "by": "Claude SME stock scan",
 "model": "sme-picks v1",
-"notes": "First scan: 38 SME stocks picked from high-ROCE / low-PEG SME screens and the 10 Dec SME delivery leaders, checked on price, volume, delivery %, holdings, pledge, cash flow and surveillance.",
+"notes": "First scan: 35 SME stocks picked from high-ROCE / low-PEG SME screens and the 10 Dec SME delivery leaders, checked on price, volume, delivery %, holdings, pledge, cash flow and surveillance. Three main-board stocks removed.",
 "track": {
-"picks": 5,
+"picks": 4,
 "graded20d": 0,
 "avgRetPct": null,
 "winRatePct": null,
@@ -203,99 +203,6 @@
 "rank": 2
 },
 {
-"sym": "SRM",
-"name": "SRM Contractors Ltd",
-"exchange": "NSE",
-"sector": "Roads & tunnels EPC",
-"listed": "2024-04-03",
-"issuePrice": null,
-"price": 403.3,
-"priceAsOf": "2026-12-10",
-"chg1dPct": -2.98,
-"ret1mPct": 2.09,
-"ret3mPct": -10.94,
-"ret6mPct": -17.29,
-"ret1yPct": -24.23,
-"high52": 579.05,
-"low52": 339.5,
-"mcapCr": 925,
-"pe": 10.0,
-"industryPe": null,
-"roe": 27.6,
-"roce": 32.0,
-"debtEquity": 0.37,
-"salesGrowthTtmPct": 30,
-"profitGrowthTtmPct": 33,
-"salesGrowth3yPct": 41,
-"profitGrowth3yPct": 65,
-"opmPct": 18,
-"cfoPositive": true,
-"promoterPct": 72.59,
-"promoterChgPts": 0.0,
-"fiiPct": 0.06,
-"diiPct": 0.38,
-"pledgePct": 0,
-"shareholders": 22001,
-"shareholdersChgPct": 8.45,
-"volume": 46274,
-"avgVolume": null,
-"deliveryPct": null,
-"tradedValueCr": 1.866,
-"surveillance": "",
-"flags": [],
-"thesis": "Infrastructure EPC contractor (NHAI, MoRTH, J&K/Uttarakhand roads, tunnels) with 16-18% margins and ROCE of 32%; recent wins include Rs 111 Cr NHAI and Rs 138 Cr MoRTH orders. Promoters are putting in Rs 100 Cr via warrants at Rs 517, about 28% above the current price.",
-"risk": "Order inflow and execution in hilly terrain drive lumpy revenue, and free cash flow was negative (about -Rs 95 Cr in FY26 per Tapetide) as debt rose.",
-"notes": "MAINBOARD stock (NSE+BSE 544158), not SME; exchange set to 'NSE'. 52w high: Groww/5paisa 579, Screener shows 640. FII fell 0.43->0.06 and DII 1.11->0.38 (Mar->Sep 2026). Pledge 0 per Tapetide (as of 14 Oct). Delivery % and issue price not found.",
-"sources": [
-{
-"label": "Screener",
-"url": "https://www.screener.in/company/SRM/"
-},
-{
-"label": "5paisa",
-"url": "https://www.5paisa.com/stocks/srm-share-price"
-},
-{
-"label": "Groww",
-"url": "https://groww.in/stocks/srm-contractors-ltd"
-},
-{
-"label": "Tapetide",
-"url": "https://tapetide.com/stocks/SRM"
-},
-{
-"label": "ASM/GSM list (17 Nov)",
-"url": "https://www.wrightresearch.in/stocks/asm-gsm-list/"
-}
-],
-"scores": {
-"quality": 8.8,
-"growth": 8.4,
-"value": 10,
-"momentum": 3.8,
-"liquidity": 7,
-"holding": 8.5,
-"safety": 10,
-"total": 80.6
-},
-"call": "BUY · long term",
-"targetLong": 707.85,
-"expLongPct": 75.52,
-"bullLongPct": 131.1,
-"bearLongPct": -11.85,
-"fairPe": 11.95,
-"targetShort": 418.46,
-"expShortPct": 3.76,
-"stopLoss": 361.36,
-"stopPct": -10.4,
-"entryLow": 391.2,
-"entryHigh": 407.33,
-"rewardRisk": 0.36,
-"dataPct": 93,
-"confidence": "High",
-"rank": 3
-},
-{
 "sym": "DANISH",
 "name": "Danish Power Ltd",
 "exchange": "NSE SME",
@@ -386,7 +293,7 @@
 "rewardRisk": 0.49,
 "dataPct": 100,
 "confidence": "High",
-"rank": 4
+"rank": 3
 },
 {
 "sym": "ACCENTMIC",
@@ -482,7 +389,7 @@
 "rewardRisk": 0.53,
 "dataPct": 100,
 "confidence": "High",
-"rank": 5
+"rank": 4
 },
 {
 "sym": "ANAWIL",
@@ -579,103 +486,7 @@
 "rewardRisk": 0.35,
 "dataPct": 87,
 "confidence": "Medium",
-"rank": 6
-},
-{
-"sym": "MKJEWELS",
-"name": "M. K. Sons Fine Jewels Ltd",
-"exchange": "NSE",
-"sector": "Jewellery retail",
-"listed": "2026-11-04",
-"issuePrice": 162,
-"price": 153.97,
-"priceAsOf": "2026-12-10",
-"chg1dPct": -0.96,
-"ret1mPct": -0.38,
-"ret3mPct": null,
-"ret6mPct": null,
-"ret1yPct": null,
-"high52": 192.25,
-"low52": 149.07,
-"mcapCr": 866.7,
-"pe": 14.8,
-"industryPe": null,
-"roe": 36.4,
-"roce": 36.8,
-"debtEquity": null,
-"salesGrowthTtmPct": 53,
-"profitGrowthTtmPct": 123,
-"salesGrowth3yPct": 179,
-"profitGrowth3yPct": 238,
-"opmPct": 15,
-"cfoPositive": true,
-"promoterPct": 69.8,
-"promoterChgPts": null,
-"fiiPct": 9.11,
-"diiPct": 4.89,
-"pledgePct": null,
-"shareholders": 67415,
-"shareholdersChgPct": null,
-"volume": null,
-"avgVolume": null,
-"deliveryPct": null,
-"tradedValueCr": null,
-"surveillance": "",
-"flags": [
-"Trading about 5% below Rs 162 IPO price a month after listing",
-"Inventory days about 214 in FY26; operating cash flow negative in FY23-FY25 (Tapetide financials)"
-],
-"thesis": "Five-showroom gold and diamond jeweller in Mumbai and Ahmedabad whose profit rose from Rs 8 Cr (FY24) to Rs 52 Cr (FY26); fresh IPO money of Rs 220 Cr can fund new stores and inventory.",
-"risk": "Jewellery retail ties up heavy inventory and is exposed to gold price swings; post-IPO the stock has drifted below its issue price.",
-"notes": "MAINBOARD IPO (NSE+BSE 545017), not SME; exchange set to 'NSE'. Listed 4 Nov 2026 so 3m/6m/1y returns not meaningful (5paisa shows -4.96% since listing). P/E rescaled from Screener 15.1 at 157. D/E not computed: Sep 2026 balance sheet (borrowings Rs 81 Cr, reserves Rs 156 Cr) is pre-IPO. Volume for 10 Dec not found (6.47 lakh on 4 Dec per INDmoney).",
-"sources": [
-{
-"label": "Screener",
-"url": "https://www.screener.in/company/MKJEWELS/"
-},
-{
-"label": "5paisa",
-"url": "https://www.5paisa.com/stocks/mkjewels-share-price"
-},
-{
-"label": "INDmoney (4 Dec)",
-"url": "https://www.indmoney.com/stocks/m-k-sons-fine-jewels-ltd-share-price"
-},
-{
-"label": "Tapetide",
-"url": "https://tapetide.com/stocks/MKJEWELS"
-},
-{
-"label": "Chittorgarh IPO",
-"url": "https://www.chittorgarh.com/ipo/mksons-fine-jewels-ipo/"
-}
-],
-"scores": {
-"quality": 10,
-"growth": 10,
-"value": 10,
-"momentum": 3.8,
-"liquidity": 3,
-"holding": 9.5,
-"safety": 7.0,
-"total": 80.2
-},
-"call": "WATCH",
-"targetLong": 254.41,
-"expLongPct": 65.23,
-"bullLongPct": 117.56,
-"bearLongPct": -23.42,
-"fairPe": 16.65,
-"targetShort": 162.22,
-"expShortPct": 5.36,
-"stopLoss": 131.18,
-"stopPct": -14.8,
-"entryLow": 149.35,
-"entryHigh": 155.51,
-"rewardRisk": 0.36,
-"dataPct": 73,
-"confidence": "Low",
-"rank": 7
+"rank": 5
 },
 {
 "sym": "EPWINDIA",
@@ -772,7 +583,7 @@
 "rewardRisk": 0.66,
 "dataPct": 73,
 "confidence": "Low",
-"rank": 8
+"rank": 6
 },
 {
 "sym": "544900",
@@ -869,7 +680,7 @@
 "rewardRisk": 0.42,
 "dataPct": 80,
 "confidence": "Medium",
-"rank": 9
+"rank": 7
 },
 {
 "sym": "MONOLITH",
@@ -966,7 +777,7 @@
 "rewardRisk": 1.47,
 "dataPct": 93,
 "confidence": "Medium",
-"rank": 10
+"rank": 8
 },
 {
 "sym": "CONNPLEX",
@@ -1058,7 +869,7 @@
 "rewardRisk": 0.23,
 "dataPct": 80,
 "confidence": "Medium",
-"rank": 11
+"rank": 9
 },
 {
 "sym": "SSEGL",
@@ -1155,7 +966,7 @@
 "rewardRisk": 0.33,
 "dataPct": 100,
 "confidence": "Medium",
-"rank": 12
+"rank": 10
 },
 {
 "sym": "ORIANA",
@@ -1256,7 +1067,7 @@
 "rewardRisk": 0.18,
 "dataPct": 100,
 "confidence": "Medium",
-"rank": 13
+"rank": 11
 },
 {
 "sym": "MAXENGS",
@@ -1349,7 +1160,7 @@
 "rewardRisk": 0.77,
 "dataPct": 73,
 "confidence": "Low",
-"rank": 14
+"rank": 12
 },
 {
 "sym": "EFFWA",
@@ -1442,7 +1253,7 @@
 "rewardRisk": 0.24,
 "dataPct": 87,
 "confidence": "Low",
-"rank": 15
+"rank": 13
 },
 {
 "sym": "543709",
@@ -1531,7 +1342,7 @@
 "rewardRisk": 0.13,
 "dataPct": 93,
 "confidence": "Low",
-"rank": 16
+"rank": 14
 },
 {
 "sym": "543895",
@@ -1632,7 +1443,7 @@
 "rewardRisk": 0.4,
 "dataPct": 87,
 "confidence": "Low",
-"rank": 17
+"rank": 15
 },
 {
 "sym": "FASCINATE",
@@ -1726,7 +1537,7 @@
 "rewardRisk": 1.05,
 "dataPct": 80,
 "confidence": "Low",
-"rank": 18
+"rank": 16
 },
 {
 "sym": "VIVIANA",
@@ -1824,7 +1635,7 @@
 "rewardRisk": 0.31,
 "dataPct": 80,
 "confidence": "Medium",
-"rank": 19
+"rank": 17
 },
 {
 "sym": "UTSSAV",
@@ -1918,7 +1729,7 @@
 "rewardRisk": 0.88,
 "dataPct": 87,
 "confidence": "Medium",
-"rank": 20
+"rank": 18
 },
 {
 "sym": "544755",
@@ -2016,7 +1827,7 @@
 "rewardRisk": 0.41,
 "dataPct": 73,
 "confidence": "Low",
-"rank": 21
+"rank": 19
 },
 {
 "sym": "FONEBOX",
@@ -2114,7 +1925,7 @@
 "rewardRisk": 0.61,
 "dataPct": 73,
 "confidence": "Low",
-"rank": 22
+"rank": 20
 },
 {
 "sym": "544330",
@@ -2208,7 +2019,7 @@
 "rewardRisk": 0.21,
 "dataPct": 87,
 "confidence": "Low",
-"rank": 23
+"rank": 21
 },
 {
 "sym": "544681",
@@ -2306,7 +2117,7 @@
 "rewardRisk": 0.4,
 "dataPct": 93,
 "confidence": "Medium",
-"rank": 24
+"rank": 22
 },
 {
 "sym": "544895",
@@ -2403,7 +2214,7 @@
 "rewardRisk": 0.23,
 "dataPct": 73,
 "confidence": "Low",
-"rank": 25
+"rank": 23
 },
 {
 "sym": "SAWALIYA",
@@ -2498,7 +2309,7 @@
 "rewardRisk": 0.16,
 "dataPct": 87,
 "confidence": "Medium",
-"rank": 26
+"rank": 24
 },
 {
 "sym": "SUNLITE",
@@ -2596,7 +2407,7 @@
 "rewardRisk": 0.15,
 "dataPct": 93,
 "confidence": "Medium",
-"rank": 27
+"rank": 25
 },
 {
 "sym": "KODYTECH",
@@ -2698,7 +2509,7 @@
 "rewardRisk": 1.4,
 "dataPct": 87,
 "confidence": "Medium",
-"rank": 28
+"rank": 26
 },
 {
 "sym": "544809",
@@ -2788,7 +2599,7 @@
 "rewardRisk": 0.5,
 "dataPct": 93,
 "confidence": "Low",
-"rank": 29
+"rank": 27
 },
 {
 "sym": "RAVITA",
@@ -2891,7 +2702,7 @@
 "rewardRisk": 0.23,
 "dataPct": 73,
 "confidence": "Low",
-"rank": 30
+"rank": 28
 },
 {
 "sym": "ALPEXSOLAR",
@@ -2985,7 +2796,7 @@
 "rewardRisk": 0.21,
 "dataPct": 87,
 "confidence": "Medium",
-"rank": 31
+"rank": 29
 },
 {
 "sym": "SAVY",
@@ -3087,7 +2898,7 @@
 "rewardRisk": 0.62,
 "dataPct": 93,
 "confidence": "Low",
-"rank": 32
+"rank": 30
 },
 {
 "sym": "AIMTRON",
@@ -3182,7 +2993,7 @@
 "rewardRisk": 1.4,
 "dataPct": 87,
 "confidence": "Medium",
-"rank": 33
+"rank": 31
 },
 {
 "sym": "AJPACK",
@@ -3280,7 +3091,7 @@
 "rewardRisk": 1.28,
 "dataPct": 87,
 "confidence": "Medium",
-"rank": 34
+"rank": 32
 },
 {
 "sym": "APS",
@@ -3378,7 +3189,7 @@
 "rewardRisk": 0.13,
 "dataPct": 80,
 "confidence": "Low",
-"rank": 35
+"rank": 33
 },
 {
 "sym": "SJLOGISTIC",
@@ -3479,101 +3290,7 @@
 "rewardRisk": 0.41,
 "dataPct": 93,
 "confidence": "Low",
-"rank": 36
-},
-{
-"sym": "SRIT",
-"name": "SRIT India Ltd",
-"exchange": "NSE",
-"sector": "IT services / system integration",
-"listed": "2026-10-06",
-"issuePrice": 130,
-"price": 105.48,
-"priceAsOf": "2026-12-10",
-"chg1dPct": -0.44,
-"ret1mPct": -12.68,
-"ret3mPct": null,
-"ret6mPct": null,
-"ret1yPct": null,
-"high52": 155.09,
-"low52": 95,
-"mcapCr": 677,
-"pe": 15.4,
-"industryPe": null,
-"roe": 30.1,
-"roce": 36.0,
-"debtEquity": 0.22,
-"salesGrowthTtmPct": 16,
-"profitGrowthTtmPct": 17,
-"salesGrowth3yPct": 43,
-"profitGrowth3yPct": -17,
-"opmPct": 14,
-"cfoPositive": false,
-"promoterPct": 62.71,
-"promoterChgPts": null,
-"fiiPct": 3.03,
-"diiPct": 11.67,
-"pledgePct": null,
-"shareholders": 53107,
-"shareholdersChgPct": null,
-"volume": 380860,
-"avgVolume": null,
-"deliveryPct": null,
-"tradedValueCr": 4.017,
-"surveillance": "",
-"flags": [
-"Trading 19% below Rs 130 IPO price, 32% below listing-day high",
-"Debtor days about 190-193",
-"Operating cash flow -Rs 18 Cr in FY26",
-"Working capital days rose from 57 to 99"
-],
-"thesis": "Bengaluru IT and system-integration firm serving government, healthcare and telecom clients; the Sep 2026 quarter showed a 20% margin on Rs 103 Cr sales, and the stock has fallen to about 15x earnings.",
-"risk": "Government-heavy receivables (190+ debtor days) mean profits are slow to become cash, and the post-IPO slide shows weak demand for the shares.",
-"notes": "MAINBOARD IPO (NSE+BSE 544965), not SME; exchange set to 'NSE'. Listed 6 Oct 2026 so 3m/6m/1y returns not meaningful (5paisa shows identical -18.86% for each). Mcap/P/E rescaled from Screener (106). 3y profit growth -17% due to one-off FY23 profit of Rs 73 Cr. Delivery % not found.",
-"sources": [
-{
-"label": "Screener",
-"url": "https://www.screener.in/company/SRIT/"
-},
-{
-"label": "5paisa",
-"url": "https://www.5paisa.com/stocks/srit-share-price"
-},
-{
-"label": "Tapetide",
-"url": "https://tapetide.com/stocks/SRIT"
-},
-{
-"label": "Chittorgarh IPO",
-"url": "https://www.chittorgarh.com/ipo/srit-india-ipo-ipo/2858/"
-}
-],
-"scores": {
-"quality": 7.3,
-"growth": 5.4,
-"value": 2,
-"momentum": 3.0,
-"liquidity": 8.5,
-"holding": 9.5,
-"safety": 4.0,
-"total": 54.9
-},
-"call": "AVOID",
-"targetLong": 120.12,
-"expLongPct": 13.88,
-"bullLongPct": 40.65,
-"bearLongPct": -38.19,
-"fairPe": 14.49,
-"targetShort": 107.59,
-"expShortPct": 2.0,
-"stopLoss": 93.24,
-"stopPct": -11.6,
-"entryLow": 102.32,
-"entryHigh": 106.53,
-"rewardRisk": 0.17,
-"dataPct": 87,
-"confidence": "Medium",
-"rank": 37
+"rank": 34
 },
 {
 "sym": "TAC",
@@ -3669,7 +3386,7 @@
 "rewardRisk": 0.16,
 "dataPct": 87,
 "confidence": "Medium",
-"rank": 38
+"rank": 35
 }
 ],
 "picks": [
@@ -3712,28 +3429,6 @@
 "high": 584.3,
 "low": 584.3,
 "priceNow": 584.3,
-"asOf": "2026-12-10",
-"retPct": 0.0,
-"hitTarget": false,
-"hitStop": false
-},
-{
-"sym": "SRM",
-"name": "SRM Contractors Ltd",
-"madeOn": "2026-12-11",
-"scan": "Pre-open 11 Dec (10 Dec close data)",
-"model": "sme-picks v1",
-"call": "BUY · long term",
-"price": 403.3,
-"targetShort": 418.46,
-"stopLoss": 361.36,
-"targetLong": 707.85,
-"expShortPct": 3.76,
-"expLongPct": 75.52,
-"score": 80.6,
-"high": 403.3,
-"low": 403.3,
-"priceNow": 403.3,
 "asOf": "2026-12-10",
 "retPct": 0.0,
 "hitTarget": false,
