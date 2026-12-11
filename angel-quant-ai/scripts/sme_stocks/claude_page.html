@@ -1,0 +1,189 @@
+<title>SME stock picks</title>
+<meta name="claude:search" content="Daily SME stock screener for NSE Emerge and BSE SME shares to buy and hold. Shows ranked buy, watch and avoid calls with entry zone, stop loss, 1–3 month target and 2-year bear/base/bull % estimates, plus scores, holdings, delivery %, red flags and a track record of past calls. Looks like a newspaper markets page with a range chart and stock cards.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work — a markets page for one investor deciding what to buy
+   IDEA the stock-picks page of a financial newspaper: finding first, then a range chart, then one card per pick
+   PICTURE "range of outcomes" chart: per BUY pick, stop loss → today → 1–3 m target, and the 2-year bear/base/bull band
+   COLOUR pale pink ground, ink, teal for gains, claret for losses and stops
+   TYPE Libre Franklin 800 + Libre Franklin
+   LAYOUT finding + key figures across the top, range chart full width, pick cards in two columns, full table below; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#fff1ec,#1c1512);--card:light-dark(#fffaf7,#261d19);--ink:light-dark(#1a1817,#f3e9e4);--mut:light-dark(#5f5753,#b8aba5);--line:light-dark(#e8cfc6,#3d302a);--g:light-dark(#0d7680,#3fb6bf);--r:light-dark(#990f3d,#ff6b8f);--a:light-dark(#9a6a00,#e6b340)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(22px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(30px,4.6vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px}
+h2{font-weight:800;font-size:24px;letter-spacing:-.01em;margin:0 0 6px}
+p{margin:0}.mut{color:var(--mut)}.sm{font-size:14px}
+.top{display:grid;gap:18px;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:end;border-bottom:2px solid var(--ink);padding-bottom:18px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.5em,1fr));gap:10px}
+.figs div{border-top:1px solid var(--line);padding-top:6px}.figs b{display:block;font-size:30px;font-weight:800;line-height:1.1;white-space:nowrap}.figs span{font-size:13px;color:var(--mut)}
+.rng{margin-top:22px}.row{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.row .nm{font-weight:600;line-height:1.25}.row .nm small{display:block;font-weight:400;color:var(--mut);font-size:13px}
+.trk{position:relative;height:46px}.trk .ax{position:absolute;top:22px;left:0;right:0;border-top:1px dashed var(--line)}
+.trk i{position:absolute;display:block}.lt{top:28px;height:8px;border-radius:4px;background:color-mix(in srgb,var(--g) 25%,transparent)}
+.lb{top:28px;height:8px;border-radius:4px;background:var(--g)}.st{top:6px;height:8px;border-radius:4px;background:var(--g)}
+.zero{top:0;bottom:0;width:2px;background:var(--ink)}.trk em{position:absolute;font-style:normal;font-size:12px;white-space:nowrap;color:var(--mut);transform:translateX(-50%)}
+.stp{top:6px;height:8px;border-radius:4px;background:var(--r)}
+.lg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mut);margin:10px 0 0}.lg i{display:inline-block;width:18px;height:8px;border-radius:4px;margin-right:6px;vertical-align:1px}
+.cards{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.ch{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;flex-wrap:wrap}.ch h3{margin:0;font-size:20px;font-weight:800;line-height:1.2}
+.pill{display:inline-block;padding:2px 10px;border-radius:99px;border:1px solid currentColor;font-size:13px;font-weight:600;white-space:nowrap}
+.pill.buy{color:var(--g)}.pill.watch{color:var(--a)}.pill.avoid{color:var(--r)}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:8px 14px;margin:12px 0}.kv span{display:block;font-size:12.5px;color:var(--mut)}.kv b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.sc{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:8px 0 12px}.sc div{font-size:12px;color:var(--mut);text-align:center}.sc b{display:block;font-size:15px;color:var(--ink);border-radius:5px;padding:2px 0}
+.hi{background:color-mix(in srgb,var(--g) 22%,transparent)}.md{background:color-mix(in srgb,var(--a) 22%,transparent)}.lo{background:color-mix(in srgb,var(--r) 20%,transparent)}
+.card p{font-size:15px;margin-top:6px}.flags{margin:8px 0 0;padding-left:1.1em;font-size:14px}.flags li::marker{color:var(--r)}
+details{margin-top:8px;font-size:14px}summary{cursor:pointer;color:var(--mut)}a{color:var(--g)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+.bar button{font:inherit;font-size:14px;padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;min-height:40px}
+.bar button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar input{font:inherit;font-size:16px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-width:200px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}th{font-weight:600;color:var(--mut);cursor:pointer;white-space:nowrap}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pos{color:var(--g)}.neg{color:var(--r)}
+.note{border-left:3px solid var(--r);padding:8px 12px;background:var(--card);font-size:14px;margin-top:14px}
+@media(max-width:760px){.top{grid-template-columns:1fr}.row{grid-template-columns:1fr}.sc{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.hide-s{display:none}}
+</style>
+
+<div class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1 id="head">SME stock picks</h1>
+      <p id="sub" class="mut">Loading the latest scan…</p>
+    </div>
+    <div class="figs" id="figs"></div>
+  </div>
+
+  <section class="rng">
+    <h2>What each BUY call could do</h2>
+    <p class="sm mut">Top bar: stop loss (red) to the 1–3 month target (teal). Bottom bar: 2-year range, bear to bull, with the base case in solid teal. The black line is today's price.</p>
+    <div id="range"></div>
+    <div class="lg"><span><i style="background:var(--r)"></i>Stop loss</span><span><i style="background:var(--g)"></i>1–3 month target / 2-year base</span><span><i style="background:color-mix(in srgb,var(--g) 25%,transparent)"></i>2-year bear to bull</span></div>
+  </section>
+
+  <section style="margin-top:30px">
+    <h2>The calls, one card each</h2>
+    <div class="bar" id="filt" role="group" aria-label="Filter by call">
+      <button data-f="BUY" aria-pressed="true">Buy</button><button data-f="WATCH" aria-pressed="false">Watch</button><button data-f="AVOID" aria-pressed="false">Avoid</button><button data-f="" aria-pressed="false">All</button>
+      <input id="q" type="search" placeholder="Search name or symbol" aria-label="Search stocks">
+    </div>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section style="margin-top:30px">
+    <h2>Every stock scanned</h2>
+    <p class="sm mut">Tap a column to sort. Scores are out of 100; expected moves are model estimates.</p>
+    <div class="scroll"><table id="tbl"></table></div>
+  </section>
+
+  <section style="margin-top:30px">
+    <h2>Track record of past BUY calls</h2>
+    <p class="sm mut" id="trackNote"></p>
+    <div class="scroll"><table id="trk"></table></div>
+  </section>
+
+  <div class="note"><b>Research for your own decision, not financial advice.</b> SME shares trade in big lots, can be hard to sell, and can fall fast. Targets and % figures come from one fixed scoring rule (growth, P/E, quality, trend, liquidity, holdings, red flags) and are estimates, not promises. Check the sources and decide yourself.</div>
+  <p class="sm mut" id="foot" style="margin-top:10px"></p>
+</div></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ok=v=>typeof v==='number'&&isFinite(v);
+const rs=v=>ok(v)?'₹'+v.toLocaleString('en-IN',{maximumFractionDigits:v<100?2:0}):'—';
+const pc=(v,d=1)=>ok(v)?(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(d)+'%':'—';
+const nm=(v,d=1)=>ok(v)?v.toLocaleString('en-IN',{maximumFractionDigits:d}):'—';
+const cls=v=>ok(v)?(v>0?'pos':v<0?'neg':''):'';
+const kind=c=>/^BUY/.test(c)?'buy':c==='WATCH'?'watch':'avoid';
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const day=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)/.exec(s||'');return m?(+m[3])+' '+MON[+m[2]-1]+' '+m[1]:'—'};
+let D=null,filt='BUY',q='',sortK='rank',sortDir=1;
+
+function figs(){
+  const st=D.stocks,b=st.filter(s=>/^BUY/.test(s.call));
+  const t=(D.meta&&D.meta.track)||{};
+  const f=[[b.length,'BUY calls'],[st.filter(s=>s.call==='WATCH').length,'on watch'],[st.filter(s=>s.call==='AVOID').length,'to avoid'],[st.length,'stocks scanned']];
+  if(t.graded20d)f.push([pc(t.avgRetPct),'avg past call after 20+ days']);
+  $('figs').innerHTML=f.map(([v,l])=>`<div><b>${E(v)}</b><span>${E(l)}</span></div>`).join('');
+  const top=b[0];
+  $('head').textContent=b.length?`${b.length} SME stock${b.length>1?'s':''} pass every check today`:'No SME stock passes every check today';
+  const m=D.meta||{};
+  $('sub').textContent=(top?`Top pick: ${top.name}, score ${top.scores.total}/100. `:'')+`Scan: ${m.scan||day(m.asOf)}. Updated ${m.updatedAt?new Date(m.updatedAt).toLocaleString('en-IN',{timeZone:'Asia/Kolkata',day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})+' IST':'—'}.`;
+}
+
+function range(){
+  const b=D.stocks.filter(s=>/^BUY/.test(s.call));
+  if(!b.length){$('range').innerHTML='<p class="mut" style="padding:12px 0">No BUY calls in this scan.</p>';return}
+  const lo=Math.min(-20,...b.map(s=>Math.min(s.stopPct??0,s.bearLongPct??0))),hi=Math.max(40,...b.map(s=>Math.max(s.bullLongPct??0,s.expShortPct??0)))*1.22;
+  const x=v=>((v-lo)/(hi-lo)*100).toFixed(2)+'%';
+  const w=(a,c)=>(Math.abs(c-a)/(hi-lo)*100).toFixed(2)+'%';
+  $('range').innerHTML=b.map(s=>`<div class="row"><div class="nm">${E(s.name.replace(/ (Ltd|Limited)\.?$/,''))}<small>${E(s.call)} · ${rs(s.price)} · ${E(s.confidence)} confidence</small></div>
+   <div class="trk" aria-label="${E(s.name)}: stop ${pc(s.stopPct)}, 1–3 month target ${pc(s.expShortPct)}, 2-year ${pc(s.bearLongPct,0)} to ${pc(s.bullLongPct,0)}, base ${pc(s.expLongPct,0)}">
+    <i class="ax"></i>
+    <i class="stp" style="left:${x(s.stopPct)};width:${w(s.stopPct,0)}"></i><i class="st" style="left:${x(0)};width:${w(0,s.expShortPct)}"></i>
+    ${ok(s.bearLongPct)?`<i class="lt" style="left:${x(s.bearLongPct)};width:${w(s.bearLongPct,s.bullLongPct)}"></i><i class="lb" style="left:${x(Math.min(0,s.expLongPct))};width:${w(Math.min(0,s.expLongPct),Math.max(0,s.expLongPct))}"></i>`:''}
+    <i class="zero" style="left:${x(0)}"></i>
+    <em style="left:${x(s.expShortPct)};top:-4px;transform:none;padding-left:4px">${pc(s.expShortPct)} in 1–3 m</em>
+    <em style="left:${x(ok(s.bullLongPct)?s.bullLongPct:0)};top:24px;transform:none;padding-left:4px">${ok(s.expLongPct)?pc(s.expLongPct,0)+' in 2 y':''}</em>
+   </div></div>`).join('');
+}
+
+function scoreCell(k,v){return `<div>${E(k)}<b class="${v>=7?'hi':v>=5?'md':'lo'}">${nm(v)}</b></div>`}
+function card(s){
+  const sc=s.scores||{};
+  const src=(s.sources||[]).filter(u=>/^https?:\/\//i.test(u.url||'')).map(u=>`<li><a href="${E(u.url)}" rel="noopener" target="_blank">${E(u.label||u.url)}</a></li>`).join('');
+  return `<article class="card">
+  <div class="ch"><div><h3>${E(s.name)}</h3><div class="sm mut">${E(s.sym)} · ${E(s.exchange)} · ${E(s.sector||'')}</div></div><span class="pill ${kind(s.call)}">${E(s.call)}</span></div>
+  <div class="kv">
+   <div><span>Price (${E(day(s.priceAsOf))})</span><b>${rs(s.price)}</b> <span class="${cls(s.chg1dPct)}" style="display:inline">${pc(s.chg1dPct)}</span></div>
+   <div><span>Buy zone</span><b>${rs(s.entryLow)}–${rs(s.entryHigh)}</b></div>
+   <div><span>Stop loss</span><b class="neg">${rs(s.stopLoss)} (${pc(s.stopPct)})</b></div>
+   <div><span>1–3 month target</span><b class="pos">${rs(s.targetShort)} (${pc(s.expShortPct)})</b></div>
+   <div><span>2-year base case</span><b class="${cls(s.expLongPct)}">${ok(s.targetLong)?rs(s.targetLong)+' ('+pc(s.expLongPct,0)+')':'—'}</b></div>
+   <div><span>2-year bear / bull</span><b>${pc(s.bearLongPct,0)} / ${pc(s.bullLongPct,0)}</b></div>
+   <div><span>Score · confidence</span><b>${nm(sc.total)}/100 · ${E(s.confidence)}</b></div>
+   <div><span>P/E · ROCE</span><b>${nm(s.pe)} · ${nm(s.roce,0)}%</b></div>
+   <div><span>Promoter · pledge</span><b>${nm(s.promoterPct)}%${ok(s.promoterChgPts)&&s.promoterChgPts!==0?' ('+(s.promoterChgPts>0?'+':'')+nm(s.promoterChgPts)+')':''} · ${ok(s.pledgePct)?nm(s.pledgePct)+'%':'none'}</b></div>
+   <div><span>Delivery · traded</span><b>${ok(s.deliveryPct)?nm(s.deliveryPct,0)+'%':'—'} · ${ok(s.tradedValueCr)?'₹'+nm(s.tradedValueCr,2)+' Cr':'—'}</b></div>
+   <div><span>Returns 1 m · 1 y</span><b><span class="${cls(s.ret1mPct)}" style="display:inline">${pc(s.ret1mPct,0)}</span> · <span class="${cls(s.ret1yPct)}" style="display:inline">${pc(s.ret1yPct,0)}</span></b></div>
+   <div><span>52-week range</span><b>${rs(s.low52)}–${rs(s.high52)}</b></div>
+  </div>
+  <div class="sc">${[['Quality',sc.quality],['Growth',sc.growth],['Value',sc.value],['Trend',sc.momentum],['Liquidity',sc.liquidity],['Holding',sc.holding],['Safety',sc.safety]].map(([k,v])=>scoreCell(k,v)).join('')}</div>
+  ${s.surveillance?`<p class="neg"><b>Exchange surveillance: ${E(s.surveillance)}</b></p>`:''}
+  <p><b>Why:</b> ${E(s.thesis||'—')}</p><p><b>Biggest risk:</b> ${E(s.risk||'—')}</p>
+  ${(s.flags||[]).length?`<ul class="flags">${s.flags.map(f=>`<li>${E(f)}</li>`).join('')}</ul>`:'<p class="sm mut">No red flags found.</p>'}
+  <details><summary>Sources and notes</summary>${s.notes?`<p class="sm mut">${E(s.notes)}</p>`:''}<ul>${src||'<li>none</li>'}</ul></details>
+ </article>`;
+}
+function cards(){
+  const l=D.stocks.filter(s=>(!filt||s.call.startsWith(filt))&&(!q||(s.name+' '+s.sym).toLowerCase().includes(q)));
+  $('cards').innerHTML=l.length?l.map(card).join(''):'<p class="mut">No stocks match.</p>';
+}
+const COLS=[['rank','#',1],['name','Stock',0],['call','Call',0],['price','Price',1],['score','Score',1],['expShortPct','1–3 m',1],['expLongPct','2 y',1],['pe','P/E',1],['roce','ROCE',1],['promoterPct','Promoter',1],['deliveryPct','Deliv.',1],['tradedValueCr','₹ Cr/day',1]];
+const val=(s,k)=>k==='score'?s.scores.total:s[k];
+function table(){
+  const l=[...D.stocks].sort((a,b)=>{const x=val(a,sortK),y=val(b,sortK);return (x==null)-(y==null)||(x<y?-1:x>y?1:0)*sortDir});
+  $('tbl').innerHTML=`<thead><tr>${COLS.map(([k,h,n],i)=>`<th data-k="${k}" class="${n?'n':''} ${i>8?'hide-s':''}">${E(h)}${sortK===k?(sortDir>0?' ↑':' ↓'):''}</th>`).join('')}</tr></thead><tbody>${l.map(s=>`<tr>
+   <td class="n">${s.rank}</td><td>${E(s.name.replace(/ (Ltd|Limited)\.?$/,''))}</td><td><span class="pill ${kind(s.call)}">${E(s.call.replace('BUY · ','BUY ').replace(' term',''))}</span></td>
+   <td class="n">${rs(s.price)}</td><td class="n">${nm(s.scores.total)}</td><td class="n ${cls(s.expShortPct)}">${pc(s.expShortPct)}</td><td class="n ${cls(s.expLongPct)}">${pc(s.expLongPct,0)}</td>
+   <td class="n">${nm(s.pe)}</td><td class="n">${ok(s.roce)?nm(s.roce,0)+'%':'—'}</td><td class="n hide-s">${ok(s.promoterPct)?nm(s.promoterPct,0)+'%':'—'}</td><td class="n hide-s">${ok(s.deliveryPct)?nm(s.deliveryPct,0)+'%':'—'}</td><td class="n hide-s">${nm(s.tradedValueCr,2)}</td></tr>`).join('')}</tbody>`;
+}
+function track(){
+  const p=(D.picks||[]).slice().reverse(),t=(D.meta&&D.meta.track)||{};
+  $('trackNote').textContent=t.graded20d?`${t.graded20d} calls are older than 20 days: average ${pc(t.avgRetPct)}, ${t.winRatePct}% are up, ${t.targetHitPct}% reached the 1–3 month target.`:`${p.length} BUY calls recorded so far. Results are graded after each scan; the hit rate shows here once calls are 20 days old.`;
+  $('trk').innerHTML=`<thead><tr><th>Called on</th><th>Stock</th><th class="n">Price then</th><th class="n">Now</th><th class="n">Return</th><th>Target / stop</th></tr></thead><tbody>${p.length?p.map(x=>`<tr><td>${E(day(x.madeOn))}</td><td>${E((x.name||x.sym).replace(/ (Ltd|Limited)\.?$/,''))}</td><td class="n">${rs(x.price)}</td><td class="n">${rs(x.priceNow)}</td><td class="n ${cls(x.retPct)}">${pc(x.retPct)}</td><td>${x.hitTarget?'<span class="pos">target reached</span>':x.hitStop?'<span class="neg">stop hit</span>':'open'}</td></tr>`).join(''):'<tr><td colspan="6" class="mut">No calls yet.</td></tr>'}</tbody>`;
+}
+function all(){figs();range();cards();table();track();$('foot').textContent=(D.meta&&D.meta.notes)||''}
+$('filt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filt=b.dataset.f;[...$('filt').querySelectorAll('button')].forEach(x=>x.setAttribute('aria-pressed',x===b));cards()});
+$('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();cards()});
+$('tbl').addEventListener('click',e=>{const th=e.target.closest('th');if(!th)return;const k=th.dataset.k;sortDir=sortK===k?-sortDir:(k==='name'||k==='rank'||k==='call'?1:-1);sortK=k;table()});
+fetch('sme_stocks.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{D=d;all()}).catch(()=>{$('sub').textContent='The scan file could not be loaded. Reload the page to try again.'});
+}
+</script>
