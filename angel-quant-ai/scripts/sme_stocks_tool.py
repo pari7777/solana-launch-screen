@@ -275,6 +275,8 @@ def check(d: dict) -> tuple[list[str], list[str]]:
         if s["sym"] in seen:
             err.append(f"stocks[{i}]: {s['sym']} twice")
         seen.add(s["sym"])
+        if s.get("exchange") not in ("NSE SME", "BSE SME"):
+            err.append(f"{s['sym']}: exchange must be 'NSE SME' or 'BSE SME' (main-board stocks do not belong in this list)")
         if not isnum(s.get("price")) or s["price"] <= 0:
             err.append(f"{s['sym']}: needs a price")
         for k in NUM:
