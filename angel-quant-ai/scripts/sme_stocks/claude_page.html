@@ -44,6 +44,14 @@ details{margin-top:8px;font-size:14px}summary{cursor:pointer;color:var(--mut)}a{
 .bar button{font:inherit;font-size:14px;padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;min-height:40px}
 .bar button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .bar input{font:inherit;font-size:16px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-width:200px}
+.set{margin-top:12px}.sethead{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.fgrid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin:8px 0}
+fieldset{border:1px solid var(--line);border-radius:8px;padding:6px 10px 8px;margin:0}legend{font-size:13px;font-weight:600;color:var(--mut);padding:0 4px}
+fieldset label{display:flex;gap:8px;align-items:center;font-size:14px;padding:3px 0;cursor:pointer}fieldset input{width:18px;height:18px;accent-color:var(--g)}
+.ngrid{display:grid;gap:8px 12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}
+.ngrid label{display:grid;gap:2px;font-size:13px;color:var(--mut)}.ngrid input,.set select{font:inherit;font-size:16px;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.ngrid input.on{border-color:var(--g);box-shadow:0 0 0 1px var(--g)}
+.more{margin-top:8px}.more summary{font-size:14px;padding:6px 0;color:var(--ink);font-weight:600}.more .ngrid{margin-top:6px}.set select{width:auto}.set .bar{margin:10px 0 0}
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}th{font-weight:600;color:var(--mut);cursor:pointer;white-space:nowrap}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .pos{color:var(--g)}.neg{color:var(--r)}
 .note{border-left:3px solid var(--r);padding:8px 12px;background:var(--card);font-size:14px;margin-top:14px}
@@ -69,9 +77,21 @@ details{margin-top:8px;font-size:14px}summary{cursor:pointer;color:var(--mut)}a{
 
   <section style="margin-top:30px">
     <h2>The calls, one card each</h2>
-    <div class="bar" id="filt" role="group" aria-label="Filter by call">
-      <button data-f="BUY" aria-pressed="true">Buy</button><button data-f="WATCH" aria-pressed="false">Watch</button><button data-f="AVOID" aria-pressed="false">Avoid</button><button data-f="" aria-pressed="false">All</button>
-      <input id="q" type="search" placeholder="Search name or symbol" aria-label="Search stocks">
+    <div class="set card" id="set">
+      <div class="sethead"><b>Settings · choose your filters</b><span id="cnt" class="mut sm"></span></div>
+      <div class="bar" id="pre" role="group" aria-label="Presets"></div>
+      <div class="fgrid">
+        <fieldset><legend>Call</legend><div id="fCall"></div></fieldset>
+        <fieldset><legend>Exchange</legend><div id="fExch"></div></fieldset>
+        <fieldset><legend>Confidence</legend><div id="fConf"></div></fieldset>
+        <fieldset><legend>Safety checks</legend><div id="fTog"></div></fieldset>
+      </div>
+      <details id="moreF" class="more"><summary>More filters: P/E, ROCE, growth, holdings, delivery, returns, expected % <span id="nOn"></span></summary><div class="ngrid" id="fNum"></div></details>
+      <div class="bar">
+        <input id="q" type="search" placeholder="Search name, symbol or sector" aria-label="Search stocks">
+        <label class="sm">Sort by <select id="sortSel"></select></label>
+        <button id="reset" type="button">Reset</button>
+      </div>
     </div>
     <div class="cards" id="cards"></div>
   </section>
@@ -104,7 +124,56 @@ const cls=v=>ok(v)?(v>0?'pos':v<0?'neg':''):'';
 const kind=c=>/^BUY/.test(c)?'buy':c==='WATCH'?'watch':'avoid';
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const day=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)/.exec(s||'');return m?(+m[3])+' '+MON[+m[2]-1]+' '+m[1]:'—'};
-let D=null,filt='BUY',q='',sortK='rank',sortDir=1;
+let D=null,sortK='rank',sortDir=1;
+/* ── settings: multi-parameter filters (saved in this browser) ── */
+const CALLS=['BUY · long term','BUY · short term','WATCH','AVOID'],EXCH=['NSE SME','BSE SME'],CONF=['High','Medium','Low'];
+const TOGS=[['noSurv','Not under ASM/GSM surveillance',s=>!s.surveillance],['noPledge','No promoter pledge',s=>!(s.pledgePct>0)],['noFlags','No red flags at all',s=>!(s.flags||[]).length],['cfo','Positive operating cash flow',s=>s.cfoPositive===true],['promHold','Promoters not selling',s=>!(s.promoterChgPts<0)],['keepMiss','Keep stocks with missing data',null]];
+const NUMS=[['score','Score ≥ (0–100)',s=>(s.scores||{}).total,'min',5],['pe','P/E ≤',s=>s.pe>0?s.pe:null,'max',1],['roce','ROCE % ≥',s=>s.roce,'min',1],['roe','ROE % ≥',s=>s.roe,'min',1],['de','Debt / equity ≤',s=>s.debtEquity,'max',0.1],
+ ['sales','Sales growth % ≥',s=>s.salesGrowthTtmPct,'min',5],['profit','Profit growth % ≥',s=>s.profitGrowthTtmPct,'min',5],['prom','Promoter holding % ≥',s=>s.promoterPct,'min',5],['inst','FII + DII % ≥',s=>(s.fiiPct==null&&s.diiPct==null)?null:(s.fiiPct||0)+(s.diiPct||0),'min',1],
+ ['deliv','Delivery % ≥',s=>s.deliveryPct,'min',5],['tv','Traded ₹ Cr / day ≥',s=>s.tradedValueCr,'min',0.25],['mcap','Market cap ₹ Cr ≥',s=>s.mcapCr,'min',50],['mcapMax','Market cap ₹ Cr ≤',s=>s.mcapCr,'max',50],
+ ['r1m','1-month return % ≥',s=>s.ret1mPct,'min',5],['r1y','1-year return % ≥',s=>s.ret1yPct,'min',5],['off52','Below 52-week high ≤ %',s=>s.high52&&s.price?(1-s.price/s.high52)*100:null,'max',5],
+ ['es','1–3 m expected % ≥',s=>s.expShortPct,'min',1],['el','2-year expected % ≥',s=>s.expLongPct,'min',5],['rr','Reward / risk ≥',s=>s.rewardRisk,'min',0.1]];
+const SORTS=[['rank','Rank (call, then score)'],['score','Score, high first'],['es','1–3 m expected, high first'],['el','2-year expected, high first'],['pe','P/E, low first'],['roce','ROCE, high first'],['deliv','Delivery %, high first'],['tv','Traded value, high first'],['r1m','1-month return, high first']];
+const DEF=()=>({call:['BUY · long term','BUY · short term'],exch:[...EXCH],conf:[...CONF],tog:{keepMiss:true},num:{},q:'',sort:'rank'});
+const NOAV=['BUY · long term','BUY · short term','WATCH'];
+const PRESETS=[['Only BUY calls',{}],['Long-term quality',{call:NOAV,tog:{noSurv:1,noPledge:1,cfo:1,keepMiss:1},num:{roce:20,de:0.5,profit:15,prom:50}}],
+ ['Short-term momentum',{call:NOAV,tog:{noSurv:1},num:{r1m:5,tv:1,deliv:50}}],['Cheap and growing',{call:NOAV,tog:{noSurv:1,keepMiss:1},num:{pe:15,profit:20,sales:15}}],
+ ['Safe and liquid',{call:NOAV,tog:{noSurv:1,noPledge:1,noFlags:1},num:{tv:1,mcap:200}}],['Show everything',{call:[...CALLS]}]];
+let F=DEF();
+try{const v=JSON.parse(localStorage.getItem('smeStkFilters')||'null');if(v&&v.call)F=Object.assign(DEF(),v)}catch(e){}
+const save=()=>{try{localStorage.setItem('smeStkFilters',JSON.stringify(F))}catch(e){}};
+function pass(s){
+  if(!F.call.includes(s.call)||!F.exch.includes(s.exchange)||!F.conf.includes(s.confidence))return false;
+  for(const [k,,fn] of TOGS)if(fn&&F.tog[k]&&!fn(s))return false;
+  for(const [k,,g,m] of NUMS){const t=F.num[k];if(!ok(t))continue;const v=g(s);if(!ok(v)){if(!F.tog.keepMiss)return false;continue}if(m==='min'?v<t:v>t)return false}
+  if(F.q&&!(s.name+' '+s.sym+' '+(s.sector||'')).toLowerCase().includes(F.q))return false;
+  return true;
+}
+function view(){
+  const g=Object.fromEntries(NUMS.map(n=>[n[0],n[2]]));
+  const key={rank:s=>s.rank,score:s=>-(s.scores||{}).total,es:s=>-(s.expShortPct??-1e9),el:s=>-(s.expLongPct??-1e9),pe:s=>g.pe(s)??1e9,roce:s=>-(s.roce??-1e9),deliv:s=>-(s.deliveryPct??-1e9),tv:s=>-(s.tradedValueCr??-1e9),r1m:s=>-(s.ret1mPct??-1e9)}[F.sort]||(s=>s.rank);
+  return D.stocks.filter(pass).sort((a,b)=>key(a)-key(b));
+}
+function buildSettings(){
+  const box=(g,v,l)=>`<label><input type="checkbox" data-g="${g}" value="${E(v)}"${F[g].includes(v)?' checked':''}>${E(l||v)}</label>`;
+  $('fCall').innerHTML=CALLS.map(c=>box('call',c)).join('');
+  $('fExch').innerHTML=EXCH.map(c=>box('exch',c)).join('');
+  $('fConf').innerHTML=CONF.map(c=>box('conf',c)).join('');
+  $('fTog').innerHTML=TOGS.map(([k,l])=>`<label><input type="checkbox" data-t="${k}"${F.tog[k]?' checked':''}>${E(l)}</label>`).join('');
+  $('fNum').innerHTML=NUMS.map(([k,l,,m,st])=>`<label for="n_${k}">${E(l)}<input id="n_${k}" type="number" inputmode="decimal" step="${st}" data-k="${k}" placeholder="any" value="${ok(F.num[k])?F.num[k]:''}" class="${ok(F.num[k])?'on':''}"></label>`).join('');
+  $('sortSel').innerHTML=SORTS.map(([k,l])=>`<option value="${k}"${F.sort===k?' selected':''}>${E(l)}</option>`).join('');
+  $('q').value=F.q||'';
+  const nOn=Object.keys(F.num).length;$('nOn').textContent=nOn?`(${nOn} in use)`:'';if(nOn)$('moreF').open=true;
+  $('pre').innerHTML=PRESETS.map(([n],i)=>`<button type="button" data-i="${i}">${E(n)}</button>`).join('');
+}
+function readSettings(){
+  F.call=[...document.querySelectorAll('[data-g=call]:checked')].map(x=>x.value);
+  F.exch=[...document.querySelectorAll('[data-g=exch]:checked')].map(x=>x.value);
+  F.conf=[...document.querySelectorAll('[data-g=conf]:checked')].map(x=>x.value);
+  F.tog={};document.querySelectorAll('[data-t]').forEach(x=>{if(x.checked)F.tog[x.dataset.t]=1});
+  F.num={};document.querySelectorAll('#fNum [data-k]').forEach(x=>{const v=x.value.trim()===''?NaN:Number(x.value);x.classList.toggle('on',isFinite(v));if(isFinite(v))F.num[x.dataset.k]=v});
+  F.sort=$('sortSel').value;F.q=$('q').value.trim().toLowerCase();save();
+}
 
 function figs(){
   const st=D.stocks,b=st.filter(s=>/^BUY/.test(s.call));
@@ -119,8 +188,8 @@ function figs(){
 }
 
 function range(){
-  const b=D.stocks.filter(s=>/^BUY/.test(s.call));
-  if(!b.length){$('range').innerHTML='<p class="mut" style="padding:12px 0">No BUY calls in this scan.</p>';return}
+  const b=D.stocks.filter(s=>/^BUY/.test(s.call)&&pass(s));
+  if(!b.length){$('range').innerHTML='<p class="mut" style="padding:12px 0">No BUY calls match your settings in this scan.</p>';return}
   const lo=Math.min(-20,...b.map(s=>Math.min(s.stopPct??0,s.bearLongPct??0))),hi=Math.max(40,...b.map(s=>Math.max(s.bullLongPct??0,s.expShortPct??0)))*1.22;
   const x=v=>((v-lo)/(hi-lo)*100).toFixed(2)+'%';
   const w=(a,c)=>(Math.abs(c-a)/(hi-lo)*100).toFixed(2)+'%';
@@ -163,13 +232,14 @@ function card(s){
  </article>`;
 }
 function cards(){
-  const l=D.stocks.filter(s=>(!filt||s.call.startsWith(filt))&&(!q||(s.name+' '+s.sym).toLowerCase().includes(q)));
-  $('cards').innerHTML=l.length?l.map(card).join(''):'<p class="mut">No stocks match.</p>';
+  const l=view();
+  $('cnt').textContent=`${l.length} of ${D.stocks.length} stocks match`;
+  $('cards').innerHTML=l.length?l.map(card).join(''):'<p class="mut">No stocks match these settings. Loosen a filter or tap Reset.</p>';
 }
 const COLS=[['rank','#',1],['name','Stock',0],['call','Call',0],['price','Price',1],['score','Score',1],['expShortPct','1–3 m',1],['expLongPct','2 y',1],['pe','P/E',1],['roce','ROCE',1],['promoterPct','Promoter',1],['deliveryPct','Deliv.',1],['tradedValueCr','₹ Cr/day',1]];
 const val=(s,k)=>k==='score'?s.scores.total:s[k];
 function table(){
-  const l=[...D.stocks].sort((a,b)=>{const x=val(a,sortK),y=val(b,sortK);return (x==null)-(y==null)||(x<y?-1:x>y?1:0)*sortDir});
+  const l=D.stocks.filter(pass).sort((a,b)=>{const x=val(a,sortK),y=val(b,sortK);return (x==null)-(y==null)||(x<y?-1:x>y?1:0)*sortDir});
   $('tbl').innerHTML=`<thead><tr>${COLS.map(([k,h,n],i)=>`<th data-k="${k}" class="${n?'n':''} ${i>8?'hide-s':''}">${E(h)}${sortK===k?(sortDir>0?' ↑':' ↓'):''}</th>`).join('')}</tr></thead><tbody>${l.map(s=>`<tr>
    <td class="n">${s.rank}</td><td>${E(s.name.replace(/ (Ltd|Limited)\.?$/,''))}</td><td><span class="pill ${kind(s.call)}">${E(s.call.replace('BUY · ','BUY ').replace(' term',''))}</span></td>
    <td class="n">${rs(s.price)}</td><td class="n">${nm(s.scores.total)}</td><td class="n ${cls(s.expShortPct)}">${pc(s.expShortPct)}</td><td class="n ${cls(s.expLongPct)}">${pc(s.expLongPct,0)}</td>
@@ -181,8 +251,13 @@ function track(){
   $('trk').innerHTML=`<thead><tr><th>Called on</th><th>Stock</th><th class="n">Price then</th><th class="n">Now</th><th class="n">Return</th><th>Target / stop</th></tr></thead><tbody>${p.length?p.map(x=>`<tr><td>${E(day(x.madeOn))}</td><td>${E((x.name||x.sym).replace(/ (Ltd|Limited)\.?$/,''))}</td><td class="n">${rs(x.price)}</td><td class="n">${rs(x.priceNow)}</td><td class="n ${cls(x.retPct)}">${pc(x.retPct)}</td><td>${x.hitTarget?'<span class="pos">target reached</span>':x.hitStop?'<span class="neg">stop hit</span>':'open'}</td></tr>`).join(''):'<tr><td colspan="6" class="mut">No calls yet.</td></tr>'}</tbody>`;
 }
 function all(){figs();range();cards();table();track();$('foot').textContent=(D.meta&&D.meta.notes)||''}
-$('filt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filt=b.dataset.f;[...$('filt').querySelectorAll('button')].forEach(x=>x.setAttribute('aria-pressed',x===b));cards()});
-$('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();cards()});
+function refresh(){range();cards();table()}
+buildSettings();
+$('set').addEventListener('change',e=>{if(e.target.closest('#pre'))return;readSettings();if(D)refresh()});
+$('q').addEventListener('input',()=>{readSettings();if(D)refresh()});
+$('fNum').addEventListener('input',()=>{readSettings();const n=Object.keys(F.num).length;$('nOn').textContent=n?`(${n} in use)`:'';if(D)refresh()});
+$('pre').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const p=PRESETS[+b.dataset.i][1];F=Object.assign(DEF(),JSON.parse(JSON.stringify(p)));if(p.tog&&!('keepMiss' in p.tog))F.tog.keepMiss=0;save();buildSettings();if(D)refresh()});
+$('reset').addEventListener('click',()=>{F=DEF();save();buildSettings();if(D)refresh()});
 $('tbl').addEventListener('click',e=>{const th=e.target.closest('th');if(!th)return;const k=th.dataset.k;sortDir=sortK===k?-sortDir:(k==='name'||k==='rank'||k==='call'?1:-1);sortK=k;table()});
 fetch('sme_stocks.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{D=d;all()}).catch(()=>{$('sub').textContent='The scan file could not be loaded. Reload the page to try again.'});
 }
