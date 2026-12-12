@@ -86,7 +86,7 @@
   add('r_run', 'Safety rules', '1-yr price rise above this % = AVOID (pump risk)', 'num', 400, '');
   add('r_missing', 'Safety rules', 'Missing more than this many parameters = AVOID', 'num', 12, '');
   add('r_crash', 'Safety rules', 'More than this % below 52-wk high adds a warning', 'num', 70, '');
-  add('u_maxmcap', 'Which companies', 'Largest market cap (₹ Cr)', 'num', 200, '');
+  add('u_maxmcap', 'Which companies', 'Largest market cap (₹ Cr)', 'num', 50, 'The page opens on Below ₹50 Cr; the bracket buttons change this');
   add('u_minmcap', 'Which companies', 'Smallest market cap (₹ Cr)', 'num', 0, '');
   add('u_nse', 'Which companies', 'Include NSE main board', 'bool', true, '');
   add('u_bse', 'Which companies', 'Include BSE main board', 'bool', true, '');
@@ -130,7 +130,7 @@
     'Quality compounders': { g_quality: 35, g_strength: 25, g_growth: 20, g_value: 10, m_roce_min: 20, m_de_max: 0.5, m_cash_min: 50, d_avoid: false },
     'Cheap and growing': { g_value: 30, g_growth: 30, m_pe_max: 15, m_sg3_min: 15, d_sort: 'up3', d_avoid: false },
     'Safe only': { u_nosurv: true, u_profit: true, m_flags_max: 2, m_cash_min: 30, m_prom_min: 50, m_de_max: 1, d_avoid: false },
-    'Show everything': { u_stale: 9999, u_data: 0 }
+    'Show everything': { u_stale: 9999, u_data: 0, u_maxmcap: 200 }
   };
 
   function num(v) { return v === '' || v === null || v === undefined ? null : +v; }
