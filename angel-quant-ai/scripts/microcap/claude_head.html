@@ -1,0 +1,15 @@
+<title>Small-cap growth finder</title>
+<meta name="claude:search" content="A research page that ranks Indian listed companies under 200 crore by growth potential and shows 1-year and 3-year bear, base and bull price estimates. Viewers tune 250 settings (filters, score weights, prediction model, safety rules) and see cards, a range chart and a sortable table. Similar to a stock screener or microcap scorecard.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* VOICE work · IDEA a stock screener's research sheet · PICTURE the future-price range chart · COLOUR white ground, ink, green growth, amber watch, red avoid · TYPE system sans · LAYOUT header figures, settings, range chart, cards, table */
+:root{color-scheme:light dark;--bg:light-dark(#f4f5f3,#101312);--card:light-dark(#ffffff,#181c1a);--ink:light-dark(#121614,#e9ece9);--mut:light-dark(#5d6661,#9aa39e);--line:light-dark(#e1e4e1,#2b312e);--g:light-dark(#137a3b,#4cc27a);--a:light-dark(#a35b00,#f0a640);--r:light-dark(#b42318,#f0705f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;margin:0;padding-block:16px 40px;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+#tab-mcap{max-width:1240px;margin:0 auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.sm{font-size:13px}.mut{color:var(--mut)}h2{margin:0 0 4px;font-size:19px;line-height:1.25}a{color:var(--g)}
+</style>
+<div id="tab-mcap"><div class="card sm mut">Loading the small-cap scan…</div></div>
+<script>
