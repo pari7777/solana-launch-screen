@@ -32,6 +32,7 @@ function mcLoad() {
       '.mcx .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.mcx .bar select,.mcx .bar input,.mcx .bar button,.mcx .set input,.mcx .set select{font:inherit;font-size:13px;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}.mcx .bar button{cursor:pointer}',
       '.mcx .set details{border-top:1px solid var(--line);padding:6px 0}.mcx .set summary{cursor:pointer;font-weight:600;font-size:14px}.mcx .set .f{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:8px;align-items:center;padding:4px 0;font-size:13px}.mcx .set .f small{display:block;color:var(--mut);font-size:11px}.mcx .set .f.ch label{font-weight:600}',
       '.mcx .set input[type=number],.mcx .set select{width:100%;box-sizing:border-box}.mcx .set input[type=checkbox]{width:18px;height:18px;justify-self:start}',
+      '.mcx .fb button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}.mcx .brk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin-top:8px}.mcx .brk h3{font-size:15px;margin:0 0 4px}.mcx .brk p{margin:6px 0}',
       '.mcx>*,.mcx .row>div{min-width:0}.mcx .trk{overflow:hidden}',
       '@media(max-width:700px){.mcx .row{grid-template-columns:minmax(0,1fr)}.mcx .set .f{grid-template-columns:minmax(0,1fr) 96px}}'
     ].join('\n'); document.head.appendChild(st);
@@ -44,7 +45,7 @@ function mcLoad() {
 }
 function mcDraw() {
   var box = document.getElementById('tab-mcap'); var P = mcSettings();
-  box.innerHTML = '<div class="mcx"><div id="mcHead"></div><div class="card set" id="mcSet"></div><div id="mcRes" class="mcx"></div></div>';
+  box.innerHTML = '<div class="mcx"><div id="mcHead" class="mcx"></div><div class="card set" id="mcSet"></div><div id="mcRes" class="mcx"></div></div>';
   mcDrawSettings(); mcDrawRes();
 }
 function mcE(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -114,7 +115,16 @@ function mcDrawRes() {
   document.getElementById('mcHead').innerHTML = '<div class="card"><h2>🌱 Small-Cap Growth Finder — companies under ₹' + nm(P.u_maxmcap, 0) + ' Cr</h2>' +
     '<p class="sm mut">Updated ' + E(upd) + ' · refreshed about every 6 hours · ' + E(m.model || '') + ' · ' + st.length + ' companies researched</p>' +
     '<div class="figs" style="margin-top:10px">' + [[cnt['STRONG GROWTH'], 'strong growth'], [cnt.WATCH, 'on watch'], [cnt.NEUTRAL, 'neutral'], [cnt.AVOID, 'to avoid'], [list.length, 'shown with your settings']].map(function (a) { return '<div><b>' + a[0] + '</b><span>' + a[1] + '</span></div>'; }).join('') + '</div>' +
-    '<div class="bar" style="margin-top:12px"><input id="mcQ" type="search" placeholder="Search name, symbol or sector" value="' + E(mcQ) + '" style="min-width:200px"></div></div>';
+    '<div class="bar fb" id="mcBr" style="margin-top:12px">' + [200, 150, 100, 50].map(function (c) {
+      var n = all.filter(function (x) { return ok(x.s.mcapCr) && x.s.mcapCr <= c; }).length;
+      return '<button data-c="' + c + '" aria-pressed="' + (+P.u_maxmcap === c) + '">Below ₹' + c + ' Cr <span class="sm">(' + n + ')</span></button>'; }).join('') +
+    '<input id="mcQ" type="search" placeholder="Search name, symbol or sector" value="' + E(mcQ) + '" style="min-width:200px"></div></div>' +
+    '<div class="card"><h2>Best growth potential in each size bracket</h2><p class="sm mut">Top 3 per bracket by growth potential, AVOID calls left out. Each bracket holds only its own band, so no company appears twice. Click a bracket button above to see all of it.</p><div class="brk">' +
+    [[150, 200], [100, 150], [50, 100], [0, 50]].map(function (b) {
+      var inb = all.filter(function (x) { return ok(x.s.mcapCr) && x.s.mcapCr > b[0] && x.s.mcapCr <= b[1] && x.r.call !== 'AVOID'; }).sort(function (u, v) { return v.r.gp - u.r.gp; });
+      return '<div><h3>' + (b[0] ? '₹' + b[0] + '–' + b[1] + ' Cr' : 'Below ₹50 Cr') + ' <span class="sm mut">' + inb.length + ' companies</span></h3>' +
+        (inb.slice(0, 3).map(function (x, i) { var p = x.r.pred; return '<p class="sm"><b>' + (i + 1) + '. ' + E(short(x.s.name)) + '</b> <span class="vp ' + vk(x.r.call) + '">' + E(x.r.call) + '</span><br><span class="mut">₹' + nm(x.s.mcapCr, 0) + ' Cr · growth potential ' + nm(x.r.gp, 0) + ' · ' + (p ? p.years : 3) + '-yr base ' + (p ? '<b class="' + cl(p.upL) + '">' + pc(p.upL, 0) + '</b>' : '—') + '</span></p>'; }).join('') || '<p class="sm mut">No company yet.</p>') + '</div>';
+    }).join('') + '</div></div>';
   var lo = -60, hi = 150; list.forEach(function (x) { var p = x.r.pred; if (!p) return; lo = Math.min(lo, p.upLbear); hi = Math.max(hi, P.d_pred ? p.upLbull : p.upL); }); hi = Math.min(hi * 1.1, 600); lo = Math.max(lo, -100);
   var X = function (v) { return ((Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo) * 100).toFixed(2) + '%'; };
   var W = function (a, b) { return (Math.abs(Math.max(lo, Math.min(hi, b)) - Math.max(lo, Math.min(hi, a))) / (hi - lo) * 100).toFixed(2) + '%'; };
@@ -157,5 +167,6 @@ function mcDrawRes() {
     (picks.filter(function (p) { return P.t_closed || !(p.retPct >= P.t_target || p.retPct <= P.t_stop); }).map(function (p) { return '<tr><td>' + E(p.madeOn) + '</td><td>' + E(short(p.name)) + '</td><td class="n">' + rs(p.price) + '</td><td class="n">' + rs(p.priceNow) + '</td><td class="n ' + cl(p.retPct) + '">' + pc(p.retPct) + '</td><td>' + (p.retPct >= P.t_target ? '<span class="pos">hit +' + P.t_target + '%</span>' : p.retPct <= P.t_stop ? '<span class="neg">down ' + P.t_stop + '%</span>' : 'open') + '</td></tr>'; }).join('') || '<tr><td colspan="6" class="mut">No calls yet.</td></tr>') +
     '</tbody></table></div></div>' +
     '<div class="card sm"><b>Research for your own decision, not financial advice.</b> Companies under ₹200 Cr can be hard to sell, can be moved by a few traders and can fall fast. Scores and future prices come from one fixed model with your settings; they are estimates, not promises. The bot never trades these.</div>';
+  document.getElementById('mcBr').onclick = function (e) { var bt = e.target.closest('button'); if (!bt) return; mcP.u_maxmcap = +bt.dataset.c; mcSave(); mcDrawSettings(); mcDrawRes(); };
   var qi = document.getElementById('mcQ'); qi.oninput = function (e) { mcQ = e.target.value.trim().toLowerCase(); clearTimeout(qi._t); qi._t = setTimeout(function () { mcDrawRes(); var n = document.getElementById('mcQ'); n.focus(); n.setSelectionRange(n.value.length, n.value.length); }, 250); };
 }
