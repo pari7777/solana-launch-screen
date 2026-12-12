@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Add 'Small-Cap Growth' (companies under ₹200 Cr) to the live dashboard's left menu, just below SME Stock Picks.
+"""Add '50cr stock' (Small-Cap Growth Finder, companies under ₹200 Cr) to the live dashboard's left menu, just below SME Stock Picks.
 Display only: the page reads sme/microcap.json from GitHub in the browser. No bot restart, no API change.
 Usage: python3 install_live.py <dashboard.html> <microcap_bundle.js>. Every anchor must match exactly once, else NOTHING is written."""
 import sys
@@ -13,14 +13,15 @@ if 'id="tab-mcap"' in s:
     if a < 0 or b < a:
         sys.exit("STOP, nothing written: installed page found but bundle markers missing")
     s = s[:a] + js.strip() + s[b + len("/* MCBUNDLE-END */"):]
+    s = s.replace('<span class="ic">🌱</span>Small-Cap Growth</a>', '<span class="ic">🌱</span>50cr stock</a>').replace("mcap:'Small-Cap Growth Finder',", "mcap:'50cr stock',")
     html.write_text(s, encoding="utf-8"); print("upgraded OK"); sys.exit(0)
 EDITS = [
     ('<a href="#smestk" data-p="smestk"><span class="ic">📈</span>SME Stock Picks</a>',
-     '<a href="#smestk" data-p="smestk"><span class="ic">📈</span>SME Stock Picks</a>\n<a href="#mcap" data-p="mcap"><span class="ic">🌱</span>Small-Cap Growth</a>'),
+     '<a href="#smestk" data-p="smestk"><span class="ic">📈</span>SME Stock Picks</a>\n<a href="#mcap" data-p="mcap"><span class="ic">🌱</span>50cr stock</a>'),
     ('<div id="tab-smestk" data-page="smestk"><div class="card sm mut">loading SME Stock Picks…</div></div>',
      '<div id="tab-smestk" data-page="smestk"><div class="card sm mut">loading SME Stock Picks…</div></div>\n'
      '<div id="tab-mcap" data-page="mcap"><div class="card sm mut">loading Small-Cap Growth Finder…</div></div>'),
-    ("\nconst PT={overview:'Overview',smestk:'SME Stock Picks',", "\n" + js.strip() + "\nconst PT={overview:'Overview',mcap:'Small-Cap Growth Finder',smestk:'SME Stock Picks',"),
+    ("\nconst PT={overview:'Overview',smestk:'SME Stock Picks',", "\n" + js.strip() + "\nconst PT={overview:'Overview',mcap:'50cr stock',smestk:'SME Stock Picks',"),
     ("if(p==='smestk')stkLoad();", "if(p==='smestk')stkLoad();if(p==='mcap')mcLoad();"),
 ]
 for old, new in EDITS:
