@@ -7,11 +7,11 @@
 "winRatePct": null
 },
 "model": "microcap-brain v1",
-"updatedAt": "2026-12-14T05:13:32Z",
+"updatedAt": "2026-12-14T11:13:28Z",
 "by": "Claude small-cap scan",
-"notes": "Price refresh of 15 oldest-priced companies: new prices for Gravity (14.9), Sanrhea (153), Baroda Extrusion (8.94), Neochem (97.0), Mobilise (96.8); others had no newer trade on screener (thin SME trading); no new results, none added or removed.",
+"notes": "Price refresh tried for the 15 oldest-priced companies, but screener.in only returned cached pages no newer than the prices already stored (closes 23 Nov-10 Dec), so no prices changed; no new results, none added or removed.",
 "universe": "NSE/BSE main board and SME companies under ₹200 Cr",
-"scan": "Price refresh 14 Dec 10:41 IST"
+"scan": "Price refresh 14 Dec 16:41 IST"
 },
 "stocks": [
 {
