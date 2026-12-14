@@ -1,48 +1,6 @@
 {
 "ipos": [
 {
-"ipo": "airpro",
-"name": "Airpro Technology India",
-"exchange": "NSE SME",
-"status": "Listed 4 Dec",
-"open": "2026-11-27",
-"close": "2026-12-01",
-"allotment": "2026-12-02",
-"listing": "2026-12-04",
-"priceLow": 99,
-"priceHigh": 99,
-"lot": 1200,
-"minRetail": 237600,
-"issueCr": 35.64,
-"freshCr": 28.91,
-"ofsCr": 6.73,
-"leadManager": "Horizon Management Pvt Ltd",
-"marketMaker": "Choice Equity Broking (per ipoplatform)",
-"registrar": "MUFG Intime India",
-"gmp": 0,
-"gmpAlt": "₹0 final (investorgain GMP tracker); ipogyani also ₹0",
-"subTotal": 1.9,
-"subAsOf": "Final, 1 Dec",
-"mcapCr": 123.77,
-"pePost": 20.36,
-"pePeer": "14–22x (SME peers)",
-"debtEquity": 0.51,
-"roe": 39.53,
-"roce": 19.23,
-"promoterPre": 95,
-"promoterPost": 69.81,
-"sector": "Networking equipment (Wi-Fi, switches)",
-"verdict": "AVOID",
-"fundamentals": 5,
-"valuation": 5,
-"management": 4,
-"growth": 6,
-"sentiment": 3,
-"manipulationRisk": 4,
-"gmpPct": 0.0,
-"sharesCr": 1.2502
-},
-{
 "ipo": "ajpack",
 "name": "A J Packaging",
 "exchange": "NSE SME",
@@ -103,9 +61,9 @@
 "marketMaker": "SKSE Securities Ltd",
 "registrar": "Integrated Registry Management Services Pvt Ltd",
 "gmp": 0.5,
-"gmpAlt": "₹0.5 investorgain (11 Dec 5:37 PM) vs ₹0.5 ipomarket (11 Dec)",
-"subTotal": 1.43,
-"subAsOf": "Day 3, 11 Dec 5:55 PM IST (final not yet out)",
+"gmpAlt": "₹0.5 investorgain (14 Dec) vs ₹0.5 ipoguru and alphave; ipowatch ₹1.5",
+"subTotal": 1.49,
+"subAsOf": "Final, 11 Dec (ipoguru 1.49x; chittorgarh/investorgain last showed 1.43x at 5:55 PM)",
 "sharesCr": 1.7976,
 "mcapCr": 190.55,
 "pePost": 15.05,
@@ -145,9 +103,9 @@
 "marketMaker": "Hem Finlease Pvt Ltd",
 "registrar": "Cameo Corporate Services Ltd",
 "gmp": 0,
-"gmpAlt": "₹0 investorgain (no GMP quoted yet, 11 Dec 5:32 PM)",
+"gmpAlt": "₹0 investorgain (no GMP quoted yet, 14 Dec evening); ipomarket ₹0",
 "subTotal": null,
-"subAsOf": "Not open yet (anchor book 14 Dec)",
+"subAsOf": "Not open yet (anchor book 14 Dec; anchor details not found yet)",
 "sharesCr": 1.78096,
 "mcapCr": 210.15,
 "pePost": 12.71,
@@ -214,7 +172,7 @@
 "ipo": "cloudint",
 "name": "Cloud Interiors",
 "exchange": "BSE SME",
-"status": "Closed · lists 14 Dec",
+"status": "Listed 14 Dec",
 "open": "2026-12-07",
 "close": "2026-12-09",
 "allotment": "2026-12-10",
@@ -229,7 +187,7 @@
 "marketMaker": "Giriraj Stock Broking Pvt Ltd",
 "registrar": "Bigshare Services Pvt Ltd",
 "gmp": 0,
-"gmpAlt": "₹0 investorgain (no GMP quoted, 11 Dec 5:37 PM) vs ₹0 ipomarket (9 Dec)",
+"gmpAlt": "₹0 final investorgain; listed at ₹63 (−4.55%), ₹59.85 at 10:07 AM (HDFC Sky); day close not found",
 "subTotal": 21.19,
 "subAsOf": "Final, 9 Dec",
 "sharesCr": 1.82118,
@@ -270,8 +228,8 @@
 "leadManager": "Mark Corporate Advisors Pvt Ltd",
 "marketMaker": null,
 "registrar": "Bigshare Services Pvt Ltd",
-"gmp": 0,
-"gmpAlt": "₹0 investorgain (no GMP quoted yet, 11 Dec 5:29 PM)",
+"gmp": 11,
+"gmpAlt": "₹11 investorgain (14 Dec evening, first quote) vs ₹0 ipomarket (8:32 AM) and alphave",
 "subTotal": null,
 "subAsOf": "Not open yet",
 "sharesCr": 1.14288,
@@ -291,7 +249,7 @@
 "growth": 4,
 "sentiment": 2,
 "manipulationRisk": 3,
-"gmpPct": 0.0,
+"gmpPct": 5.67,
 "minRetail": 232800
 },
 {
@@ -312,10 +270,10 @@
 "leadManager": "Corpwis Advisors Pvt Ltd",
 "marketMaker": "Giriraj Stock Broking",
 "registrar": "Bigshare Services",
-"gmp": 20,
-"gmpAlt": "₹20 investorgain (11 Dec 5:37 PM) vs ₹10 ipomarket (11 Dec)",
-"subTotal": 0.3,
-"subAsOf": "Day 1, 11 Dec 5:08 PM IST",
+"gmp": 34,
+"gmpAlt": "₹34 investorgain (14 Dec evening) vs ₹34 ipogyani (6:41 PM) and ipomarket; alphave ₹33.5 (1:50 PM); ipowatch ₹24 (older)",
+"subTotal": 0.6,
+"subAsOf": "Day 2, 14 Dec 4:20 PM IST (closes 15 Dec)",
 "sharesCr": 1.5291,
 "mcapCr": 272.17,
 "pePost": 22.3,
@@ -333,7 +291,7 @@
 "growth": 6,
 "sentiment": 5,
 "manipulationRisk": 4,
-"gmpPct": 11.24,
+"gmpPct": 19.1,
 "minRetail": 284800
 },
 {
@@ -355,7 +313,7 @@
 "marketMaker": "Anant Securities",
 "registrar": "KFin Technologies Ltd",
 "gmp": 0,
-"gmpAlt": "₹0 investorgain (no GMP quoted yet, 11 Dec 5:37 PM)",
+"gmpAlt": "₹0 investorgain (no GMP quoted yet, 14 Dec evening); ipomarket ₹0",
 "subTotal": null,
 "subAsOf": "Not open yet (fixed price, no anchor book)",
 "sharesCr": 0.79536,
@@ -397,7 +355,7 @@
 "marketMaker": "Bullpulse Marketedge Pvt Ltd",
 "registrar": "Purva Sharegistry (India) Pvt Ltd",
 "gmp": 0,
-"gmpAlt": "₹0 investorgain (no GMP quoted, 11 Dec 5:33 PM); ipomarket no longer lists it",
+"gmpAlt": "₹0 investorgain (14 Dec) vs ₹0 alphave and ipowatch",
 "subTotal": 3.87,
 "subAsOf": "Final, 10 Dec (ipoguru 3.87x; investorgain showed 3.79x at 5:54 PM)",
 "sharesCr": 2.1055,
@@ -424,7 +382,7 @@
 "ipo": "shreyas",
 "name": "Shreyas Fabtech",
 "exchange": "NSE SME",
-"status": "Closed · lists 14 Dec",
+"status": "Listed 14 Dec",
 "open": "2026-12-07",
 "close": "2026-12-09",
 "allotment": "2026-12-10",
@@ -439,7 +397,7 @@
 "marketMaker": "Rikhav Securities Ltd",
 "registrar": "MUFG Intime India",
 "gmp": 2,
-"gmpAlt": "₹2 investorgain (11 Dec 5:37 PM) vs ₹3 ipomarket (10 Dec)",
+"gmpAlt": "₹3 final investorgain (₹2.5 alphave); listed at ₹79.95 (+14.21%), ₹76 at 10:14 AM (HDFC Sky); day close not found",
 "subTotal": 7.76,
 "subAsOf": "Final, 9 Dec",
 "sharesCr": 2.0614953,
@@ -481,9 +439,9 @@
 "marketMaker": "Comfort Securities Ltd",
 "registrar": "Bigshare Services Pvt Ltd",
 "gmp": 1,
-"gmpAlt": "₹1 investorgain (11 Dec 5:37 PM) vs ₹1 ipomarket (11 Dec); was ₹12 on 10 Dec",
-"subTotal": 1.44,
-"subAsOf": "Day 3, 11 Dec 5:54 PM IST (final not yet out)",
+"gmpAlt": "₹1 investorgain (14 Dec) vs ₹1 ipoguru, alphave and ipowatch",
+"subTotal": 1.5,
+"subAsOf": "Final, 11 Dec (ipoguru 1.5x; HDFC Sky 1.44x at 5:19 PM)",
 "sharesCr": 1.1442,
 "mcapCr": 92.68,
 "pePost": 46.34,
@@ -550,7 +508,7 @@
 "ipo": "yogiraj",
 "name": "Yogiraj Powertech",
 "exchange": "NSE SME",
-"status": "Closed · lists 14 Dec",
+"status": "Listed 14 Dec",
 "open": "2026-12-07",
 "close": "2026-12-09",
 "allotment": "2026-12-10",
@@ -565,7 +523,7 @@
 "marketMaker": "Giriraj Stock Broking Pvt Ltd",
 "registrar": "Integrated Registry Management Services",
 "gmp": 1,
-"gmpAlt": "₹1 investorgain (11 Dec 5:37 PM); ipomarket ₹15 (8 Dec, older)",
+"gmpAlt": "₹1 final investorgain; listed flat at ₹81 and hit 5% lower circuit at ₹76.95 (HDFC Sky, ipoplatform)",
 "subTotal": 1.75,
 "subAsOf": "Final, 9 Dec",
 "sharesCr": 2.20699,
@@ -608,7 +566,7 @@
 "marketMaker": "Aryaman Capital Markets Ltd",
 "registrar": "MUFG Intime India Pvt Ltd",
 "gmp": 0,
-"gmpAlt": "₹0 investorgain (no GMP quoted yet, 11 Dec 5:29 PM); ipomarket not yet listing it",
+"gmpAlt": "₹0 investorgain (no GMP quoted yet, 14 Dec evening); ipomarket ₹0",
 "subTotal": null,
 "subAsOf": "Not open yet",
 "mcapCr": 140.96,
@@ -629,49 +587,93 @@
 "manipulationRisk": 5,
 "gmpPct": 0.0,
 "sharesCr": 1.40959
+},
+{
+"ipo": "harit",
+"name": "Harit Industries",
+"exchange": "NSE SME",
+"status": "Opens 17 Dec",
+"open": "2026-12-17",
+"close": "2026-12-21",
+"allotment": "2026-12-22",
+"listing": "2026-12-24",
+"priceLow": 114,
+"priceHigh": 120,
+"lot": 1200,
+"issueCr": 70.0,
+"freshCr": 70.0,
+"ofsCr": 0.0,
+"leadManager": "Indorient Financial Services Ltd",
+"marketMaker": "Allwin Securities Ltd",
+"registrar": "Bigshare Services Pvt Ltd",
+"gmp": 0,
+"gmpAlt": "₹0 investorgain (no GMP quoted, 14 Dec 17:35); ipoguru ₹0; Chanakya 'awaited'",
+"subTotal": null,
+"subAsOf": "Not open yet",
+"mcapCr": 247.98,
+"pePost": 17.59,
+"pePeer": "RHP peers: Orbit Exports 21.11x, Himatsingka Seide 13.46x, Shree Karni Fabcom 24.75x (avg 19.77x). Recent textile SME IPOs (Chanakya): Paramount Syntex 10.95x, Unitec Fibres 12.17x, Vivekanand Cotspin 16.30x. Multibagg quotes Harit at 12.04x on pre-issue FY26 EPS; post-issue 17.59x (Chanakya)",
+"debtEquity": 1.25,
+"roe": 27.42,
+"roce": 16.73,
+"promoterPre": 94.57,
+"promoterPost": 67.88,
+"sector": "Home textiles: curtain & upholstery fabrics and fabric processing (Bhiwandi/Thane, Maharashtra)",
+"verdict": "NEUTRAL",
+"fundamentals": 6,
+"valuation": 5,
+"management": 5,
+"growth": 4,
+"sentiment": 3,
+"manipulationRisk": 6,
+"sharesCr": 2.0665,
+"gmpPct": 0.0,
+"minRetail": 288000
+},
+{
+"ipo": "apar",
+"name": "Apar Advertisers",
+"exchange": "BSE SME",
+"status": "Opens 18 Dec",
+"open": "2026-12-18",
+"close": "2026-12-22",
+"allotment": "2026-12-23",
+"listing": "2026-12-28",
+"priceLow": 71,
+"priceHigh": 75,
+"lot": 1600,
+"issueCr": 18.74,
+"freshCr": 18.74,
+"ofsCr": 0.0,
+"leadManager": "Pune E Stock Broking Ltd",
+"marketMaker": "Pune E Stock Broking Ltd",
+"registrar": "Bigshare Services Pvt Ltd",
+"gmp": 0,
+"gmpAlt": "₹0 investorgain (14 Dec 2026, trend 'Initial'); ipoguru also ₹0 / none yet",
+"subTotal": null,
+"subAsOf": "Not open yet",
+"mcapCr": 71.32,
+"pePost": 10.13,
+"pePeer": "Liqvd Digital 10.74x, Century Business Media 8.59x, Simca Advertising 16.14x, Value 360 Communications 20.74x, Yaap Digital 18.72x (IPO P/Es, Chittorgarh/Chanakya)",
+"debtEquity": 0.02,
+"roe": 55.16,
+"roce": 55.18,
+"promoterPre": 100.0,
+"promoterPost": 73.72,
+"sector": "Out-of-home (OOH) advertising – hoardings, transit, digital billboards (Mumbai-based)",
+"verdict": "NEUTRAL",
+"fundamentals": 6,
+"valuation": 7,
+"management": 4,
+"growth": 6,
+"sentiment": 3,
+"manipulationRisk": 4,
+"sharesCr": 0.95092,
+"gmpPct": 0.0,
+"minRetail": 240000
 }
 ],
 "financials": [
-{
-"ipo": "airpro",
-"period": "FY24",
-"revenueCr": 22.0,
-"ebitdaCr": 2.67,
-"patCr": 1.13,
-"netWorthCr": 4.3,
-"borrowingsCr": 10.52,
-"cfoCr": 0.29
-},
-{
-"ipo": "airpro",
-"period": "FY25",
-"revenueCr": 28.01,
-"ebitdaCr": 4.28,
-"patCr": 2.29,
-"netWorthCr": 6.59,
-"borrowingsCr": 8.96,
-"cfoCr": 1.8
-},
-{
-"ipo": "airpro",
-"period": "FY26",
-"revenueCr": 39.09,
-"ebitdaCr": 9.41,
-"patCr": 6.08,
-"netWorthCr": 12.91,
-"borrowingsCr": 4.97,
-"cfoCr": null
-},
-{
-"ipo": "airpro",
-"period": "H1 Sep-26",
-"revenueCr": 19.31,
-"ebitdaCr": 4.86,
-"patCr": 3.18,
-"netWorthCr": 16.09,
-"borrowingsCr": 8.15,
-"cfoCr": null
-},
 {
 "ipo": "ajpack",
 "period": "FY24",
@@ -1221,19 +1223,89 @@
 "netWorthCr": 17.35,
 "borrowingsCr": 50.9,
 "cfoCr": -7.75
+},
+{
+"ipo": "harit",
+"period": "FY24",
+"revenueCr": 118.26,
+"ebitdaCr": 15.48,
+"patCr": 7.35,
+"netWorthCr": 27.0,
+"borrowingsCr": 65.66,
+"cfoCr": 8.27
+},
+{
+"ipo": "harit",
+"period": "FY25",
+"revenueCr": 128.84,
+"ebitdaCr": 22.05,
+"patCr": 12.17,
+"netWorthCr": 39.18,
+"borrowingsCr": 57.48,
+"cfoCr": 16.53
+},
+{
+"ipo": "harit",
+"period": "FY26",
+"revenueCr": 140.11,
+"ebitdaCr": 24.57,
+"patCr": 14.1,
+"netWorthCr": 63.68,
+"borrowingsCr": 79.71,
+"cfoCr": 9.46
+},
+{
+"ipo": "harit",
+"period": "5M Aug-26",
+"revenueCr": 65.63,
+"ebitdaCr": 11.41,
+"patCr": 6.71,
+"netWorthCr": 70.38,
+"borrowingsCr": 82.78,
+"cfoCr": -1.17
+},
+{
+"ipo": "apar",
+"period": "FY24",
+"revenueCr": 42.66,
+"ebitdaCr": 4.31,
+"patCr": 2.77,
+"netWorthCr": 5.65,
+"borrowingsCr": 2.22,
+"cfoCr": 4.56
+},
+{
+"ipo": "apar",
+"period": "FY25",
+"revenueCr": 52.66,
+"ebitdaCr": 5.58,
+"patCr": 3.67,
+"netWorthCr": 9.32,
+"borrowingsCr": 1.4,
+"cfoCr": 1.8
+},
+{
+"ipo": "apar",
+"period": "FY26",
+"revenueCr": 61.56,
+"ebitdaCr": 9.98,
+"patCr": 7.04,
+"netWorthCr": 16.42,
+"borrowingsCr": 0.31,
+"cfoCr": 3.62
+},
+{
+"ipo": "apar",
+"period": "Q1 Jun-26",
+"revenueCr": 17.29,
+"ebitdaCr": 3.2,
+"patCr": 2.32,
+"netWorthCr": 18.69,
+"borrowingsCr": 1.06,
+"cfoCr": null
 }
 ],
 "gmp": [
-{
-"ipo": "airpro",
-"date": "2026-11-24",
-"gmp": 0
-},
-{
-"ipo": "airpro",
-"date": "2026-11-25",
-"gmp": 4
-},
 {
 "ipo": "ajpack",
 "date": "2026-11-20",
@@ -1628,33 +1700,59 @@
 "ipo": "paptech",
 "date": "2026-12-11",
 "gmp": 0
+},
+{
+"ipo": "harit",
+"date": "2026-12-14",
+"gmp": 0
+},
+{
+"ipo": "apar",
+"date": "2026-12-14",
+"gmp": 0
+},
+{
+"ipo": "govindah",
+"date": "2026-12-14",
+"gmp": 34
+},
+{
+"ipo": "aditya",
+"date": "2026-12-14",
+"gmp": 0.5
+},
+{
+"ipo": "sobo",
+"date": "2026-12-14",
+"gmp": 1
+},
+{
+"ipo": "motheragri",
+"date": "2026-12-14",
+"gmp": 0
+},
+{
+"ipo": "dasra",
+"date": "2026-12-14",
+"gmp": 11
+},
+{
+"ipo": "alps",
+"date": "2026-12-14",
+"gmp": 0
+},
+{
+"ipo": "metatech",
+"date": "2026-12-14",
+"gmp": 0
+},
+{
+"ipo": "paptech",
+"date": "2026-12-14",
+"gmp": 0
 }
 ],
 "subscription": [
-{
-"ipo": "airpro",
-"day": "Day 1 (27 Nov)",
-"qib": 0.0,
-"nii": 0.59,
-"retail": 1.0,
-"total": 0.8
-},
-{
-"ipo": "airpro",
-"day": "Day 2 (30 Nov)",
-"qib": 0.0,
-"nii": 0.6,
-"retail": 1.47,
-"total": 1.04
-},
-{
-"ipo": "airpro",
-"day": "Day 3 final (1 Dec)",
-"qib": 0.0,
-"nii": 1.3,
-"retail": 2.5,
-"total": 1.9
-},
 {
 "ipo": "ajpack",
 "day": "Day 1 (1 Dec)",
@@ -1848,22 +1946,6 @@
 "total": 1.75
 },
 {
-"ipo": "aditya",
-"day": "Day 3 (11 Dec, 5:55 PM)",
-"qib": 5.61,
-"nii": 1.39,
-"retail": 0.84,
-"total": 1.43
-},
-{
-"ipo": "sobo",
-"day": "Day 3 (11 Dec, 5:54 PM)",
-"qib": 0.0,
-"nii": 0.34,
-"retail": 2.54,
-"total": 1.44
-},
-{
 "ipo": "govindah",
 "day": "Day 1 (11 Dec, 5:08 PM)",
 "qib": 2.88,
@@ -1878,79 +1960,33 @@
 "nii": 7.51,
 "retail": 3.45,
 "total": 3.87
+},
+{
+"ipo": "aditya",
+"day": "Day 3 final (11 Dec)",
+"qib": 5.61,
+"nii": 1.61,
+"retail": 0.84,
+"total": 1.49
+},
+{
+"ipo": "sobo",
+"day": "Day 3 final (11 Dec)",
+"qib": 0.0,
+"nii": 0.45,
+"retail": 2.54,
+"total": 1.5
+},
+{
+"ipo": "govindah",
+"day": "Day 2 (14 Dec, 4:20 PM)",
+"qib": 2.88,
+"nii": 1.37,
+"retail": 0.3,
+"total": 0.6
 }
 ],
 "profile": [
-{
-"ipo": "airpro",
-"key": "business",
-"text": "Jaipur company (2014) that designs, assembles, sells and services wired and wireless networking gear under its own AIRPRO brand: Wi-Fi access points, WLAN controllers, Ethernet and industrial PoE switches, gateways, 4G/5G CPE and the AirproCloud management platform. Also white-label products. ISO 9001 & 14001."
-},
-{
-"ipo": "airpro",
-"key": "customers",
-"text": "B2B via distributors, system integrators and e-commerce to enterprise, government, education, healthcare and industry. A large share of revenue comes through one national distributor that also sells rival brands (exact % not found). Repeat business ≈27% of FY25 revenue."
-},
-{
-"ipo": "airpro",
-"key": "moat",
-"text": "Weak to moderate: own firmware and cloud layer, Make-in-India fit. But it relies on imported chipsets and third-party manufacturing and competes with Cisco, Huawei, Juniper, D-Link and others."
-},
-{
-"ipo": "airpro",
-"key": "debt",
-"text": "Borrowings ₹10.84 Cr (Dec-25) → ₹4.97 Cr (Mar-26) → ₹8.15 Cr (Sep-26); D/E 0.51x at Sep-26 (1.36x in FY25). No IPO money for debt repayment. Interest cover: not found."
-},
-{
-"ipo": "airpro",
-"key": "management",
-"text": "MD Deepak Jain (44.9% holder), WTD Rajesh Vakharia, Bhansali family as large holders. CFO Manoj Jain. Promoter group 95% → 69.81% post-issue (m.Stock shows 42.4% → 30.8%; sources conflict). Pledge: not found."
-},
-{
-"ipo": "airpro",
-"key": "relatedParty",
-"text": "Related-party details and auditor: not found. Six promoter-group sellers take ₹6.73 Cr via OFS (≈19% of the issue)."
-},
-{
-"ipo": "airpro",
-"key": "legal",
-"text": "1 criminal case against promoters (₹0.31 Cr), 2 tax cases each against company and promoters (small amounts). No SEBI action found."
-},
-{
-"ipo": "airpro",
-"key": "market",
-"text": "Market share and order book not found. Pan-India distribution from Jaipur. Listed peers: D-Link India (P/E ≈13.9x), Black Box (30–70x), SME peers EPW India (14.4x), Mangal Compusolution (18.9x), Sahasra Electronics (21.7x)."
-},
-{
-"ipo": "airpro",
-"key": "industry",
-"text": "TechSci: India enterprise LAN equipment market USD 3.6 bn (2024) → USD 6.8 bn by 2030, ≈11% CAGR, driven by Digital India, Smart Cities, 5G and cloud. Make-in-India and trusted-source rules help local assemblers. Risks: imported chipsets, duties and currency, price wars with global brands."
-},
-{
-"ipo": "airpro",
-"key": "bull",
-"text": "FY29 revenue ≈₹75 Cr, PAT ≈₹12 Cr: Jaipur plant ramps up, local-assembly demand grows, more distributors."
-},
-{
-"ipo": "airpro",
-"key": "base",
-"text": "FY29 revenue ≈₹55–58 Cr, PAT ≈₹7–8 Cr: grows with the industry (12–14% CAGR); margin eases to ≈13–14%."
-},
-{
-"ipo": "airpro",
-"key": "bear",
-"text": "FY29 revenue ≈₹38–42 Cr (flat), PAT ≈₹3–3.5 Cr: key distributor lost or chipset shock; margins revert to FY25's ≈8%."
-},
-{
-"ipo": "airpro",
-"key": "profitJump",
-"text": "YES — PAT 1.13 (FY24) → 2.29 (FY25) → 6.08 Cr (FY26, +165%) on +40% revenue; EBITDA margin 15% → 24%. Q4 FY26 alone ≈₹17 Cr revenue vs ≈₹7.4 Cr per quarter earlier (derived). Debt dipped at year-end."
-},
-{
-"ipo": "airpro",
-"key": "reservation",
-"text": "Fixed-price issue: NII ≈50%, Retail ≈50%, QIB 0%, market maker 1,80,000 shares. No anchors."
-},
 {
 "ipo": "ajpack",
 "key": "business",
@@ -2930,99 +2966,149 @@
 "ipo": "paptech",
 "key": "reservation",
 "text": "39,96,000 fresh shares; market maker Aryaman Capital Markets 2,04,000 (5.1%); net offer 37,92,000. Chanakya gives net-offer split QIB 10%, NII 45%, individuals 45% (ipoguru says retail ≥35%, NII ≥15%). Anchor portion not found. Retail minimum 2 lots = 2,400 shares = ₹2,40,000."
+},
+{
+"ipo": "harit",
+"key": "business",
+"text": "Maharashtra company, set up in Nov 2019, that weaves, dyes, prints, embroiders and stitches home textiles. About half of FY26 sales came from fabric processing job work (₹69.97 Cr), 38% from curtain and upholstery fabrics (₹53.56 Cr) and 7% from ready-made curtains, plus yarn and greige trading through subsidiaries. Plants are in Bhiwandi and Thane; a new dyeing unit had not started production by Oct 2026."
+},
+{
+"ipo": "harit",
+"key": "customers",
+"text": "Spread out: 1,303 active clients in FY26, top 10 were 30.5% of revenue and the largest only 4.6%. Sales are India-only and very local: Maharashtra 74%, Gujarat 7.5%. Top 10 suppliers give 61% of purchases, with no long-term supply contracts. Business runs on purchase orders with 4–6 week lead times."
+},
+{
+"ipo": "harit",
+"key": "moat",
+"text": "Modest. Having weaving, processing and finishing under one roof helps with cost and speed, and margins (EBITDA ≈17.5%) are good for textiles. But this is a crowded, fragmented industry with low entry barriers, and the client count has not grown since FY24 (1,444 → 1,303)."
+},
+{
+"ipo": "harit",
+"key": "profitJump",
+"text": "Partly. PAT went 7.35 → 12.17 → 14.10 Cr (FY24–FY26) while revenue grew only 18% in two years; the jump came from margins (EBITDA 13% → 17.5%), not volume. Cash did not keep up: operating cash flow fell from 16.53 Cr (FY25) to 9.46 Cr (FY26) and was −1.17 Cr in the five months to Aug 2026."
+},
+{
+"ipo": "harit",
+"key": "debt",
+"text": "High but falling relative to equity. Borrowings 79.71 Cr at Mar-26 and 82.78 Cr at Aug-26 (D/E 1.25x → 1.18x); outstanding principal ₹89.12 Cr at 30 Nov 2026. Debt rose ≈39% in FY26 to fund ₹37.7 Cr capex. ₹48.78 Cr of the IPO repays loans (Axis, HDFC, Standard Chartered), with prepayment penalties of 2–4%. Promoters have given personal guarantees and a promoter home is mortgaged to HDFC."
+},
+{
+"ipo": "harit",
+"key": "market",
+"text": "At ₹120 the post-issue market cap is ≈₹247.98 Cr (≈2.07 Cr shares, derived from Chanakya/multibagg): 17.6x FY26 PAT, ≈15.4x annualised 5M FY27, P/B ≈1.8x post-issue. Multibagg/RHP quote 12.04x using pre-issue EPS. RHP peers average 19.77x, but recent textile SME IPOs priced at 11–16x listed flat to −14%."
+},
+{
+"ipo": "harit",
+"key": "management",
+"text": "Promoters Pankaj Chandrakant Mishra (46.24%) and Devyani Pankaj Mishra (48.15%), with Chandrakant Ramswaroop Mishra as a non-holding non-executive director. Promoter holding falls from 94.57% to 67.88% (multibagg also shows 94.39%/94.58%). Past filing delays and auditor changes are listed as risks; auditor name not found."
+},
+{
+"ipo": "harit",
+"key": "relatedParty",
+"text": "The company pays rent to promoter-linked entities for its weaving unit, dyeing unit, registered office and warehouse; amounts not found. Four promoter-group firms are in a similar business (Shyamjyot Fabtex, Jai Bhavani Furnishing, Harit Fabtex (India), Daphne Multitrading), but non-competes were signed only with Harit Concepts and Daphne Multitrading."
+},
+{
+"ipo": "harit",
+"key": "legal",
+"text": "Small amounts overall (all cases below the ₹56 lakh materiality bar). The serious one: a criminal case (RCC 1695 of 2026) over a worker's fatal fall at the III-Dyeing Unit, with promoter Pankaj Mishra co-accused; next hearing 4 Jan 2027. A compounding application over a 2020 share allotment is pending (hearing 30 Mar 2027). Contingent liabilities ₹11.15 lakh."
+},
+{
+"ipo": "harit",
+"key": "industry",
+"text": "Indian home-textile demand (curtains, upholstery) tracks housing, hotels and furnishing retail and is highly fragmented. Margins depend on yarn and fabric prices, power cost (7.9% of Harit's FY26 expenses) and working capital (≈178 days for Harit). Competition is intense and pricing power is limited."
+},
+{
+"ipo": "harit",
+"key": "bull",
+"text": "Analyst estimate: FY29 revenue ≈₹200 Cr and PAT ≈₹24 Cr — new dyeing unit ramps up, sales grow ≈12% a year and interest savings from IPO repayment (≈₹3.7 Cr a year per Chanakya's example) lift margins."
+},
+{
+"ipo": "harit",
+"key": "base",
+"text": "Analyst estimate: FY29 revenue ≈₹170 Cr and PAT ≈₹18 Cr — growth stays near the past ≈7–8% a year, margins flat, some interest saved."
+},
+{
+"ipo": "harit",
+"key": "bear",
+"text": "Analyst estimate: FY29 revenue ≈₹140 Cr (flat) and PAT ≈₹10 Cr — weak demand or yarn price swings squeeze margins, working capital keeps eating cash and debt creeps back up."
+},
+{
+"ipo": "harit",
+"key": "reservation",
+"text": "58,33,200 fresh shares; market maker Allwin Securities 2,92,800 (5.02%); net offer 55,40,400. Sources disagree on the net-offer split: Chanakya says QIB ≤1%, HNI ≥25%, individuals ≥74% (does not add up cleanly), while chittorgarh's DRHP-era page says QIB ≤50%, retail ≥35%, NII ≥15%. Anchor portion not found. Minimum for individuals 2 lots = 2,400 shares = ₹2,88,000."
+},
+{
+"ipo": "apar",
+"key": "business",
+"text": "Mumbai company, set up in May 2020, that sells outdoor advertising space: hoardings, railway and bus branding, kiosks, mall branding and LED/digital billboards. It says it has over 150 hoardings in Mumbai and over 500 across India, and 104 LED billboards in FY26. It leases all its sites rather than owning them, and bids for Indian Railways advertising tenders. Only 32 staff as of 1 Dec 2026."
+},
+{
+"ipo": "apar",
+"key": "customers",
+"text": "Clients come from financial services, education, FMCG, real estate and autos, mostly on one-off campaign orders with no long-term contracts. Sources disagree on concentration: Chanakya says top 10 customers were 26.49% of FY26 revenue, while ipoguru (from the DRHP) says the top customer alone was 31.91% and the top 10 were 64.50%. Multibagg reports client retention fell to 43.70%. Business is concentrated in Mumbai and Navi Mumbai."
+},
+{
+"ipo": "apar",
+"key": "moat",
+"text": "Weak to moderate. Good hoarding locations and railway contracts are useful, but sites are leased and must be renewed, and rivals (organised and unorganised) compete on price. The digital-billboard upgrade could lift margins but is easy for competitors to copy."
+},
+{
+"ipo": "apar",
+"key": "profitJump",
+"text": "YES — PAT rose 2.77 → 3.67 → 7.04 Cr (FY24–FY26) while income grew only 42.7 → 61.6 Cr; EBITDA margin jumped from 10.7% to 16.3% in the year before the IPO. Q1 FY27 margin was even higher at 18.6%. Cash flow lags: FY26 operating cash flow 3.62 Cr is only about half of PAT (FY25: 1.80 Cr vs 3.67 Cr PAT). FY26 PAT is 7.04 Cr per Chittorgarh/Chanakya but 7.10 Cr per ipoguru/multibagg."
+},
+{
+"ipo": "apar",
+"key": "debt",
+"text": "Almost debt-free: borrowings 0.31 Cr at Mar-26 and 1.06 Cr at Jun-26, D/E 0.02–0.06x. None of the IPO money goes to debt repayment."
+},
+{
+"ipo": "apar",
+"key": "market",
+"text": "At ₹75 the post-issue market cap is ₹71.32 Cr: about 10.1x FY26 PAT (post-issue) and 7.7x annualised Q1 FY27 EPS (Chittorgarh); P/B about 2.8–3.2x. Listed SME ad peers came at 8.6x–20.7x, but most of them listed at a loss on day one (−0.1% to −16%). ROE 55.16% for FY26 is flattered by a tiny equity base; RoNW is 43.03%."
+},
+{
+"ipo": "apar",
+"key": "management",
+"text": "Promoters Vinod Basant Pandey (Chairman, MD & CEO, ~41%), Amit Chandrakant Sheth (Whole Time Director, ~41%) and Tejen Bharat Botadra (~18%) hold ~100% before and 73.72% after the issue. Promoters' weighted average cost is about ₹0.01 per share (ipoguru). Tejen Botadra runs a similar business and signed a non-compete on 13 May 2026. Multibagg notes 62 delayed GST/PF/ESIC filings. Auditor not found."
+},
+{
+"ipo": "apar",
+"key": "relatedParty",
+"text": "The registered office is leased from a promoter, with the lease running only until December 2026. A promoter (Tejen Botadra) runs a similar OOH business, covered by a non-compete. Detailed related-party sales/purchase figures not found in the sources read."
+},
+{
+"ipo": "apar",
+"key": "legal",
+"text": "Company faces a Bombay High Court civil suit over the 'APAR' name seeking about ₹50 lakh damages; some trademarks are under opposition and the logo is unregistered. Promoters face nine tax proceedings and a civil case totalling about ₹1.17 Cr, and the company and promoters jointly face one criminal case of about ₹1.43 lakh (ipoguru)."
+},
+{
+"ipo": "apar",
+"key": "industry",
+"text": "Indian outdoor advertising is growing with infrastructure, metro and railway spending, and digital screens command higher rates than static hoardings. Ad budgets are cyclical and cut quickly in slowdowns. Site leases and municipal permissions are the key costs and risks."
+},
+{
+"ipo": "apar",
+"key": "bull",
+"text": "Analyst estimate: FY29 income ≈₹112 Cr and PAT ≈₹15–16 Cr — digital conversion lifts rates, railway tenders won, margins near 14%."
+},
+{
+"ipo": "apar",
+"key": "base",
+"text": "Analyst estimate: FY29 income ≈₹94 Cr and PAT ≈₹10 Cr — growth around 15% a year, PAT margin settles near 11%."
+},
+{
+"ipo": "apar",
+"key": "bear",
+"text": "Analyst estimate: FY29 income ≈₹71 Cr and PAT ≈₹4 Cr — ad slowdown, lost site leases or customer losses push margins back to FY24–FY25 levels (~6%)."
+},
+{
+"ipo": "apar",
+"key": "reservation",
+"text": "24,99,200 fresh shares; market maker Pune E Stock Broking 1,20,000; net offer 23,79,200. Chittorgarh split: QIB 11,84,000 (49.76%, incl. anchor 7,10,400), NII 3,60,000 (15.13%), individuals 8,35,200 (35.10%). Retail minimum is 2 lots = 3,200 shares = ₹2,40,000 (Chanakya, Chittorgarh); multibagg shows ₹1,20,000 for one lot."
 }
 ],
 "lists": [
-{
-"ipo": "airpro",
-"kind": "reason",
-"n": 1,
-"text": "FY26 earnings jump (PAT +165%, margins +9 pts, a ₹17 Cr Q4) and a year-end dip in debt look like pre-IPO window dressing; ≈20x P/E prices it as permanent."
-},
-{
-"ipo": "airpro",
-"kind": "reason",
-"n": 2,
-"text": "Weak listing case: GMP ₹0–4 (≈4%), the lead manager's 2026 SME listings average −5.5%, and the 2-lot ticket is ₹2.38 lakh."
-},
-{
-"ipo": "airpro",
-"kind": "reason",
-"n": 3,
-"text": "Narrow business: one national distributor dominates, imported components, no clear moat, weak cash conversion, and promoters sell ₹6.7 Cr via OFS."
-},
-{
-"ipo": "airpro",
-"kind": "risk",
-"n": 1,
-"text": "Losing or cutting back the single national distributor (which also sells rivals) would hit revenue hard."
-},
-{
-"ipo": "airpro",
-"kind": "risk",
-"n": 2,
-"text": "FY26 EBITDA margin of ≈24% may not hold against global brands and chipset cost shocks."
-},
-{
-"ipo": "airpro",
-"kind": "risk",
-"n": 3,
-"text": "SME liquidity and governance: one market maker, weak lead-manager record, criminal case against a promoter, undisclosed related-party and auditor details."
-},
-{
-"ipo": "airpro",
-"kind": "flag",
-"n": 1,
-"text": "PAT +165% in FY26; EBITDA margin 15% → 24%"
-},
-{
-"ipo": "airpro",
-"kind": "flag",
-"n": 2,
-"text": "Q4 FY26 revenue spike (≈₹17 Cr vs ≈₹7.4 Cr/quarter)"
-},
-{
-"ipo": "airpro",
-"kind": "flag",
-"n": 3,
-"text": "Borrowings fell at year-end then rose again (possible window dressing)"
-},
-{
-"ipo": "airpro",
-"kind": "flag",
-"n": 4,
-"text": "Weak cash conversion (CFO ₹0.29 / ₹1.80 Cr vs PAT ₹1.13 / ₹2.29 Cr in FY24/25)"
-},
-{
-"ipo": "airpro",
-"kind": "flag",
-"n": 5,
-"text": "Heavy reliance on one distributor"
-},
-{
-"ipo": "airpro",
-"kind": "flag",
-"n": 6,
-"text": "Lead manager: 3 of 5 recent SME IPOs listed below issue price"
-},
-{
-"ipo": "airpro",
-"kind": "flag",
-"n": 7,
-"text": "≈19% of issue is OFS (promoters cashing out)"
-},
-{
-"ipo": "airpro",
-"kind": "flag",
-"n": 8,
-"text": "Criminal case pending against a promoter"
-},
-{
-"ipo": "airpro",
-"kind": "flag",
-"n": 9,
-"text": "Promoter-holding figures conflict between sources"
-},
 {
 "ipo": "ajpack",
 "kind": "reason",
@@ -4288,39 +4374,195 @@
 "kind": "flag",
 "n": 6,
 "text": "Lead manager's recent SME record is mixed: Narmadesh Brass −40% vs Diksha Polymers +86%"
+},
+{
+"ipo": "harit",
+"kind": "reason",
+"n": 1,
+"text": "Decent business quality for an SME: ROE 27%, EBITDA margin ≈17.5%, 1,300+ clients with low customer concentration."
+},
+{
+"ipo": "harit",
+"kind": "reason",
+"n": 2,
+"text": "Price is middling: 17.6x FY26 post-issue P/E, below RHP peers (≈19.8x) but above recent textile SME IPOs (11–16x) that listed flat or lower."
+},
+{
+"ipo": "harit",
+"kind": "reason",
+"n": 3,
+"text": "IPO money mostly repays debt (₹48.78 Cr), which should cut interest, but does not fund growth."
+},
+{
+"ipo": "harit",
+"kind": "reason",
+"n": 4,
+"text": "No grey-market premium (₹0) and the lead manager's last four SME listings were flat or negative — little sign of a listing pop."
+},
+{
+"ipo": "harit",
+"kind": "risk",
+"n": 1,
+"text": "Slow top-line growth (≈8% a year) and falling operating cash flow (negative in 5M FY27)."
+},
+{
+"ipo": "harit",
+"kind": "risk",
+"n": 2,
+"text": "Heavy working capital (≈178 days) and debt that rose 39% in FY26 to fund capex."
+},
+{
+"ipo": "harit",
+"kind": "risk",
+"n": 3,
+"text": "Concentrated in Maharashtra (74% of sales, all plants); yarn/fabric price swings; only 38.6% of insurable assets are insured."
+},
+{
+"ipo": "harit",
+"kind": "risk",
+"n": 4,
+"text": "New dyeing unit not yet producing (factory licence pending); IV-Dyeing Unit approvals are in the landlord's name."
+},
+{
+"ipo": "harit",
+"kind": "flag",
+"n": 1,
+"text": "Criminal case over a fatal workplace accident with promoter Pankaj Mishra co-accused"
+},
+{
+"ipo": "harit",
+"kind": "flag",
+"n": 2,
+"text": "13:1 bonus issue in FY26 before the IPO — promoters' cost per share is negligible vs ₹120 (preferential allotment of 8,32,000 shares at ₹125 in Jan 2026 was above the IPO price)"
+},
+{
+"ipo": "harit",
+"kind": "flag",
+"n": 3,
+"text": "Pending compounding application over a 2020 preferential allotment (regulatory lapse); past filing delays and auditor changes"
+},
+{
+"ipo": "harit",
+"kind": "flag",
+"n": 4,
+"text": "Rent paid to promoter-linked entities for key plants and offices; promoter-group firms in the same business without non-competes"
+},
+{
+"ipo": "harit",
+"kind": "flag",
+"n": 5,
+"text": "Lead manager Indorient's recent SME record is weak: Green Asia Impex, Liqvd Digital and Om Galaxy listed flat, Digilogic −20%; current returns −50% to +75%"
+},
+{
+"ipo": "harit",
+"kind": "flag",
+"n": 6,
+"text": "DRHP-era data on chittorgarh/ipoplatform differs from RHP figures (e.g. debt-repayment object ₹52.48 Cr vs ₹48.78 Cr; FY25 PAT 12.11 vs 12.17 Cr)"
+},
+{
+"ipo": "apar",
+"kind": "reason",
+"n": 1,
+"text": "Clean balance sheet (almost no debt) and a high FY26 ROE of 55% at a modest ~10x post-issue P/E."
+},
+{
+"ipo": "apar",
+"kind": "reason",
+"n": 2,
+"text": "But profit nearly doubled in the year before the IPO, and operating cash flow is only about half of reported PAT."
+},
+{
+"ipo": "apar",
+"kind": "reason",
+"n": 3,
+"text": "Customer concentration is unclear (top 10 at 26% or 65% depending on source) and client retention reportedly fell to 44%."
+},
+{
+"ipo": "apar",
+"kind": "reason",
+"n": 4,
+"text": "Lead manager has no prior SME IPO record, GMP is ₹0, and recent ad-sector SME IPOs mostly listed at a loss."
+},
+{
+"ipo": "apar",
+"kind": "reason",
+"n": 5,
+"text": "About ₹4.8 Cr of the ₹18.74 Cr raise is not explained in sources, and ₹3.71 Cr is for unidentified acquisitions/GCP."
+},
+{
+"ipo": "apar",
+"kind": "risk",
+"n": 1,
+"text": "Leases all ad sites; failure to renew leases or rising rents would hit inventory and margins."
+},
+{
+"ipo": "apar",
+"kind": "risk",
+"n": 2,
+"text": "Campaign-based orders with no long-term contracts; ad budgets are cyclical."
+},
+{
+"ipo": "apar",
+"kind": "risk",
+"n": 3,
+"text": "Trademark dispute over the 'APAR' name and promoter tax/civil/criminal proceedings."
+},
+{
+"ipo": "apar",
+"kind": "risk",
+"n": 4,
+"text": "Registered office leased from a promoter only until December 2026."
+},
+{
+"ipo": "apar",
+"kind": "risk",
+"n": 5,
+"text": "62 delayed statutory (GST/PF/ESIC) filings point to weak compliance."
+},
+{
+"ipo": "apar",
+"kind": "flag",
+"n": 1,
+"text": "Lead manager and market maker are the same firm (Pune E Stock Broking)"
+},
+{
+"ipo": "apar",
+"kind": "flag",
+"n": 2,
+"text": "Lead manager has no listed SME IPO track record (Chittorgarh and ipoplatform show 0 prior issues)"
+},
+{
+"ipo": "apar",
+"kind": "flag",
+"n": 3,
+"text": "Sudden profit jump before IPO: PAT ×1.9 in FY26 with EBITDA margin 10.7% → 16.3%, while CFO ≈51% of PAT"
+},
+{
+"ipo": "apar",
+"kind": "flag",
+"n": 4,
+"text": "Promoters' cost ≈₹0.01/share vs ₹75 issue price; FY25→FY26 equity data suggest a large bonus issue before the IPO (bonus details not found)"
+},
+{
+"ipo": "apar",
+"kind": "flag",
+"n": 5,
+"text": "Promoter Tejen Botadra runs a competing OOH business (non-compete signed May 2026) and leases the registered office to the company"
+},
+{
+"ipo": "apar",
+"kind": "flag",
+"n": 6,
+"text": "Small issue (₹18.74 Cr) and small float (~26% of a ₹71 Cr company) are easy to move"
+},
+{
+"ipo": "apar",
+"kind": "flag",
+"n": 7,
+"text": "₹3.71 Cr for unidentified acquisitions/GCP plus ≈₹4.83 Cr not explained in the sources"
 }
 ],
 "objects": [
-{
-"ipo": "airpro",
-"use": "Working capital",
-"cr": 13.0
-},
-{
-"ipo": "airpro",
-"use": "Factory building, Jaipur",
-"cr": 3.97
-},
-{
-"ipo": "airpro",
-"use": "Machinery",
-"cr": 2.0
-},
-{
-"ipo": "airpro",
-"use": "Balance payment for factory land",
-"cr": 0.6
-},
-{
-"ipo": "airpro",
-"use": "General corporate purposes & issue costs (implied)",
-"cr": 9.34
-},
-{
-"ipo": "airpro",
-"use": "OFS to promoter-group sellers",
-"cr": 6.73
-},
 {
 "ipo": "ajpack",
 "use": "Working capital",
@@ -4560,39 +4802,34 @@
 "ipo": "paptech",
 "use": "General corporate purposes & issue costs (implied)",
 "cr": 8.46
+},
+{
+"ipo": "harit",
+"use": "Repayment/prepayment of borrowings (Axis, HDFC, Standard Chartered)",
+"cr": 48.78
+},
+{
+"ipo": "harit",
+"use": "General corporate purposes & issue costs (implied)",
+"cr": 21.22
+},
+{
+"ipo": "apar",
+"use": "Converting existing billboards to digital billboards",
+"cr": 10.2
+},
+{
+"ipo": "apar",
+"use": "Unidentified acquisitions (inorganic growth) & general corporate purposes",
+"cr": 3.71
+},
+{
+"ipo": "apar",
+"use": "Issue expenses / not explained in sources (implied remainder)",
+"cr": 4.83
 }
 ],
 "leadTrack": [
-{
-"ipo": "airpro",
-"issue": "Yajur Fibres (Jan 2026)",
-"listingGainPct": -20.0,
-"currentReturnPct": -79.4
-},
-{
-"ipo": "airpro",
-"issue": "Shayona Engineering (Jan 2026)",
-"listingGainPct": 0.0,
-"currentReturnPct": 27.6
-},
-{
-"ipo": "airpro",
-"issue": "Value 360 Communications (May 2026)",
-"listingGainPct": -20.0,
-"currentReturnPct": -6.8
-},
-{
-"ipo": "airpro",
-"issue": "Atharva Polyplast (Jul 2026)",
-"listingGainPct": 15.0,
-"currentReturnPct": 154.5
-},
-{
-"ipo": "airpro",
-"issue": "Paluck Technologies (Sep 2026)",
-"listingGainPct": -2.5,
-"currentReturnPct": -22.1
-},
 {
 "ipo": "ajpack",
 "issue": "Alpine Texworld (Jul 2026)",
@@ -4832,64 +5069,39 @@
 "issue": "B.D. Industries (Pune) (Aug 2025)",
 "listingGainPct": null,
 "currentReturnPct": 20.0
+},
+{
+"ipo": "harit",
+"issue": "Green Asia Impex (Oct 2026)",
+"listingGainPct": 0.0,
+"currentReturnPct": -21.06
+},
+{
+"ipo": "harit",
+"issue": "Liqvd Digital India (Sep 2026)",
+"listingGainPct": 0.0,
+"currentReturnPct": -50.0
+},
+{
+"ipo": "harit",
+"issue": "Om Galaxy (Sep 2026)",
+"listingGainPct": 0.22,
+"currentReturnPct": -1.11
+},
+{
+"ipo": "harit",
+"issue": "Digilogic Systems (Jan 2026)",
+"listingGainPct": -20.0,
+"currentReturnPct": 74.71
+},
+{
+"ipo": "harit",
+"issue": "Prime Cable Industries (Sep 2025)",
+"listingGainPct": null,
+"currentReturnPct": 63.73
 }
 ],
 "links": [
-{
-"ipo": "airpro",
-"label": "ipomarket IPO page",
-"url": "https://www.ipomarket.in/ipo/airpro-technology-india-sme-ipo"
-},
-{
-"ipo": "airpro",
-"label": "Investorgain GMP",
-"url": "https://www.investorgain.com/gmp/airpro-technology-ipo/2316/"
-},
-{
-"ipo": "airpro",
-"label": "Chittorgarh IPO page",
-"url": "https://www.chittorgarh.com/ipo/airpro-technology-ipo/3161/"
-},
-{
-"ipo": "airpro",
-"label": "Chittorgarh FAQ",
-"url": "https://www.chittorgarh.com/ipo_faqs/airpro-technology-ipo/3161/"
-},
-{
-"ipo": "airpro",
-"label": "Chittorgarh peers",
-"url": "https://www.chittorgarh.com/ipo-recommendation/airpro-technology-ipo/3161/"
-},
-{
-"ipo": "airpro",
-"label": "ipoplatform",
-"url": "https://www.ipoplatform.com/ipo/air-pro-technology-india-ipo/4707"
-},
-{
-"ipo": "airpro",
-"label": "Chanakya Nipothi review",
-"url": "https://chanakyanipothi.com/sme-ipo-watch/airpro-technology-india-ipo-review-gmp/"
-},
-{
-"ipo": "airpro",
-"label": "Kotak Neo",
-"url": "https://www.kotakneo.com/ipo/airpro-technology-india-ipo/"
-},
-{
-"ipo": "airpro",
-"label": "m.Stock",
-"url": "https://www.mstock.com/ipo/airpro-technology-india-ltd/ipo1542"
-},
-{
-"ipo": "airpro",
-"label": "ipocracker: Horizon Management record",
-"url": "https://ipocracker.com/lead-manager/horizon-management"
-},
-{
-"ipo": "airpro",
-"label": "TechSci LAN market",
-"url": "https://www.techsciresearch.com/news/21857-india-enterprise-network-lan-equipment-market.html"
-},
 {
 "ipo": "ajpack",
 "label": "RHP (18 Nov 2026)",
@@ -4939,16 +5151,6 @@
 "ipo": "ajpack",
 "label": "ipoplatform lead-manager tracker",
 "url": "https://www.ipoplatform.com/sme-brlm-performance"
-},
-{
-"ipo": "airpro",
-"label": "IPOGyani listing data (open ₹99.90, close ₹100.20)",
-"url": "https://ipogyani.com/listed-ipo/2026/airpro-technology-india"
-},
-{
-"ipo": "airpro",
-"label": "HDFC Sky day 3 subscription",
-"url": "https://hdfcsky.com/news/airpro-technology-india-ipo-subscription-status-day-3"
 },
 {
 "ipo": "ajpack",
@@ -5754,15 +5956,159 @@
 "ipo": "paptech",
 "label": "Lead manager record (ipoplatform)",
 "url": "https://www.ipoplatform.com/merchant-banker/aryaman-financial-services-limited/5"
+},
+{
+"ipo": "harit",
+"label": "Chanakya review",
+"url": "https://chanakyanipothi.com/sme-ipo-watch/harit-industries-ipo/"
+},
+{
+"ipo": "harit",
+"label": "multibagg RHP analysis",
+"url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-harit-industries-ipo-rhp"
+},
+{
+"ipo": "harit",
+"label": "ipoguru IPO page",
+"url": "https://www.ipoguru.in/ipo/harit-industries-ipo-sme-ipo"
+},
+{
+"ipo": "harit",
+"label": "chittorgarh IPO page",
+"url": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/"
+},
+{
+"ipo": "harit",
+"label": "chittorgarh recommendations",
+"url": "https://www.chittorgarh.com/ipo-recommendation/harit-industries-ipo/2960/"
+},
+{
+"ipo": "harit",
+"label": "ipoplatform IPO page",
+"url": "https://www.ipoplatform.com/ipo/harit-industries-ipo/4616"
+},
+{
+"ipo": "harit",
+"label": "investorgain live GMP",
+"url": "https://www.investorgain.com/report/ipo-gmp-live/331/"
+},
+{
+"ipo": "harit",
+"label": "Lead manager record (ipoplatform)",
+"url": "https://www.ipoplatform.com/merchant-banker/indorient-financial-services-limited/38"
+},
+{
+"ipo": "harit",
+"label": "Green Asia Impex listing (gmpipowatch)",
+"url": "https://www.gmpipowatch.in/news/green-asia-impex-ipo-listing-price-gain"
+},
+{
+"ipo": "harit",
+"label": "Liqvd Digital listing (5paisa)",
+"url": "https://www.5paisa.com/blog/liqvd-digital-india-ipo-listing"
+},
+{
+"ipo": "harit",
+"label": "Om Galaxy listing (5paisa)",
+"url": "https://www.5paisa.com/blog/om-galaxy-ipo-listing"
+},
+{
+"ipo": "harit",
+"label": "Digilogic Systems listing (5paisa)",
+"url": "https://www.5paisa.com/news/digilogic-systems-labs-ipo-listing"
+},
+{
+"ipo": "apar",
+"label": "Chanakya review",
+"url": "https://chanakyanipothi.com/sme-ipo-watch/apar-advertisers-ipo-review/"
+},
+{
+"ipo": "apar",
+"label": "ipoguru IPO page",
+"url": "https://www.ipoguru.in/ipo/apar-advertisers-ipo-sme-ipo"
+},
+{
+"ipo": "apar",
+"label": "ipoguru DRHP page",
+"url": "https://www.ipoguru.in/ipo/apar-advertisers-sme-ipo"
+},
+{
+"ipo": "apar",
+"label": "multibagg issue note",
+"url": "https://www.multibagg.ai/market-pulse/articles/ipo/apar-advertisers-ipo-december-2026"
+},
+{
+"ipo": "apar",
+"label": "multibagg IPO page",
+"url": "https://www.multibagg.ai/ipo/apar-advertisers-MBIPO1290"
+},
+{
+"ipo": "apar",
+"label": "Chittorgarh IPO page",
+"url": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/"
+},
+{
+"ipo": "apar",
+"label": "Chittorgarh review page",
+"url": "https://www.chittorgarh.com/ipo-recommendation/apar-advertisers-ipo/3196/"
+},
+{
+"ipo": "apar",
+"label": "investorgain GMP",
+"url": "https://www.investorgain.com/gmp/apar-advertisers-ipo/2350/"
+},
+{
+"ipo": "apar",
+"label": "Lead manager record (Chittorgarh)",
+"url": "https://www.chittorgarh.com/report/ipo-lead-manager-vs-listing-gain/99/sme/998/"
+},
+{
+"ipo": "apar",
+"label": "Lead manager record (ipoplatform)",
+"url": "https://www.ipoplatform.com/merchant-banker/pune-e-stock-broking-private-limited/238"
+},
+{
+"ipo": "apar",
+"label": "ipoplatform review page",
+"url": "https://www.ipoplatform.com/ipo/review/apar-advertisers-ipo/4740"
+},
+{
+"ipo": "cloudint",
+"label": "HDFC Sky: Cloud Interiors falls 4.55% on debut (14 Dec)",
+"url": "https://hdfcsky.com/news/cloud-interiors-shares-fall-4-55-percent-on-debut"
+},
+{
+"ipo": "shreyas",
+"label": "HDFC Sky: Shreyas Fabtech rises 14.21% on debut (14 Dec)",
+"url": "https://hdfcsky.com/news/shreyas-fabtech-shares-rise-14-21-percent-on-nse-sme-debut"
+},
+{
+"ipo": "yogiraj",
+"label": "HDFC Sky: Yogiraj Powertech lists flat (14 Dec)",
+"url": "https://hdfcsky.com/news/yogiraj-powertech-shares-list-flat-on-nse-sme-debut"
+},
+{
+"ipo": "govindah",
+"label": "ipoguru: Govindah subscription",
+"url": "https://www.ipoguru.in/ipo-subscription/govindah-nutrition-sme-ipo"
+},
+{
+"ipo": "govindah",
+"label": "IPOGyani: Govindah GMP history",
+"url": "https://ipogyani.com/ipo/govindah-nutrition-ipo/gmp"
+},
+{
+"ipo": "aditya",
+"label": "ipoguru: Aditya final subscription",
+"url": "https://www.ipoguru.in/ipo-subscription/aditya-creative-ornaments-sme-ipo"
+},
+{
+"ipo": "sobo",
+"label": "ipoguru: Sobo final subscription",
+"url": "https://www.ipoguru.in/ipo-subscription/sobo-films-holdings-sme-ipo"
 }
 ],
 "tracking": [
-{
-"ipo": "airpro",
-"date": "2026-12-04",
-"open": 99.9,
-"close": 100.2
-},
 {
 "ipo": "vishwas",
 "date": "2026-12-10",
@@ -5774,6 +6120,24 @@
 "date": "2026-12-08",
 "open": 200.0,
 "close": 210.0
+},
+{
+"ipo": "balajeetapes",
+"date": "2026-12-11",
+"open": 114.0,
+"close": 119.7
+},
+{
+"ipo": "balajeetapes",
+"date": "2026-12-14",
+"open": 125.65,
+"close": 125.65
+},
+{
+"ipo": "yogiraj",
+"date": "2026-12-14",
+"open": 81.0,
+"close": 76.95
 }
 ],
 "training": [
@@ -9073,6 +9437,27 @@
 "listingClosePct": -5.67,
 "returnNowPct": -30.53,
 "sourceUrl": "https://www.chittorgarh.com/ipo/shree-siddhivinayak-greentech-industries-ipo/3195/"
+},
+{
+"name": "Airpro Technology India",
+"exchange": "NSE SME",
+"listingDate": "2026-12-04",
+"issuePrice": 99,
+"issueSizeCr": 35.64,
+"ofsPct": 18.88,
+"leadManager": "Horizon Management Pvt Ltd",
+"sector": "Networking equipment (Wi-Fi, switches)",
+"finalGmpPct": 4.04,
+"gmpPeakPct": 4.04,
+"subTotal": 1.9,
+"subQib": 0.0,
+"subNii": 1.3,
+"subRetail": 2.5,
+"postIssuePe": 20.36,
+"listingOpenPct": 0.91,
+"listingClosePct": 1.21,
+"returnNowPct": 1.21,
+"sourceUrl": "https://www.chittorgarh.com/ipo/airpro-technology-ipo/3161/"
 }
 ],
 "themes": [
@@ -9170,28 +9555,28 @@
 "market": [
 {
 "key": "today",
-"value": "2026-12-11",
+"value": "2026-12-14",
 "src": "Run date"
 },
 {
 "key": "indiaMood",
-"value": 0.15,
-"src": "World Market Brain snapshot 2026-12-11 12:00 UTC (investor sentiment, India, -1..1)"
+"value": -0.2,
+"src": "World Market Brain snapshot 2026-12-14 12:00 UTC (investor sentiment, India, -1..1)"
 },
 {
 "key": "indiaVix",
-"value": 15.05,
-"src": "World Market Brain snapshot 2026-12-11 12:00 UTC: India VIX 15.05 (HDFC Sky 10:12 IST, marked stale)"
+"value": 15.01,
+"src": "World Market Brain snapshot 2026-12-14 12:00 UTC: India VIX 15.01 (HDFC Sky close, marked stale)"
 },
 {
 "key": "niftyChgPct",
-"value": 0.85,
-"src": "World Market Brain snapshot 2026-12-11 12:00 UTC: Nifty 50 close 11 Dec (TradingEconomics)"
+"value": -0.14,
+"src": "World Market Brain snapshot 2026-12-14 12:00 UTC: Nifty 50 close 14 Dec 25,885.85 (Upstox/Business Standard)"
 },
 {
 "key": "fiiCr",
-"value": 4985.56,
-"src": "World Market Brain snapshot 2026-12-11 12:00 UTC: India FII net flow"
+"value": -444.45,
+"src": "World Market Brain snapshot 2026-12-14 12:00 UTC: India FII net flow"
 }
 ],
 "calls": [
@@ -9215,7 +9600,9 @@
 "suggestion": "AVOID",
 "expectedListingPct": 0.4,
 "gmpPct": 4,
-"pAboveIssue": 59
+"pAboveIssue": 59,
+"name": "Airpro Technology India",
+"actualListingPct": 0.91
 },
 {
 "ipo": "ajpack",
@@ -9491,11 +9878,121 @@
 "expectedListingPct": -1.9,
 "gmpPct": 0,
 "pAboveIssue": 45
+},
+{
+"ipo": "aditya",
+"name": "Aditya Creative Ornaments",
+"madeOn": "2026-12-14",
+"stage": "After subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -3.8,
+"gmpPct": 0.5,
+"pAboveIssue": 30
+},
+{
+"ipo": "alps",
+"name": "Alps Digital Devices",
+"madeOn": "2026-12-14",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -3.4,
+"gmpPct": 0,
+"pAboveIssue": 35
+},
+{
+"ipo": "dasra",
+"name": "Dasra Healthcare",
+"madeOn": "2026-12-14",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": 0.8,
+"gmpPct": 5.7,
+"pAboveIssue": 66
+},
+{
+"ipo": "govindah",
+"name": "Govindah Nutrition",
+"madeOn": "2026-12-14",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "APPLY (listing gain)",
+"expectedListingPct": 16.4,
+"gmpPct": 19.1,
+"pAboveIssue": 93
+},
+{
+"ipo": "metatech",
+"name": "Meta Tech Ventures",
+"madeOn": "2026-12-14",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -4.5,
+"gmpPct": 0,
+"pAboveIssue": 28
+},
+{
+"ipo": "motheragri",
+"name": "Mother Agri Food",
+"madeOn": "2026-12-14",
+"stage": "After subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -4.5,
+"gmpPct": 0,
+"pAboveIssue": 28
+},
+{
+"ipo": "sobo",
+"name": "Sobo Films Holding",
+"madeOn": "2026-12-14",
+"stage": "After subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -3.1,
+"gmpPct": 1.2,
+"pAboveIssue": 36
+},
+{
+"ipo": "paptech",
+"name": "Paptech Corp",
+"madeOn": "2026-12-14",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -2.8,
+"gmpPct": 0,
+"pAboveIssue": 40
+},
+{
+"ipo": "harit",
+"name": "Harit Industries",
+"madeOn": "2026-12-14",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -2.8,
+"gmpPct": 0,
+"pAboveIssue": 38
+},
+{
+"ipo": "apar",
+"name": "Apar Advertisers",
+"madeOn": "2026-12-14",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -2.1,
+"gmpPct": 0,
+"pAboveIssue": 45
 }
 ],
 "meta": {
-"updatedAt": "2026-12-11T13:21:09Z",
+"updatedAt": "2026-12-14T13:18:07Z",
 "by": "Claude daily SME research",
-"notes": "New: Paptech Corp (BSE SME, opens 15 Dec). Shree Balajee Tapes listed flat at ₹114. Sobo Films and Aditya Creative closed (~1.4x); Govindah opened (0.30x day 1, GMP up to ₹20). Mother Agri final 3.87x. A J Packaging listing-day prices added; Friday refresh of current returns; market inputs from 11 Dec snapshot."
+"notes": "New: Harit Industries (NSE SME, opens 17 Dec) and Apar Advertisers (BSE SME, opens 18 Dec). Listed 14 Dec: Shreyas Fabtech +14.2%, Yogiraj flat (then -5% circuit), Cloud Interiors -4.6%. Govindah GMP up to ₹34 (19%), day 2 0.60x. Aditya 1.49x and Sobo 1.5x final. Dasra first GMP ₹11. Airpro moved to history. Market inputs from 14 Dec snapshot."
 }
 }
