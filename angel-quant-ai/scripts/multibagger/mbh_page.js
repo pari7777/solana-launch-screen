@@ -1,4 +1,4 @@
-/* ───────── Multibagger Hunter (left menu → Multibagger Hunter). Display only: reads mbh/multibagger.json that a scheduled Claude task writes to the sme-data branch. Research, not advice. v1 ───────── */
+/* ───────── Hunter Multibagger (left menu → Hunter Multibagger). Display only: reads mbh/multibagger.json that a scheduled Claude task writes to the sme-data branch. Research, not advice. v1 ───────── */
 function mbhLoad(){window.MBH&&window.MBH.load()}
 window.MBH=(()=>{
 const URL_=window.MBH_URL||'https://raw.githubusercontent.com/pari7777/solana-launch-screen/sme-data/mbh/multibagger.json';
@@ -36,7 +36,7 @@ function css(){if(G('mbhCss'))return;const st=document.createElement('style');st
 function load(){css();const box=G('tab-mbh');if(!box)return;
  if(D&&Date.now()-T<5*60e3){draw();return}
  fetch(URL_+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{D=d;T=Date.now();draw()})
- .catch(()=>{box.innerHTML='<div class="card mut">The Multibagger Hunter scan could not be loaded from GitHub. Try again in a minute.</div>'})}
+ .catch(()=>{box.innerHTML='<div class="card mut">The Hunter Multibagger scan could not be loaded from GitHub. Try again in a minute.</div>'})}
 const bar=(v,c)=>`<div class="bar"><i style="width:${Math.max(2,Math.min(100,v||0))}%;background:var(--${c})"></i></div>`;
 const part=(l,v)=>`<div>${l}<b class="${v==null?'na':v>=7?'hi':v>=5?'md':'lo'}">${v==null?'?':nm(v,0)}</b></div>`;
 function card(s){
@@ -65,7 +65,7 @@ function draw(){
  const list=st.filter(s=>(fV==='pick'?/candidate/i.test(s.verdict):!fV||s.verdict===fV)&&(!fB||s.board===fB)&&(!fQ||(s.name+' '+s.sym+' '+(s.sector||'')+' '+(s.tailwind||'')).toLowerCase().includes(fQ)));
  const picks=(D.picks||[]).slice().reverse();
  box.innerHTML=`<div class="mbh">
- <div class="card"><h2>🚀 Multibagger Hunter</h2><p class="sm mut">Finds small-cap and SME stocks that look like past winners looked <b>before</b> their big run, and warns where trading looks operator-driven. ${E(m.scan||'')} · updated ${E(upd)} · ${E(m.model||'')}</p>
+ <div class="card"><h2>🚀 Hunter Multibagger</h2><p class="sm mut">Finds small-cap and SME stocks that look like past winners looked <b>before</b> their big run, and warns where trading looks operator-driven. ${E(m.scan||'')} · updated ${E(upd)} · ${E(m.model||'')}</p>
   <div class="figs">${[[cnt('Strong candidate'),'strong candidates'],[cnt('Candidate'),'candidates'],[cnt('Watch'),'on watch'],[cnt('Too risky'),'too risky'],[W.length,'past winners studied']].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('')}</div></div>
  <div class="card"><h2>What the past winners teach</h2><p class="sm mut">${E(m.period||'')}. Each run is labelled from measurable facts only (sales, profits, orders, cash flow, circuits, public exchange/SEBI actions).</p>
   <div class="tw"><table><thead><tr><th>Stock</th><th>Run</th><th class="n">Rise</th><th>What drove it</th><th class="n">Now vs peak</th><th class="n hs">Op. risk now</th></tr></thead><tbody>
