@@ -61,7 +61,7 @@
 "marketMaker": "SKSE Securities Ltd",
 "registrar": "Integrated Registry Management Services Pvt Ltd",
 "gmp": 0.5,
-"gmpAlt": "₹0.5 investorgain (14 Dec) vs ₹0.5 ipoguru and alphave; ipowatch ₹1.5",
+"gmpAlt": "₹0.5 investorgain (15 Dec) vs ₹0.5 alphave",
 "subTotal": 1.49,
 "subAsOf": "Final, 11 Dec (ipoguru 1.49x; chittorgarh/investorgain last showed 1.43x at 5:55 PM)",
 "sharesCr": 1.7976,
@@ -88,7 +88,7 @@
 "ipo": "alps",
 "name": "Alps Digital Devices",
 "exchange": "NSE SME",
-"status": "Opens 15 Dec",
+"status": "Open",
 "open": "2026-12-15",
 "close": "2026-12-17",
 "allotment": "2026-12-18",
@@ -103,9 +103,9 @@
 "marketMaker": "Hem Finlease Pvt Ltd",
 "registrar": "Cameo Corporate Services Ltd",
 "gmp": 0,
-"gmpAlt": "₹0 investorgain (no GMP quoted yet, 14 Dec evening); ipomarket ₹0",
-"subTotal": null,
-"subAsOf": "Not open yet (anchor book 14 Dec; anchor details not found yet)",
+"gmpAlt": "₹0 investorgain (15 Dec) vs ₹0 ipomarket and alphave",
+"subTotal": 1.43,
+"subAsOf": "Day 1, 15 Dec 5:40 PM IST (chittorgarh; investorgain 1.42x). Anchor book 14 Dec: ₹16.10 Cr from 10 funds at ₹118",
 "sharesCr": 1.78096,
 "mcapCr": 210.15,
 "pePost": 12.71,
@@ -214,7 +214,7 @@
 "ipo": "dasra",
 "name": "Dasra Healthcare",
 "exchange": "NSE SME",
-"status": "Opens 15 Dec",
+"status": "Open",
 "open": "2026-12-15",
 "close": "2026-12-17",
 "allotment": "2026-12-18",
@@ -228,10 +228,10 @@
 "leadManager": "Mark Corporate Advisors Pvt Ltd",
 "marketMaker": null,
 "registrar": "Bigshare Services Pvt Ltd",
-"gmp": 11,
-"gmpAlt": "₹11 investorgain (14 Dec evening, first quote) vs ₹0 ipomarket (8:32 AM) and alphave",
-"subTotal": null,
-"subAsOf": "Not open yet",
+"gmp": 25,
+"gmpAlt": "₹25 investorgain (15 Dec) vs ₹25 ipomarket and ipogreymarketpremium; alphave ₹25",
+"subTotal": 0.33,
+"subAsOf": "Day 1, 15 Dec evening (investorgain 0.33x; chittorgarh 0.32x at 2:55 PM)",
 "sharesCr": 1.14288,
 "mcapCr": 221.72,
 "pePost": null,
@@ -249,14 +249,14 @@
 "growth": 4,
 "sentiment": 2,
 "manipulationRisk": 3,
-"gmpPct": 5.67,
+"gmpPct": 12.89,
 "minRetail": 232800
 },
 {
 "ipo": "govindah",
 "name": "Govindah Nutrition",
 "exchange": "BSE SME",
-"status": "Open",
+"status": "Closed · lists 18 Dec",
 "open": "2026-12-11",
 "close": "2026-12-15",
 "allotment": "2026-12-16",
@@ -270,10 +270,10 @@
 "leadManager": "Corpwis Advisors Pvt Ltd",
 "marketMaker": "Giriraj Stock Broking",
 "registrar": "Bigshare Services",
-"gmp": 34,
-"gmpAlt": "₹34 investorgain (14 Dec evening) vs ₹34 ipogyani (6:41 PM) and ipomarket; alphave ₹33.5 (1:50 PM); ipowatch ₹24 (older)",
-"subTotal": 0.6,
-"subAsOf": "Day 2, 14 Dec 4:20 PM IST (closes 15 Dec)",
+"gmp": 1,
+"gmpAlt": "₹1 investorgain (15 Dec; was ₹34 on 14 Dec) vs ₹1 ipogreymarketpremium; ipogyani ₹15.5 (6:46 PM); ipomarket ₹25 (10:30 AM, older)",
+"subTotal": 2.18,
+"subAsOf": "Day 3, 15 Dec 5:19 PM IST (HDFC Sky; investorgain 2.18x). Exchange final figures not yet confirmed",
 "sharesCr": 1.5291,
 "mcapCr": 272.17,
 "pePost": 22.3,
@@ -291,14 +291,14 @@
 "growth": 6,
 "sentiment": 5,
 "manipulationRisk": 4,
-"gmpPct": 19.1,
+"gmpPct": 0.56,
 "minRetail": 284800
 },
 {
 "ipo": "metatech",
 "name": "Meta Tech Ventures",
 "exchange": "BSE SME",
-"status": "Opens 15 Dec",
+"status": "Open",
 "open": "2026-12-15",
 "close": "2026-12-17",
 "allotment": "2026-12-18",
@@ -312,10 +312,10 @@
 "leadManager": "Finshore Management Services Ltd",
 "marketMaker": "Anant Securities",
 "registrar": "KFin Technologies Ltd",
-"gmp": 0,
-"gmpAlt": "₹0 investorgain (no GMP quoted yet, 14 Dec evening); ipomarket ₹0",
-"subTotal": null,
-"subAsOf": "Not open yet (fixed price, no anchor book)",
+"gmp": 8,
+"gmpAlt": "₹8 investorgain (15 Dec 6:02 PM, first quote) vs ₹8 ipogreymarketpremium; ipomarket ₹0 (7:32 AM)",
+"subTotal": 0.98,
+"subAsOf": "Day 1, 15 Dec evening (investorgain 0.98x; ipoguru 0.5x at 1:22 PM). Fixed price, no QIB portion (QIB shown as 0)",
 "sharesCr": 0.79536,
 "mcapCr": 61.24,
 "pePost": 14.72,
@@ -333,14 +333,14 @@
 "growth": 6,
 "sentiment": 2,
 "manipulationRisk": 3,
-"gmpPct": 0.0,
+"gmpPct": 10.39,
 "minRetail": 246400
 },
 {
 "ipo": "motheragri",
 "name": "Mother Agri Food",
 "exchange": "BSE SME",
-"status": "Closed · lists 15 Dec",
+"status": "Listed 15 Dec",
 "open": "2026-12-08",
 "close": "2026-12-10",
 "allotment": "2026-12-11",
@@ -355,7 +355,7 @@
 "marketMaker": "Bullpulse Marketedge Pvt Ltd",
 "registrar": "Purva Sharegistry (India) Pvt Ltd",
 "gmp": 0,
-"gmpAlt": "₹0 investorgain (14 Dec) vs ₹0 alphave and ipowatch",
+"gmpAlt": "₹0 final investorgain; listed at ₹45 (+7.14%) on BSE SME, ₹47.25 (+12.5%, upper circuit) at 10:25 AM (HDFC Sky, Value Research); day close not found",
 "subTotal": 3.87,
 "subAsOf": "Final, 10 Dec (ipoguru 3.87x; investorgain showed 3.79x at 5:54 PM)",
 "sharesCr": 2.1055,
@@ -439,7 +439,7 @@
 "marketMaker": "Comfort Securities Ltd",
 "registrar": "Bigshare Services Pvt Ltd",
 "gmp": 1,
-"gmpAlt": "₹1 investorgain (14 Dec) vs ₹1 ipoguru, alphave and ipowatch",
+"gmpAlt": "₹1 investorgain (15 Dec) vs ₹1 alphave",
 "subTotal": 1.5,
 "subAsOf": "Final, 11 Dec (ipoguru 1.5x; HDFC Sky 1.44x at 5:19 PM)",
 "sharesCr": 1.1442,
@@ -550,7 +550,7 @@
 "ipo": "paptech",
 "name": "Paptech Corp",
 "exchange": "BSE SME",
-"status": "Opens 15 Dec",
+"status": "Open",
 "open": "2026-12-15",
 "close": "2026-12-17",
 "allotment": "2026-12-18",
@@ -566,9 +566,9 @@
 "marketMaker": "Aryaman Capital Markets Ltd",
 "registrar": "MUFG Intime India Pvt Ltd",
 "gmp": 0,
-"gmpAlt": "₹0 investorgain (no GMP quoted yet, 14 Dec evening); ipomarket ₹0",
-"subTotal": null,
-"subAsOf": "Not open yet",
+"gmpAlt": "₹0 investorgain (15 Dec); ipoguru: grey market not quoting; ipomarket ₹0",
+"subTotal": 0.67,
+"subAsOf": "Day 1, 15 Dec 4:48 PM IST (chittorgarh; investorgain shows 0.59x)",
 "mcapCr": 140.96,
 "pePost": 19.8,
 "pePeer": "Aten Papers & Foam 2.7x, Shreenath Paper Products 9.0x (Chanakya); RHP names no listed peers; ipoguru cites industry 5.8x",
@@ -607,7 +607,7 @@
 "marketMaker": "Allwin Securities Ltd",
 "registrar": "Bigshare Services Pvt Ltd",
 "gmp": 0,
-"gmpAlt": "₹0 investorgain (no GMP quoted, 14 Dec 17:35); ipoguru ₹0; Chanakya 'awaited'",
+"gmpAlt": "₹0 investorgain (15 Dec); ipomarket ₹0",
 "subTotal": null,
 "subAsOf": "Not open yet",
 "mcapCr": 247.98,
@@ -649,7 +649,7 @@
 "marketMaker": "Pune E Stock Broking Ltd",
 "registrar": "Bigshare Services Pvt Ltd",
 "gmp": 0,
-"gmpAlt": "₹0 investorgain (14 Dec 2026, trend 'Initial'); ipoguru also ₹0 / none yet",
+"gmpAlt": "₹0 investorgain (15 Dec); ipomarket ₹0",
 "subTotal": null,
 "subAsOf": "Not open yet",
 "mcapCr": 71.32,
@@ -1750,6 +1750,51 @@
 "ipo": "paptech",
 "date": "2026-12-14",
 "gmp": 0
+},
+{
+"ipo": "govindah",
+"date": "2026-12-15",
+"gmp": 1
+},
+{
+"ipo": "aditya",
+"date": "2026-12-15",
+"gmp": 0.5
+},
+{
+"ipo": "sobo",
+"date": "2026-12-15",
+"gmp": 1
+},
+{
+"ipo": "dasra",
+"date": "2026-12-15",
+"gmp": 25
+},
+{
+"ipo": "alps",
+"date": "2026-12-15",
+"gmp": 0
+},
+{
+"ipo": "metatech",
+"date": "2026-12-15",
+"gmp": 8
+},
+{
+"ipo": "paptech",
+"date": "2026-12-15",
+"gmp": 0
+},
+{
+"ipo": "harit",
+"date": "2026-12-15",
+"gmp": 0
+},
+{
+"ipo": "apar",
+"date": "2026-12-15",
+"gmp": 0
 }
 ],
 "subscription": [
@@ -1984,6 +2029,46 @@
 "nii": 1.37,
 "retail": 0.3,
 "total": 0.6
+},
+{
+"ipo": "govindah",
+"day": "Day 3 (15 Dec, 5:19 PM)",
+"qib": 3.88,
+"nii": 2.12,
+"retail": 2.18,
+"total": 2.18
+},
+{
+"ipo": "alps",
+"day": "Day 1 (15 Dec, 5:40 PM)",
+"qib": 4.5,
+"nii": 0.46,
+"retail": 0.09,
+"total": 1.43
+},
+{
+"ipo": "dasra",
+"day": "Day 1 (15 Dec, 2:55 PM)",
+"qib": 2.76,
+"nii": 0.92,
+"retail": 0.06,
+"total": 0.32
+},
+{
+"ipo": "paptech",
+"day": "Day 1 (15 Dec, 4:48 PM)",
+"qib": 1.06,
+"nii": 1.11,
+"retail": 0.14,
+"total": 0.67
+},
+{
+"ipo": "metatech",
+"day": "Day 1 (15 Dec, 1:22 PM)",
+"qib": 0.0,
+"nii": 0.67,
+"retail": 0.33,
+"total": 0.5
 }
 ],
 "profile": [
@@ -6106,6 +6191,51 @@
 "ipo": "sobo",
 "label": "ipoguru: Sobo final subscription",
 "url": "https://www.ipoguru.in/ipo-subscription/sobo-films-holdings-sme-ipo"
+},
+{
+"ipo": "govindah",
+"label": "HDFC Sky: Govindah day 3 subscription",
+"url": "https://hdfcsky.com/news/govindah-nutrition-ipo-subscription-status-day-3"
+},
+{
+"ipo": "govindah",
+"label": "Investorgain: Govindah IPO page (GMP trend)",
+"url": "https://www.investorgain.com/ipo/govindah-nutrition-ipo/2002/"
+},
+{
+"ipo": "alps",
+"label": "Chittorgarh: Alps subscription & anchors",
+"url": "https://www.chittorgarh.com/ipo_subscription/alps-digital-devices-ipo/3362/"
+},
+{
+"ipo": "dasra",
+"label": "Chittorgarh: Dasra subscription",
+"url": "https://www.chittorgarh.com/ipo_subscription/dasra-healthcare-ipo/2185/"
+},
+{
+"ipo": "paptech",
+"label": "Chittorgarh: Paptech IPO page",
+"url": "https://www.chittorgarh.com/ipo/paptech-corp-ipo/3250/"
+},
+{
+"ipo": "metatech",
+"label": "Investorgain: Meta Tech GMP",
+"url": "https://www.investorgain.com/gmp/meta-tech-ventures-ipo/2363/"
+},
+{
+"ipo": "metatech",
+"label": "ipoguru: Meta Tech subscription",
+"url": "https://www.ipoguru.in/ipo-subscription/meta-tech-ventures-sme-ipo"
+},
+{
+"ipo": "motheragri",
+"label": "HDFC Sky: Mother Agri listing",
+"url": "https://hdfcsky.com/news/mother-agri-food-shares-rise-7-14-percent-on-bse-debut"
+},
+{
+"ipo": "motheragri",
+"label": "Value Research: Mother Agri price",
+"url": "https://www.valueresearchonline.com/stocks/374875/mother-agri-food-ltd/"
 }
 ],
 "tracking": [
@@ -9555,28 +9685,28 @@
 "market": [
 {
 "key": "today",
-"value": "2026-12-14",
+"value": "2026-12-15",
 "src": "Run date"
 },
 {
 "key": "indiaMood",
-"value": -0.2,
-"src": "World Market Brain snapshot 2026-12-14 12:00 UTC (investor sentiment, India, -1..1)"
+"value": -0.15,
+"src": "World Market Brain snapshot 2026-12-15 12:00 UTC (investor sentiment, India, -1..1)"
 },
 {
 "key": "indiaVix",
-"value": 15.01,
-"src": "World Market Brain snapshot 2026-12-14 12:00 UTC: India VIX 15.01 (HDFC Sky close, marked stale)"
+"value": 14.7,
+"src": "World Market Brain snapshot 2026-12-15 12:00 UTC: India VIX 14.70 (HDFC Sky, marked stale)"
 },
 {
 "key": "niftyChgPct",
-"value": -0.14,
-"src": "World Market Brain snapshot 2026-12-14 12:00 UTC: Nifty 50 close 14 Dec 25,885.85 (Upstox/Business Standard)"
+"value": -0.12,
+"src": "World Market Brain snapshot 2026-12-15 12:00 UTC: Nifty 50 close 15 Dec 25,900.6 (Business Standard)"
 },
 {
 "key": "fiiCr",
-"value": -444.45,
-"src": "World Market Brain snapshot 2026-12-14 12:00 UTC: India FII net flow"
+"value": 1741.99,
+"src": "World Market Brain snapshot 2026-12-15 12:00 UTC: India FII net flow"
 }
 ],
 "calls": [
@@ -9988,11 +10118,110 @@
 "expectedListingPct": -2.1,
 "gmpPct": 0,
 "pAboveIssue": 45
+},
+{
+"ipo": "aditya",
+"name": "Aditya Creative Ornaments",
+"madeOn": "2026-12-15",
+"stage": "After subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -3.6,
+"gmpPct": 0.5,
+"pAboveIssue": 34
+},
+{
+"ipo": "alps",
+"name": "Alps Digital Devices",
+"madeOn": "2026-12-15",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -3.2,
+"gmpPct": 0,
+"pAboveIssue": 36
+},
+{
+"ipo": "dasra",
+"name": "Dasra Healthcare",
+"madeOn": "2026-12-15",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "NEUTRAL",
+"expectedListingPct": 9.7,
+"gmpPct": 12.9,
+"pAboveIssue": 84
+},
+{
+"ipo": "govindah",
+"name": "Govindah Nutrition",
+"madeOn": "2026-12-15",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -3.2,
+"gmpPct": 0.6,
+"pAboveIssue": 36
+},
+{
+"ipo": "metatech",
+"name": "Meta Tech Ventures",
+"madeOn": "2026-12-15",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "NEUTRAL",
+"expectedListingPct": 8,
+"gmpPct": 10.4,
+"pAboveIssue": 81
+},
+{
+"ipo": "sobo",
+"name": "Sobo Films Holding",
+"madeOn": "2026-12-15",
+"stage": "After subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -2.8,
+"gmpPct": 1.2,
+"pAboveIssue": 38
+},
+{
+"ipo": "paptech",
+"name": "Paptech Corp",
+"madeOn": "2026-12-15",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -2.5,
+"gmpPct": 0,
+"pAboveIssue": 40
+},
+{
+"ipo": "harit",
+"name": "Harit Industries",
+"madeOn": "2026-12-15",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -2.6,
+"gmpPct": 0,
+"pAboveIssue": 40
+},
+{
+"ipo": "apar",
+"name": "Apar Advertisers",
+"madeOn": "2026-12-15",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -1.8,
+"gmpPct": 0,
+"pAboveIssue": 45
 }
 ],
 "meta": {
-"updatedAt": "2026-12-14T13:18:07Z",
+"updatedAt": "2026-12-15T13:18:50Z",
 "by": "Claude daily SME research",
-"notes": "New: Harit Industries (NSE SME, opens 17 Dec) and Apar Advertisers (BSE SME, opens 18 Dec). Listed 14 Dec: Shreyas Fabtech +14.2%, Yogiraj flat (then -5% circuit), Cloud Interiors -4.6%. Govindah GMP up to ₹34 (19%), day 2 0.60x. Aditya 1.49x and Sobo 1.5x final. Dasra first GMP ₹11. Airpro moved to history. Market inputs from 14 Dec snapshot."
+"notes": "Govindah closed at 2.18x but investorgain GMP fell from ₹34 to ₹1 (ipogyani ₹15.5). Mother Agri listed 15 Dec at ₹45 (+7.1%), hit ₹47.25. Day 1: Alps 1.43x (₹16.1 Cr anchors), Paptech 0.67x, Meta Tech 0.98x with first GMP ₹8, Dasra 0.33x GMP ₹25. No new IPOs. Market inputs from 15 Dec snapshot."
 }
 }
