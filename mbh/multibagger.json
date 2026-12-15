@@ -19,10 +19,10 @@
 },
 "model": "mbh v1",
 "asOf": "2026-12-15",
-"scan": "First build 15 Dec (prices 11–14 Dec closes)",
-"notes": "11 past winners studied; 12 new small-cap candidates + 21 SME BUY/WATCH stocks scored. Order book, theme and operator checks for the SME-list stocks will be filled in by the daily scans; until then they can be Candidate at most.",
+"scan": "Morning 15 Dec (prices as of 09:32-09:51 IST / 14 Dec close)",
+"notes": "Morning light refresh: SME prices copied from SME scan; main-board stocks not refreshed (Close scan only).",
 "by": "Claude multibagger scan",
-"updatedAt": "2026-12-14T18:43:48Z"
+"updatedAt": "2026-12-15T04:30:56Z"
 },
 "winners": [
 {
@@ -1944,7 +1944,7 @@
 "ret1yPct": null,
 "ret3yPct": null,
 "high52": 322.65,
-"low52": 170,
+"low52": 170.0,
 "mcapCr": 414,
 "pe": 14.2,
 "industryPe": null,
@@ -1969,7 +1969,7 @@
 "shareholdersChgPct": 21.91,
 "volume": 15200,
 "deliveryPct": null,
-"tradedValueCr": 0.39,
+"tradedValueCr": 0.3936,
 "surveillance": "",
 "tailwind": "",
 "migration": "",
@@ -2141,9 +2141,9 @@
 "sector": "Electrical equipment",
 "listed": "2026-01-20",
 "issuePrice": 59,
-"price": 124.25,
-"priceAsOf": "2026-12-14",
-"chg1dPct": -0.84,
+"price": 121.5,
+"priceAsOf": "2026-12-15",
+"chg1dPct": -2.21,
 "ret1mPct": -7.9,
 "ret3mPct": -12.99,
 "ret6mPct": null,
@@ -2205,7 +2205,7 @@
 "url": "https://www.multibagg.ai/market-pulse/articles/sme-ipos-2026-top-debuts-cmsni2sdc7biz0zqe1lon6ysz"
 }
 ],
-"likeness": 81.6,
+"likeness": 81.4,
 "parts": {
 "growth": 7.0,
 "quality": 9.8,
@@ -2214,7 +2214,7 @@
 "owners": 10.0,
 "value": 9.4,
 "theme": null,
-"trend": 8.9
+"trend": 8.6
 },
 "dataPct": 80,
 "opRisk": 0,
@@ -2222,7 +2222,7 @@
 "opWhy": [],
 "orderBookToSales": null,
 "verdict": "Candidate",
-"potential2yPct": 57.0,
+"potential2yPct": 56.7,
 "rank": 8
 },
 {
@@ -2234,9 +2234,9 @@
 "sector": "Aviation - private jet charter",
 "listed": "2025-08-08",
 "issuePrice": null,
-"price": 562.55,
-"priceAsOf": "2026-12-14",
-"chg1dPct": -1.17,
+"price": 565.0,
+"priceAsOf": "2026-12-15",
+"chg1dPct": -0.01,
 "ret1mPct": 0.01,
 "ret3mPct": null,
 "ret6mPct": null,
@@ -2316,7 +2316,7 @@
 "url": "https://dhan.co/stocks/flysbs-aviation-ltd-share-price/"
 }
 ],
-"likeness": 81.2,
+"likeness": 81.3,
 "parts": {
 "growth": 8.4,
 "quality": 9.5,
@@ -2325,7 +2325,7 @@
 "owners": 6.7,
 "value": 10.0,
 "theme": null,
-"trend": 9.6
+"trend": 9.7
 },
 "dataPct": 80,
 "opRisk": 0,
@@ -2333,7 +2333,7 @@
 "opWhy": [],
 "orderBookToSales": null,
 "verdict": "Candidate",
-"potential2yPct": 59.7,
+"potential2yPct": 59.9,
 "rank": 9
 },
 {
@@ -2560,9 +2560,9 @@
 "sector": "EPC / turnkey construction",
 "listed": "2024-08-06",
 "issuePrice": null,
-"price": 335.95,
-"priceAsOf": "2026-12-14",
-"chg1dPct": -0.06,
+"price": 331.0,
+"priceAsOf": "2026-12-15",
+"chg1dPct": -1.47,
 "ret1mPct": -4.5,
 "ret3mPct": -22.95,
 "ret6mPct": -3.74,
@@ -2644,7 +2644,7 @@
 "url": "https://www.indmoney.com/stocks/sathlokhar-synergys-eandc-global-ltd-share-price"
 }
 ],
-"likeness": 79.5,
+"likeness": 79.3,
 "parts": {
 "growth": 10.0,
 "quality": 6.8,
@@ -2653,7 +2653,7 @@
 "owners": 8.9,
 "value": 10.0,
 "theme": null,
-"trend": 5.4
+"trend": 5.0
 },
 "dataPct": 80,
 "opRisk": 5,
@@ -2663,7 +2663,7 @@
 ],
 "orderBookToSales": null,
 "verdict": "Candidate",
-"potential2yPct": 57.0,
+"potential2yPct": 56.6,
 "rank": 12
 },
 {
@@ -2771,9 +2771,9 @@
 "sector": "Amusement/leisure equipment",
 "listed": "2026-09-04",
 "issuePrice": 135,
-"price": 174.0,
-"priceAsOf": "2026-12-14",
-"chg1dPct": 0.0,
+"price": 180.0,
+"priceAsOf": "2026-12-15",
+"chg1dPct": 2.92,
 "ret1mPct": -9.02,
 "ret3mPct": null,
 "ret6mPct": null,
@@ -2855,7 +2855,7 @@
 "url": "https://anandrathi.com/stocks/complete-sports-and-management-india-limited/share-price-today"
 }
 ],
-"likeness": 77.5,
+"likeness": 78.1,
 "parts": {
 "growth": 6.7,
 "quality": 8.0,
@@ -2864,7 +2864,7 @@
 "owners": 10.0,
 "value": 10.0,
 "theme": null,
-"trend": 8.0
+"trend": 9.0
 },
 "dataPct": 80,
 "opRisk": 5,
@@ -2874,7 +2874,7 @@
 ],
 "orderBookToSales": null,
 "verdict": "Candidate",
-"potential2yPct": 53.8,
+"potential2yPct": 54.7,
 "rank": 14
 },
 {
@@ -3227,9 +3227,9 @@
 "pledgePct": null,
 "shareholders": 3371,
 "shareholdersChgPct": 6.07,
-"volume": 31250,
+"volume": 27000,
 "deliveryPct": 81.6,
-"tradedValueCr": 1.78,
+"tradedValueCr": 1.53,
 "surveillance": "",
 "tailwind": "",
 "migration": "",
@@ -3436,8 +3436,8 @@
 "ret6mPct": -12.46,
 "ret1yPct": -39.0,
 "ret3yPct": null,
-"high52": 1244,
-"low52": 705,
+"high52": 1244.0,
+"low52": 705.0,
 "mcapCr": 1400,
 "pe": 8.84,
 "industryPe": null,
@@ -3462,7 +3462,7 @@
 "shareholdersChgPct": 20.15,
 "volume": 11000,
 "deliveryPct": null,
-"tradedValueCr": 0.825,
+"tradedValueCr": 0.8252,
 "surveillance": "",
 "tailwind": "",
 "migration": "",
@@ -3644,16 +3644,16 @@
 "sector": "Forgings / auto components",
 "listed": "2026-07-28",
 "issuePrice": 77,
-"price": 160.55,
-"priceAsOf": "2026-12-14",
-"chg1dPct": 3.61,
+"price": 158.25,
+"priceAsOf": "2026-12-15",
+"chg1dPct": -1.43,
 "ret1mPct": 17.03,
 "ret3mPct": 3.2,
 "ret6mPct": null,
 "ret1yPct": null,
 "ret3yPct": null,
 "high52": 189.25,
-"low52": 81.4,
+"low52": 77.0,
 "mcapCr": 374,
 "pe": 27.1,
 "industryPe": null,
@@ -3711,7 +3711,7 @@
 "url": "https://www.chittorgarh.com/ipo/metalic-technoforge-ipo/2993/"
 }
 ],
-"likeness": 71.9,
+"likeness": 72.0,
 "parts": {
 "growth": 5.9,
 "quality": 7.8,
@@ -3720,7 +3720,7 @@
 "owners": 8.7,
 "value": 8.5,
 "theme": null,
-"trend": 8.1
+"trend": 8.3
 },
 "dataPct": 80,
 "opRisk": 5,
@@ -3729,8 +3729,8 @@
 "Operating cash flow negative"
 ],
 "orderBookToSales": null,
-"verdict": "Watch",
-"potential2yPct": 36.4,
+"verdict": "Candidate",
+"potential2yPct": 36.5,
 "rank": 22
 },
 {
@@ -3750,7 +3750,7 @@
 "ret6mPct": null,
 "ret1yPct": null,
 "ret3yPct": null,
-"high52": 645,
+"high52": 645.0,
 "low52": 147.2,
 "mcapCr": 622,
 "pe": 75.8,
@@ -3776,7 +3776,7 @@
 "shareholdersChgPct": 69.7,
 "volume": 14000,
 "deliveryPct": null,
-"tradedValueCr": 0.71,
+"tradedValueCr": 0.7116,
 "surveillance": "",
 "tailwind": "",
 "migration": "",
@@ -4143,9 +4143,9 @@
 "pledgePct": null,
 "shareholders": 4943,
 "shareholdersChgPct": -16.49,
-"volume": 16500,
+"volume": 19950,
 "deliveryPct": 87.3,
-"tradedValueCr": 1.49,
+"tradedValueCr": 1.8354,
 "surveillance": "",
 "tailwind": "",
 "migration": "",
@@ -4324,9 +4324,9 @@
 "sector": "Silver & fashion jewellery retail",
 "listed": "2022-12-20",
 "issuePrice": 30,
-"price": 444.85,
-"priceAsOf": "2026-12-11",
-"chg1dPct": -4.14,
+"price": 439.95,
+"priceAsOf": "2026-12-15",
+"chg1dPct": 0.56,
 "ret1mPct": -16.61,
 "ret3mPct": -20.65,
 "ret6mPct": -42.21,
@@ -4396,7 +4396,7 @@
 "url": "https://www.businesstoday.in/stocks/pngs-gargi-fashion-jewellery-ltd-share-price-366680"
 }
 ],
-"likeness": 67.0,
+"likeness": 66.9,
 "parts": {
 "growth": 6.0,
 "quality": 9.5,
@@ -4405,7 +4405,7 @@
 "owners": 9.8,
 "value": 3.1,
 "theme": null,
-"trend": 2.0
+"trend": 1.9
 },
 "dataPct": 80,
 "opRisk": 0,
@@ -4425,15 +4425,15 @@
 "sector": "Exhibitions & events services",
 "listed": "2023-04-17",
 "issuePrice": 64,
-"price": 480.0,
-"priceAsOf": "2026-12-11",
-"chg1dPct": -0.34,
+"price": 482.05,
+"priceAsOf": "2026-12-14",
+"chg1dPct": 0.43,
 "ret1mPct": -2.08,
 "ret3mPct": 1.48,
 "ret6mPct": 4.75,
 "ret1yPct": -10.85,
 "ret3yPct": null,
-"high52": 595.0,
+"high52": 576.95,
 "low52": 390.0,
 "mcapCr": 790,
 "pe": 19.7,
@@ -4457,9 +4457,9 @@
 "pledgePct": null,
 "shareholders": 2168,
 "shareholdersChgPct": -8.1,
-"volume": null,
+"volume": 14000,
 "deliveryPct": null,
-"tradedValueCr": null,
+"tradedValueCr": 0.6749,
 "surveillance": "",
 "tailwind": "",
 "migration": "",
@@ -4513,7 +4513,7 @@
 "url": "https://www.indmoney.com/stocks/exhicon-events-media-solutions-ltd-share-price"
 }
 ],
-"likeness": 66.5,
+"likeness": 66.9,
 "parts": {
 "growth": 6.1,
 "quality": 9.2,
@@ -4522,7 +4522,7 @@
 "owners": 4.3,
 "value": 5.6,
 "theme": null,
-"trend": 7.7
+"trend": 8.5
 },
 "dataPct": 80,
 "opRisk": 10,
@@ -4532,7 +4532,7 @@
 ],
 "orderBookToSales": null,
 "verdict": "Watch",
-"potential2yPct": 15.6,
+"potential2yPct": 15.8,
 "rank": 30
 },
 {
@@ -4637,9 +4637,9 @@
 "sector": "Refractories (ramming mass)",
 "listed": "2025-06-19",
 "issuePrice": null,
-"price": 1631.5,
-"priceAsOf": "2026-12-14",
-"chg1dPct": 0.6,
+"price": 1650.0,
+"priceAsOf": "2026-12-15",
+"chg1dPct": -0.81,
 "ret1mPct": 17.8,
 "ret3mPct": null,
 "ret6mPct": null,
@@ -4721,7 +4721,7 @@
 "url": "https://dhan.co/stocks/monolithisch-india-ltd-share-price/"
 }
 ],
-"likeness": 60.1,
+"likeness": 60.0,
 "parts": {
 "growth": 6.6,
 "quality": 9.1,
@@ -4730,7 +4730,7 @@
 "owners": 10.0,
 "value": 0.0,
 "theme": null,
-"trend": 5.0
+"trend": 4.9
 },
 "dataPct": 80,
 "opRisk": 10,
@@ -4740,7 +4740,7 @@
 ],
 "orderBookToSales": null,
 "verdict": "Watch",
-"potential2yPct": -22.7,
+"potential2yPct": -22.8,
 "rank": 32
 },
 {
@@ -4753,15 +4753,15 @@
 "listed": "2026-08-04",
 "issuePrice": 301,
 "price": 1215.0,
-"priceAsOf": "2026-12-14",
-"chg1dPct": 3.06,
+"priceAsOf": "2026-12-15",
+"chg1dPct": 0.05,
 "ret1mPct": 26.15,
 "ret3mPct": 67.37,
 "ret6mPct": null,
 "ret1yPct": null,
 "ret3yPct": null,
-"high52": 1234.95,
-"low52": 447,
+"high52": 1235.0,
+"low52": 447.0,
 "mcapCr": 2351,
 "pe": 52.1,
 "industryPe": null,
@@ -5136,9 +5136,9 @@
 "trend": 8.9
 },
 "model": "mbh v1",
-"priceNow": 124.25,
-"asOf": "2026-12-14",
-"retPct": 0.0,
+"priceNow": 121.5,
+"asOf": "2026-12-15",
+"retPct": -2.21,
 "open": true
 },
 {
@@ -5160,9 +5160,9 @@
 "trend": 9.6
 },
 "model": "mbh v1",
-"priceNow": 562.55,
-"asOf": "2026-12-14",
-"retPct": 0.0,
+"priceNow": 565.0,
+"asOf": "2026-12-15",
+"retPct": 0.44,
 "open": true
 },
 {
@@ -5232,9 +5232,9 @@
 "trend": 5.4
 },
 "model": "mbh v1",
-"priceNow": 335.95,
-"asOf": "2026-12-14",
-"retPct": 0.0,
+"priceNow": 331.0,
+"asOf": "2026-12-15",
+"retPct": -1.47,
 "open": true
 },
 {
@@ -5280,9 +5280,9 @@
 "trend": 8.0
 },
 "model": "mbh v1",
-"priceNow": 174.0,
-"asOf": "2026-12-14",
-"retPct": 0.0,
+"priceNow": 180.0,
+"asOf": "2026-12-15",
+"retPct": 3.45,
 "open": true
 },
 {
@@ -5450,6 +5450,30 @@
 "model": "mbh v1",
 "priceNow": 365.95,
 "asOf": "2026-12-14",
+"retPct": 0.0,
+"open": true
+},
+{
+"sym": "METALIC",
+"name": "Metalic Technoforge Ltd",
+"madeOn": "2026-12-15",
+"verdict": "Candidate",
+"price": 158.25,
+"likeness": 72.0,
+"opRisk": 5,
+"parts": {
+"growth": 5.9,
+"quality": 7.8,
+"orders": null,
+"size": 10,
+"owners": 8.7,
+"value": 8.5,
+"theme": null,
+"trend": 8.3
+},
+"model": "mbh v1",
+"priceNow": 158.25,
+"asOf": "2026-12-15",
 "retPct": 0.0,
 "open": true
 }

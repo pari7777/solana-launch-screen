@@ -1,13 +1,13 @@
 {
 "meta": {
-"updatedAt": "2026-12-14T10:33:05Z",
-"asOf": "2026-12-14",
-"scan": "Close 14 Dec (prices as of 15:29-15:41 IST; 22 stocks not refreshed)",
+"updatedAt": "2026-12-15T04:30:51Z",
+"asOf": "2026-12-15",
+"scan": "Morning 15 Dec (prices as of 09:32-09:51 IST for 11; 14 Dec close for 24; 11 not refreshed)",
 "by": "Claude SME stock scan",
 "model": "sme-picks v1",
-"notes": "Close scan: 16 stocks repriced to 14 Dec, 3 corrected to verified 11 Dec closes, 22 kept at earlier prices; 5 new candidates added (Avana, KRM Ayurveda, Adisoft, Poojaa Precision, Metalic); new BUY Poojaa Precision; new flag: Sawaliya ~6x volume spike with no news; screener/tapetide blocked, delivery % not refreshed.",
+"notes": "Morning light refresh: 37 repriced (11 intraday 15 Dec, 24 at 14 Dec close, 2 at 11 Dec close), 9 not refreshed; new flags: TIPCO and Parmeshwar 5% lower circuit 14 Dec; surveillance lists not re-checked.",
 "track": {
-"picks": 8,
+"picks": 12,
 "graded20d": 0,
 "avgRetPct": null,
 "winRatePct": null,
@@ -22,9 +22,9 @@
 "sector": "Aviation - private jet charter",
 "listed": "2025-08-08",
 "issuePrice": null,
-"price": 562.55,
-"priceAsOf": "2026-12-14",
-"chg1dPct": -1.17,
+"price": 565.0,
+"priceAsOf": "2026-12-15",
+"chg1dPct": -0.01,
 "ret1mPct": 0.01,
 "ret3mPct": null,
 "ret6mPct": null,
@@ -60,7 +60,7 @@
 ],
 "thesis": "Private non-scheduled jet charter operator serving affluent clients, growing sales 51% TTM and 111% CAGR over 3 years with 22% OPM and positive operating cash flow. Moving from wet lease to long-term dry lease aircraft can widen margins, and the stock trades at a modest ~14x earnings for that growth.",
 "risk": "Small fleet means revenue depends on a few aircraft and high-net-worth demand; low 32.5% promoter stake reduces skin in the game.",
-"notes": "Price/volume/delivery from Tapetide top-deliveries 10 Dec; 1d change computed vs Tapetide 9 Dec price 592.95. Mcap and P/E scaled from Screener (593 on 9 Dec: 1026 Cr, P/E 13.8) to 10 Dec price. Debt/equity computed (43 Cr borrowings / ~351 Cr equity). Industry P/E not shown (peer median 17.2). 1Y return is to 9 Dec 2026 (Tapetide). 1M/3M/6M returns, avg volume, issue price and pledge not found. Not in ASM/GSM list of 17 Nov 2026. Monitoring agency report filed 11 Nov 2026 (content not seen). Midday 11 Dec: price 584.3 (10 Dec close; 5paisa FLYSBS (cached 11 Dec early) https://www.5paisa.com/stocks/flysbs-share-price; INDmoney https://www.indmoney.com/stocks/flysbs-aviation-ltd-share-price) — no 11 Dec quote, kept latest close. Close 11 Dec: Business Today 11 Dec (no time). BT volume 1,24,200 equals 10 Dec volume, so likely stale - left null. Delivery not found (Tapetide blocked). News: 29 Nov 2026: company deck targets 7 own-permit jets by Mar 2027; 3 Hawker 900XP due from Dec 2026 on dry lease, subject to DGCA approval (forward-looking). | Midday 14 Dec: price 562.55 (12:37 IST, ~15-min delayed quote; https://dhan.co/stocks/flysbs-aviation-ltd-share-price/); partial-day volume so far 10,000 shares — volume/traded value fields kept at last full session. | Close 14 Dec: No 14 Dec close found. BusinessToday shows the 11 Dec close as 569.20 (-2.58%) on 124,200 shares. That is the same volume as the stored record labelled 14 Dec, so the stored 562.55 / 14 Dec label may actually be 11 Dec data.",
+"notes": "Price/volume/delivery from Tapetide top-deliveries 10 Dec; 1d change computed vs Tapetide 9 Dec price 592.95. Mcap and P/E scaled from Screener (593 on 9 Dec: 1026 Cr, P/E 13.8) to 10 Dec price. Debt/equity computed (43 Cr borrowings / ~351 Cr equity). Industry P/E not shown (peer median 17.2). 1Y return is to 9 Dec 2026 (Tapetide). 1M/3M/6M returns, avg volume, issue price and pledge not found. Not in ASM/GSM list of 17 Nov 2026. Monitoring agency report filed 11 Nov 2026 (content not seen). Midday 11 Dec: price 584.3 (10 Dec close; 5paisa FLYSBS (cached 11 Dec early) https://www.5paisa.com/stocks/flysbs-share-price; INDmoney https://www.indmoney.com/stocks/flysbs-aviation-ltd-share-price) — no 11 Dec quote, kept latest close. Close 11 Dec: Business Today 11 Dec (no time). BT volume 1,24,200 equals 10 Dec volume, so likely stale - left null. Delivery not found (Tapetide blocked). News: 29 Nov 2026: company deck targets 7 own-permit jets by Mar 2027; 3 Hawker 900XP due from Dec 2026 on dry lease, subject to DGCA approval (forward-looking). | Midday 14 Dec: price 562.55 (12:37 IST, ~15-min delayed quote; https://dhan.co/stocks/flysbs-aviation-ltd-share-price/); partial-day volume so far 10,000 shares — volume/traded value fields kept at last full session. | Close 14 Dec: No 14 Dec close found. BusinessToday shows the 11 Dec close as 569.20 (-2.58%) on 124,200 shares. That is the same volume as the stored record labelled 14 Dec, so the stored 562.55 / 14 Dec label may actually be 11 Dec data. Morning 15 Dec: price 565.0 = 2026-12-15 09:33 IST (intraday; volume/traded value kept from last close) from https://dhan.co/stocks/flysbs-aviationltd-share-price/.",
 "sources": [
 {
 "label": "Screener FLYSBS",
@@ -93,6 +93,10 @@
 {
 "label": "Midday quote 14 Dec",
 "url": "https://dhan.co/stocks/flysbs-aviation-ltd-share-price/"
+},
+{
+"label": "Quote 15 Dec morning",
+"url": "https://dhan.co/stocks/flysbs-aviationltd-share-price/"
 }
 ],
 "scores": {
@@ -106,17 +110,17 @@
 "total": 85.5
 },
 "call": "BUY · long term",
-"targetLong": 1063.79,
+"targetLong": 1068.42,
 "expLongPct": 89.1,
 "bullLongPct": 148.99,
 "bearLongPct": -17.63,
 "fairPe": 17.51,
-"targetShort": 619.93,
+"targetShort": 622.63,
 "expShortPct": 10.2,
-"stopLoss": 514.17,
+"stopLoss": 516.41,
 "stopPct": -8.6,
-"entryLow": 545.67,
-"entryHigh": 568.18,
+"entryLow": 548.05,
+"entryHigh": 570.65,
 "rewardRisk": 1.19,
 "dataPct": 93,
 "confidence": "High",
@@ -130,14 +134,14 @@
 "listed": "2026-08-04",
 "issuePrice": 301,
 "price": 1215.0,
-"priceAsOf": "2026-12-14",
-"chg1dPct": 3.06,
+"priceAsOf": "2026-12-15",
+"chg1dPct": 0.05,
 "ret1mPct": 26.15,
 "ret3mPct": 67.37,
 "ret6mPct": null,
 "ret1yPct": null,
-"high52": 1234.95,
-"low52": 447,
+"high52": 1235.0,
+"low52": 447.0,
 "mcapCr": 2351,
 "pe": 52.1,
 "industryPe": null,
@@ -167,7 +171,7 @@
 ],
 "thesis": "Established (1992) maker of aluminium die-cast and machined parts for auto, EV and non-auto customers, now entering aerospace after vendor approval. Sales grew to Rs 379 Cr TTM with H1 FY27 profit Rs 25 Cr vs Rs 13 Cr; nearly debt free after the IPO and the most liquid name here.",
 "risk": "Valuation has run far ahead of 29-32% earnings growth (P/E 52, P/B 7.8), so any growth miss could cause a sharp de-rating.",
-"notes": "Surveillance not verified: NSE/BSE ASM-GSM list pages were blocked; no ASM/GSM mention on screener, indmoney or kotakneo pages. Price/returns/volume from indmoney (14 Dec close); fundamentals from screener (11 Dec close Rs 1,179; mcap at that price, about Rs 2,420 Cr at Rs 1,215). Delivery 56.4% is for 11 Dec (kotakneo; week 53.5%, month 64.4%). Only one shareholding period (Sep 2026) shown, so changes null. Univest page says it trades on NSE and BSE but screener/chittorgarh show BSE SME 544844 only. Listing date: chittorgarh says 4 Aug, multibagg says 3 Aug. Indmoney 1Y +139% is since listing.",
+"notes": "Surveillance not verified: NSE/BSE ASM-GSM list pages were blocked; no ASM/GSM mention on screener, indmoney or kotakneo pages. Price/returns/volume from indmoney (14 Dec close); fundamentals from screener (11 Dec close Rs 1,179; mcap at that price, about Rs 2,420 Cr at Rs 1,215). Delivery 56.4% is for 11 Dec (kotakneo; week 53.5%, month 64.4%). Only one shareholding period (Sep 2026) shown, so changes null. Univest page says it trades on NSE and BSE but screener/chittorgarh show BSE SME 544844 only. Listing date: chittorgarh says 4 Aug, multibagg says 3 Aug. Indmoney 1Y +139% is since listing. Morning 15 Dec: price 1215.0 = 2026-12-15 09:43 IST (intraday; volume/traded value kept from last close) from https://www.5paisa.com/stocks/ppel-share-price.",
 "sources": [
 {
 "label": "Screener 544844",
@@ -188,6 +192,10 @@
 {
 "label": "Univest near 52w high",
 "url": "https://univest.in/blogs/why-poojaa-precision-engg-limited-share-near-52-week-consecutive-high-2026"
+},
+{
+"label": "Quote 15 Dec morning",
+"url": "https://www.5paisa.com/stocks/ppel-share-price"
 }
 ],
 "scores": {
@@ -252,15 +260,15 @@
 "pledgePct": null,
 "shareholders": 4943,
 "shareholdersChgPct": -16.49,
-"volume": 16500,
+"volume": 19950,
 "avgVolume": null,
 "deliveryPct": 87.3,
-"tradedValueCr": 1.49,
+"tradedValueCr": 1.8354,
 "surveillance": "",
 "flags": [],
 "thesis": "Jaipur transformer maker focused on solar and wind projects plus substation automation; sales rose from 188 Cr (FY23) to 521 Cr (FY26) and profit from 9 Cr to 70 Cr. Almost debt-free, with renewable capacity additions driving transformer demand.",
 "risk": "Dependence on renewable project cycles and commodity (copper/steel) input costs; operating cash flow was negative in FY25.",
-"notes": "Price/volume/delivery from tapetide 10 Dec table; returns from 5paisa 10 Dec. P/E rescaled from Screener 22.2 at 905; 5paisa shows 25.8. CFO -20 Cr FY25, +47 Cr FY26. Shareholder count fell 16.5% Mar-Sep 2026. Issue price top of 360-380 band. Midday 11 Dec: price 903.0 (11 Dec 12:43 IST (15-min delayed); Dhan https://dhan.co/stocks/danish-power-ltd-share-price/); partial-day volume so far 9,000 shares (~₹0.81 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: Dhan intraday quote 12:43 IST; volume partial-day. Prev close 902.10 (10 Dec). No closing quote found for 11 Dec. (volume kept at last full session) News: 8 Dec 2026: NSE filing - orders worth ~Rs 41.94 Cr (ex-GST) for inverter-duty transformers for solar/BESS from unnamed EPC companies, 6-8 month execution. | 14 Dec morning quote: Rs 935.0 at 09:19 IST (delayed), 600 shares so far; volume/traded value kept at 11 Dec full-day figures. | Midday 14 Dec: price 920.0 (12:43 IST, ~15-min delayed quote; https://www.indmoney.com/stocks/danish-power-ltd-share-price/technical-analysis); partial-day volume so far 4,650 shares — volume/traded value fields kept at last full session. | Close 14 Dec: 14 Dec: Business Today quote 920.00 (-7.00, -0.76%) dated Dec 14 (no time); volume not refreshed (BT shows 19,950, which matches 5paisa's prior-session figure); delivery % not found (tapetide/screener fetch blocked).",
+"notes": "Price/volume/delivery from tapetide 10 Dec table; returns from 5paisa 10 Dec. P/E rescaled from Screener 22.2 at 905; 5paisa shows 25.8. CFO -20 Cr FY25, +47 Cr FY26. Shareholder count fell 16.5% Mar-Sep 2026. Issue price top of 360-380 band. Midday 11 Dec: price 903.0 (11 Dec 12:43 IST (15-min delayed); Dhan https://dhan.co/stocks/danish-power-ltd-share-price/); partial-day volume so far 9,000 shares (~₹0.81 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: Dhan intraday quote 12:43 IST; volume partial-day. Prev close 902.10 (10 Dec). No closing quote found for 11 Dec. (volume kept at last full session) News: 8 Dec 2026: NSE filing - orders worth ~Rs 41.94 Cr (ex-GST) for inverter-duty transformers for solar/BESS from unnamed EPC companies, 6-8 month execution. | 14 Dec morning quote: Rs 935.0 at 09:19 IST (delayed), 600 shares so far; volume/traded value kept at 11 Dec full-day figures. | Midday 14 Dec: price 920.0 (12:43 IST, ~15-min delayed quote; https://www.indmoney.com/stocks/danish-power-ltd-share-price/technical-analysis); partial-day volume so far 4,650 shares — volume/traded value fields kept at last full session. | Close 14 Dec: 14 Dec: Business Today quote 920.00 (-7.00, -0.76%) dated Dec 14 (no time); volume not refreshed (BT shows 19,950, which matches 5paisa's prior-session figure); delivery % not found (tapetide/screener fetch blocked). Morning 15 Dec: price 920.0 = 2026-12-14 close from https://www.businesstoday.in/stocks/danish-power-ltd-danish-share-price-454985.",
 "sources": [
 {
 "label": "Screener",
@@ -361,10 +369,10 @@
 "pledgePct": null,
 "shareholders": 3371,
 "shareholdersChgPct": 6.07,
-"volume": 31250,
+"volume": 27000,
 "avgVolume": null,
 "deliveryPct": 81.6,
-"tradedValueCr": 1.78,
+"tradedValueCr": 1.53,
 "surveillance": "",
 "flags": [
 "Promoter holding fell 1.62 pts in Sep 2026 quarter (53.02% to 51.40%)",
@@ -372,7 +380,7 @@
 ],
 "thesis": "Maker of microcrystalline cellulose and other pharma excipients, an import-substitution niche; profit grew from 12 Cr (FY23) to 44 Cr (FY26) and TTM to 57 Cr, with no debt.",
 "risk": "Heavy capex (negative free cash flow) and promoter selling at a time when the stock is volatile (-21% in 3 months).",
-"notes": "Price/volume/delivery from tapetide 10 Dec table. Returns from 5paisa (10 Dec 10:42 intraday basis). Mcap/P/E rescaled from Screener (1,330 Cr, 23.4 at Rs554 on 9 Dec). Tapetide (Nov) showed P/E 110 - inconsistent, ignored. Midday 11 Dec: price 555.0 (11 Dec 12:38 IST; 5paisa https://www.5paisa.com/stocks/accentmic-share-price); partial-day volume so far 12,250 shares (~₹0.68 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: Kotak Neo 11 Dec 15:30. Volume is Kotak 'day NSE+BSE traded volume' (unit mislabeled Rs) - treat with caution. Delivery not found. | 14 Dec morning quote: Rs 579.0 at 09:39 IST, 2,250 shares so far; volume/traded value kept at 11 Dec full-day figures. | Midday 14 Dec: price 562.9 (12:21 IST, ~15-min delayed quote; https://upstox.com/stocks/accent-microcell-limited-share-price/); partial-day volume so far 22,750 shares — volume/traded value fields kept at last full session. | Close 14 Dec: 5paisa live quote 14 Dec 15:29 IST Rs 564.95 (-0.83% vs prev close 569.65), last tick before close, not a confirmed official close; volume conflicting on page (27,000 vs 35,250) so left out; no delivery %; no news or surveillance shown. Tapetide/screener fetches blocked.",
+"notes": "Price/volume/delivery from tapetide 10 Dec table. Returns from 5paisa (10 Dec 10:42 intraday basis). Mcap/P/E rescaled from Screener (1,330 Cr, 23.4 at Rs554 on 9 Dec). Tapetide (Nov) showed P/E 110 - inconsistent, ignored. Midday 11 Dec: price 555.0 (11 Dec 12:38 IST; 5paisa https://www.5paisa.com/stocks/accentmic-share-price); partial-day volume so far 12,250 shares (~₹0.68 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: Kotak Neo 11 Dec 15:30. Volume is Kotak 'day NSE+BSE traded volume' (unit mislabeled Rs) - treat with caution. Delivery not found. | 14 Dec morning quote: Rs 579.0 at 09:39 IST, 2,250 shares so far; volume/traded value kept at 11 Dec full-day figures. | Midday 14 Dec: price 562.9 (12:21 IST, ~15-min delayed quote; https://upstox.com/stocks/accent-microcell-limited-share-price/); partial-day volume so far 22,750 shares — volume/traded value fields kept at last full session. | Close 14 Dec: 5paisa live quote 14 Dec 15:29 IST Rs 564.95 (-0.83% vs prev close 569.65), last tick before close, not a confirmed official close; volume conflicting on page (27,000 vs 35,250) so left out; no delivery %; no news or surveillance shown. Tapetide/screener fetches blocked. Morning 15 Dec: price 564.95 = 2026-12-14 close from https://www.5paisa.com/stocks/accentmic-share-price.",
 "sources": [
 {
 "label": "Screener",
@@ -481,7 +489,7 @@
 ],
 "thesis": "Fabricates windmill towers and heavy steel components, riding India's wind-capacity build-out; sales rose from 54 Cr (FY24) to 143 Cr (FY26) and H1 FY27 sales of 154 Cr already exceed all of FY26. ROE above 50% with low debt.",
 "risk": "Concentrated exposure to a few wind-energy customers with stretched receivables and inventory; the 43% operating margin may not be sustainable for a fabricator.",
-"notes": "Price/day change/volume/delivery from tapetide 10 Dec table. Mcap and P/E rescaled from Screener (919 Cr, 18.8 at Rs368 on 9 Dec). Returns not found for 10 Dec (5paisa stale 7 Dec: 1M +7.36%); stock listed Aug 2026 so 6M/1Y not meaningful. Listing date from 5paisa listing article dated 10 Aug 2026 and tapetide. Promoter was 89.35% pre-IPO (tapetide). 52w range is since listing. Midday 11 Dec: price 372.45 (10 Dec close; Kotak Neo https://www.kotakneo.com/stocks/anawil-wire-and-engineering-share-price/ (turnover 214.53 lakh); INDmoney https://www.indmoney.com/stocks/anawil-wire-and-engineering-ltd-share-price) — no 11 Dec quote, kept latest close. Close 11 Dec: ICICI Direct 11 Dec 15:19 (near close; volume to 15:19). 1M and delivery not found. | 14 Dec morning: no trade seen yet; Rs 372.6 is the 11 Dec close (rechecked). | Midday 14 Dec: price 372.0 (12:42 IST, ~15-min delayed quote; https://dhan.co/stocks/anawil-wire-and-engineering-ltd-share-price/); partial-day volume so far 35,600 shares — volume/traded value fields kept at last full session. | Close 14 Dec: Anand Rathi quote page 14 Dec 2026 (no time of day shown, so it may be intraday): 380.00, +1.99% vs prev close 372.60. Its 52w low of 313.20 conflicts with the stored 270. Delivery % and surveillance not checked (Tapetide/Screener fetch blocked).",
+"notes": "Price/day change/volume/delivery from tapetide 10 Dec table. Mcap and P/E rescaled from Screener (919 Cr, 18.8 at Rs368 on 9 Dec). Returns not found for 10 Dec (5paisa stale 7 Dec: 1M +7.36%); stock listed Aug 2026 so 6M/1Y not meaningful. Listing date from 5paisa listing article dated 10 Aug 2026 and tapetide. Promoter was 89.35% pre-IPO (tapetide). 52w range is since listing. Midday 11 Dec: price 372.45 (10 Dec close; Kotak Neo https://www.kotakneo.com/stocks/anawil-wire-and-engineering-share-price/ (turnover 214.53 lakh); INDmoney https://www.indmoney.com/stocks/anawil-wire-and-engineering-ltd-share-price) — no 11 Dec quote, kept latest close. Close 11 Dec: ICICI Direct 11 Dec 15:19 (near close; volume to 15:19). 1M and delivery not found. | 14 Dec morning: no trade seen yet; Rs 372.6 is the 11 Dec close (rechecked). | Midday 14 Dec: price 372.0 (12:42 IST, ~15-min delayed quote; https://dhan.co/stocks/anawil-wire-and-engineering-ltd-share-price/); partial-day volume so far 35,600 shares — volume/traded value fields kept at last full session. | Close 14 Dec: Anand Rathi quote page 14 Dec 2026 (no time of day shown, so it may be intraday): 380.00, +1.99% vs prev close 372.60. Its 52w low of 313.20 conflicts with the stored 270. Delivery % and surveillance not checked (Tapetide/Screener fetch blocked). Morning 15 Dec: price 380.0 = 2026-12-14 close from https://www.5paisa.com/stocks/anawil-share-price.",
 "sources": [
 {
 "label": "Screener",
@@ -658,7 +666,7 @@
 "ret6mPct": null,
 "ret1yPct": null,
 "high52": 322.65,
-"low52": 170,
+"low52": 170.0,
 "mcapCr": 414,
 "pe": 14.2,
 "industryPe": null,
@@ -681,14 +689,14 @@
 "volume": 15200,
 "avgVolume": null,
 "deliveryPct": null,
-"tradedValueCr": 0.39,
+"tradedValueCr": 0.3936,
 "surveillance": "",
 "flags": [
 "High debtor days: 181 (Screener)"
 ],
 "thesis": "Factory/industrial digital automation integrator whose sales grew from Rs 76 Cr (FY23) to Rs 190 Cr TTM and profit from Rs 6 Cr to Rs 29 Cr. IPO money cut debt to about Rs 3 Cr; ROCE 38% and P/E about 14, with 73.6% promoter holding.",
 "risk": "Project business with 181 debtor days - delayed client payments or a capex slowdown in auto/manufacturing would hit cash flow.",
-"notes": "Surveillance not verified: NSE/BSE ASM-GSM list pages were blocked; no ASM/GSM mention on screener, indmoney or kotakneo pages. Price/returns from indmoney (14 Dec close); fundamentals from screener (10 Dec close Rs 254; mcap/PE at that price). Industry PE not shown (peer median 21.6). Indmoney 1Y +16% is since listing; ret1yPct null. Delivery % for 14 Dec not found (kotakneo Nov copy: day 89.8%, month 82.2%). Shareholding Jun 2026 vs Sep 2026.",
+"notes": "Surveillance not verified: NSE/BSE ASM-GSM list pages were blocked; no ASM/GSM mention on screener, indmoney or kotakneo pages. Price/returns from indmoney (14 Dec close); fundamentals from screener (10 Dec close Rs 254; mcap/PE at that price). Industry PE not shown (peer median 21.6). Indmoney 1Y +16% is since listing; ret1yPct null. Delivery % for 14 Dec not found (kotakneo Nov copy: day 89.8%, month 82.2%). Shareholding Jun 2026 vs Sep 2026. Morning 15 Dec: price 258.95 = 2026-12-14 close from https://www.indmoney.com/stocks/adisoft-technologies-ltd-share-price.",
 "sources": [
 {
 "label": "Screener ADISOFT",
@@ -741,9 +749,9 @@
 "sector": "Electrical equipment",
 "listed": "2026-01-20",
 "issuePrice": 59,
-"price": 124.25,
-"priceAsOf": "2026-12-14",
-"chg1dPct": -0.84,
+"price": 121.5,
+"priceAsOf": "2026-12-15",
+"chg1dPct": -2.21,
 "ret1mPct": -7.9,
 "ret3mPct": -12.99,
 "ret6mPct": null,
@@ -777,7 +785,7 @@
 "flags": [],
 "thesis": "Electrical equipment maker whose sales grew from Rs 28 Cr (FY23) to Rs 91 Cr TTM while profit rose from Rs 1 Cr to Rs 13 Cr. It is almost debt free with ROCE of 38% and 73.6% promoter holding, and trades at about 22x earnings after a 13% fall over three months.",
 "risk": "Small, illiquid stock (about Rs 0.3 Cr traded on 14 Dec); profit was flat across the last three half-years (Rs 6 Cr each), so growth may be slowing.",
-"notes": "Surveillance not verified: NSE/BSE ASM-GSM list pages were blocked; no ASM/GSM mention on screener, indmoney or kotakneo pages. Price/returns from indmoney (14 Dec close); fundamentals from screener (14 Dec intraday Rs 124). Mcap/PE are screener's at Rs 124. Industry PE not shown (peer median 34.7). Indmoney 1Y +56% is since-listing so ret1yPct left null; 6M not shown. Delivery % for 14 Dec not found (kotakneo copy from Oct: day 55.6%, month 79.1%). Shareholding change is Mar 2026 vs Sep 2026 (half-yearly).",
+"notes": "Surveillance not verified: NSE/BSE ASM-GSM list pages were blocked; no ASM/GSM mention on screener, indmoney or kotakneo pages. Price/returns from indmoney (14 Dec close); fundamentals from screener (14 Dec intraday Rs 124). Mcap/PE are screener's at Rs 124. Industry PE not shown (peer median 34.7). Indmoney 1Y +56% is since-listing so ret1yPct left null; 6M not shown. Delivery % for 14 Dec not found (kotakneo copy from Oct: day 55.6%, month 79.1%). Shareholding change is Mar 2026 vs Sep 2026 (half-yearly). Morning 15 Dec: price 121.5 = 2026-12-15 09:39 IST (intraday; volume/traded value kept from last close) from https://www.5paisa.com/stocks/avana-share-price.",
 "sources": [
 {
 "label": "Screener AVANA",
@@ -794,31 +802,35 @@
 {
 "label": "multibagg.ai 2026 SME IPO table (listing/issue)",
 "url": "https://www.multibagg.ai/market-pulse/articles/sme-ipos-2026-top-debuts-cmsni2sdc7biz0zqe1lon6ysz"
+},
+{
+"label": "Quote 15 Dec morning",
+"url": "https://www.5paisa.com/stocks/avana-share-price"
 }
 ],
 "scores": {
 "quality": 9.5,
 "growth": 8.9,
 "value": 10,
-"momentum": 3.8,
+"momentum": 3.3,
 "liquidity": 3,
 "holding": 9.5,
 "safety": 10,
-"total": 80.0
+"total": 79.2
 },
 "call": "WATCH",
-"targetLong": 177.2,
+"targetLong": 173.27,
 "expLongPct": 42.61,
 "bullLongPct": 87.78,
 "bearLongPct": -11.85,
 "fairPe": 21.75,
-"targetShort": 129.54,
-"expShortPct": 4.26,
-"stopLoss": 107.35,
+"targetShort": 125.34,
+"expShortPct": 3.16,
+"stopLoss": 104.98,
 "stopPct": -13.6,
-"entryLow": 120.52,
-"entryHigh": 125.49,
-"rewardRisk": 0.31,
+"entryLow": 117.85,
+"entryHigh": 122.72,
+"rewardRisk": 0.23,
 "dataPct": 93,
 "confidence": "Low",
 "rank": 8
@@ -830,15 +842,15 @@
 "sector": "Forgings / auto components",
 "listed": "2026-07-28",
 "issuePrice": 77,
-"price": 160.55,
-"priceAsOf": "2026-12-14",
-"chg1dPct": 3.61,
+"price": 158.25,
+"priceAsOf": "2026-12-15",
+"chg1dPct": -1.43,
 "ret1mPct": 17.03,
 "ret3mPct": 3.2,
 "ret6mPct": null,
 "ret1yPct": null,
 "high52": 189.25,
-"low52": 81.4,
+"low52": 77.0,
 "mcapCr": 374,
 "pe": 27.1,
 "industryPe": null,
@@ -869,7 +881,7 @@
 ],
 "thesis": "Closed-die forging and precision machining supplier of safety-critical parts to auto and non-auto OEMs. Sales grew from Rs 47 Cr (FY23) to Rs 112 Cr TTM and profit from Rs 1 Cr to Rs 14 Cr, with 23% operating margin and 36% ROCE; stock is about 2x its Rs 77 issue price.",
 "risk": "Working capital is rising fast and cash flow turned negative, and the business is tied to auto-OEM volumes.",
-"notes": "Surveillance not verified: NSE/BSE ASM-GSM list pages were blocked; no ASM/GSM mention on screener, indmoney or kotakneo pages. Price/returns/volume from indmoney (14 Dec close); fundamentals from screener (14 Dec intraday Rs 156). Only Sep 2026 shareholding shown; FII not shown. Promoter 61% post-IPO matches chittorgarh (83.62% pre-issue). Industry PE not shown (peer median 28.8). Delivery % for 14 Dec not found (kotakneo 3 Dec copy: day 91.9%, month 93.2%). Indmoney 1Y +86.6% is since listing.",
+"notes": "Surveillance not verified: NSE/BSE ASM-GSM list pages were blocked; no ASM/GSM mention on screener, indmoney or kotakneo pages. Price/returns/volume from indmoney (14 Dec close); fundamentals from screener (14 Dec intraday Rs 156). Only Sep 2026 shareholding shown; FII not shown. Promoter 61% post-IPO matches chittorgarh (83.62% pre-issue). Industry PE not shown (peer median 28.8). Delivery % for 14 Dec not found (kotakneo 3 Dec copy: day 91.9%, month 93.2%). Indmoney 1Y +86.6% is since listing. Morning 15 Dec: price 158.25 = 2026-12-15 09:33 IST (intraday; volume/traded value kept from last close) from https://dhan.co/stocks/metalic-technoforge-ltd-share-price/.",
 "sources": [
 {
 "label": "Screener METALIC",
@@ -886,6 +898,10 @@
 {
 "label": "Chittorgarh IPO details",
 "url": "https://www.chittorgarh.com/ipo/metalic-technoforge-ipo/2993/"
+},
+{
+"label": "Quote 15 Dec morning",
+"url": "https://dhan.co/stocks/metalic-technoforge-ltd-share-price/"
 }
 ],
 "scores": {
@@ -899,17 +915,17 @@
 "total": 79.2
 },
 "call": "WATCH",
-"targetLong": 189.26,
+"targetLong": 186.54,
 "expLongPct": 17.88,
 "bullLongPct": 55.21,
 "bearLongPct": -23.42,
 "fairPe": 21.75,
-"targetShort": 179.66,
+"targetShort": 177.08,
 "expShortPct": 11.9,
-"stopLoss": 139.36,
+"stopLoss": 137.36,
 "stopPct": -13.2,
-"entryLow": 155.73,
-"entryHigh": 162.16,
+"entryLow": 153.5,
+"entryHigh": 159.83,
 "rewardRisk": 0.9,
 "dataPct": 93,
 "confidence": "Medium",
@@ -1034,9 +1050,9 @@
 "sector": "EPC / turnkey construction",
 "listed": "2024-08-06",
 "issuePrice": null,
-"price": 335.95,
-"priceAsOf": "2026-12-14",
-"chg1dPct": -0.06,
+"price": 331.0,
+"priceAsOf": "2026-12-15",
+"chg1dPct": -1.47,
 "ret1mPct": -4.5,
 "ret3mPct": -22.95,
 "ret6mPct": -3.74,
@@ -1074,7 +1090,7 @@
 ],
 "thesis": "Chennai EPC contractor with sales doubling to Rs 1,051 Cr TTM at 15% margins, trading under 8x earnings. High delivery (89%) on 10 Dec suggests real buying near the 52-week low.",
 "risk": "Profits are not turning into cash, and debt is rising fast to fund receivables; a payment delay on large projects could strain the balance sheet.",
-"notes": "Price, volume, returns from 5paisa (10 Dec close); delivery % and traded value from tapetide top-deliveries (10 Dec; 20-session avg delivery 74.4%). Screener price 325 (9 Dec); mcap/P/E rescaled by me. 52w high: 5paisa 487.5, Screener 488, older tapetide 580. Issue price and pledge not found. Midday 11 Dec: price 330.0 (11 Dec 12:43 IST (15-min delayed); INDmoney https://www.indmoney.com/stocks/sathlokhar-synergys-eandc-global-ltd-share-price); partial-day volume so far 33,600 shares (~₹1.109 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: Kotak Neo 11 Dec 15:30 (volume unit mislabeled Rs on page). No new orders found this week. | 14 Dec morning quote: Rs 340.05 at 09:22 IST (15-min delayed), 600 shares so far; volume/traded value kept at 11 Dec full-day figures. | Midday 14 Dec: price 340.05 (09:22 IST, ~15-min delayed quote; https://dhan.co/stocks/sathlokhar-synergys-ec-global-ltd-share-price/); partial-day volume so far 600 shares — volume/traded value fields kept at last full session. | Close 14 Dec: 14 Dec: INDmoney 335.95 (-0.20, -0.06%) at 3:29 PM, volume 60.00K (rounded); INDmoney 52w high 487.50 conflicts with stored 479.9, so high52 not updated; delivery % not found.",
+"notes": "Price, volume, returns from 5paisa (10 Dec close); delivery % and traded value from tapetide top-deliveries (10 Dec; 20-session avg delivery 74.4%). Screener price 325 (9 Dec); mcap/P/E rescaled by me. 52w high: 5paisa 487.5, Screener 488, older tapetide 580. Issue price and pledge not found. Midday 11 Dec: price 330.0 (11 Dec 12:43 IST (15-min delayed); INDmoney https://www.indmoney.com/stocks/sathlokhar-synergys-eandc-global-ltd-share-price); partial-day volume so far 33,600 shares (~₹1.109 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: Kotak Neo 11 Dec 15:30 (volume unit mislabeled Rs on page). No new orders found this week. | 14 Dec morning quote: Rs 340.05 at 09:22 IST (15-min delayed), 600 shares so far; volume/traded value kept at 11 Dec full-day figures. | Midday 14 Dec: price 340.05 (09:22 IST, ~15-min delayed quote; https://dhan.co/stocks/sathlokhar-synergys-ec-global-ltd-share-price/); partial-day volume so far 600 shares — volume/traded value fields kept at last full session. | Close 14 Dec: 14 Dec: INDmoney 335.95 (-0.20, -0.06%) at 3:29 PM, volume 60.00K (rounded); INDmoney 52w high 487.50 conflicts with stored 479.9, so high52 not updated; delivery % not found. Morning 15 Dec: price 331.0 = 2026-12-15 09:39 IST (intraday; volume/traded value kept from last close) from https://www.5paisa.com/stocks/ssegl-share-price.",
 "sources": [
 {
 "label": "Screener",
@@ -1120,17 +1136,17 @@
 "total": 74.7
 },
 "call": "WATCH",
-"targetLong": 577.31,
+"targetLong": 568.8,
 "expLongPct": 71.84,
 "bullLongPct": 126.26,
 "bearLongPct": -29.2,
 "fairPe": 9.01,
-"targetShort": 351.0,
+"targetShort": 345.83,
 "expShortPct": 4.48,
-"stopLoss": 299.0,
+"stopLoss": 294.59,
 "stopPct": -11.0,
-"entryLow": 325.87,
-"entryHigh": 339.31,
+"entryLow": 321.07,
+"entryHigh": 334.31,
 "rewardRisk": 0.41,
 "dataPct": 100,
 "confidence": "Medium",
@@ -1143,9 +1159,9 @@
 "sector": "Refractories (ramming mass)",
 "listed": "2025-06-19",
 "issuePrice": null,
-"price": 1631.5,
-"priceAsOf": "2026-12-14",
-"chg1dPct": 0.6,
+"price": 1650.0,
+"priceAsOf": "2026-12-15",
+"chg1dPct": -0.81,
 "ret1mPct": 17.8,
 "ret3mPct": null,
 "ret6mPct": null,
@@ -1183,7 +1199,7 @@
 ],
 "thesis": "Makes pre-mixed ramming mass, a consumable refractory used in steelmaking, for integrated and secondary steel plants. Steel capacity growth drives repeat consumable demand, and the company has grown profit 62% CAGR over 3 years with almost no debt.",
 "risk": "At ~140x earnings and ~25x book the price assumes years of fast growth; any slowdown in steel output or margin pressure could cause a sharp de-rating.",
-"notes": "Price/volume/delivery from Tapetide top-deliveries 10 Dec. 1d change computed vs Screener 9 Dec 1640. 1M return computed from Tapetide 11 Nov 2026 price 1373.25 to 10 Dec 1608.15. Mcap and P/E scaled from Screener (1640: 3565 Cr, P/E 142; meta shows 3480 Cr / 139). INDmoney as of 4 Dec showed 1M +23.56%, 3M +25.8%, 1Y +236.34% (not used, different date). Debt/equity computed. Shareholding Jun 2026 -> Sep 2026. 6M/1Y returns (as of 10 Dec), avg volume, issue price, pledge not found. Not in ASM/GSM list of 17 Nov 2026. Midday 11 Dec: price 1624.0 (11 Dec 12:39 IST; 5paisa https://www.5paisa.com/stocks/monolith-share-price); partial-day volume so far 6,625 shares (~₹1.08 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: Upstox 11 Dec 15:27. Delivery not found. | 14 Dec morning quote: Rs 1629.05 at 14 Dec intraday (Tickertape, time not shown); volume/traded value kept at 11 Dec full-day figures. | Midday 14 Dec: price 1631.5 (12:32 IST, ~15-min delayed quote; https://dhan.co/stocks/monolithisch-india-ltd-share-price/); partial-day volume so far 4,625 shares — volume/traded value fields kept at last full session. | Close 14 Dec: No 14 Dec close found; latest verified close Rs 1,621.85 on 11 Dec (INDmoney, +0.85%, vol 12,500). INDmoney notes Q2 FY27 PAT Rs 11.17 Cr (+145% YoY) and promoter holding up to 74.57%. No surveillance seen.",
+"notes": "Price/volume/delivery from Tapetide top-deliveries 10 Dec. 1d change computed vs Screener 9 Dec 1640. 1M return computed from Tapetide 11 Nov 2026 price 1373.25 to 10 Dec 1608.15. Mcap and P/E scaled from Screener (1640: 3565 Cr, P/E 142; meta shows 3480 Cr / 139). INDmoney as of 4 Dec showed 1M +23.56%, 3M +25.8%, 1Y +236.34% (not used, different date). Debt/equity computed. Shareholding Jun 2026 -> Sep 2026. 6M/1Y returns (as of 10 Dec), avg volume, issue price, pledge not found. Not in ASM/GSM list of 17 Nov 2026. Midday 11 Dec: price 1624.0 (11 Dec 12:39 IST; 5paisa https://www.5paisa.com/stocks/monolith-share-price); partial-day volume so far 6,625 shares (~₹1.08 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: Upstox 11 Dec 15:27. Delivery not found. | 14 Dec morning quote: Rs 1629.05 at 14 Dec intraday (Tickertape, time not shown); volume/traded value kept at 11 Dec full-day figures. | Midday 14 Dec: price 1631.5 (12:32 IST, ~15-min delayed quote; https://dhan.co/stocks/monolithisch-india-ltd-share-price/); partial-day volume so far 4,625 shares — volume/traded value fields kept at last full session. | Close 14 Dec: No 14 Dec close found; latest verified close Rs 1,621.85 on 11 Dec (INDmoney, +0.85%, vol 12,500). INDmoney notes Q2 FY27 PAT Rs 11.17 Cr (+145% YoY) and promoter holding up to 74.57%. No surveillance seen. Morning 15 Dec: price 1650.0 = 2026-12-15 09:51 IST (intraday; volume/traded value kept from last close) from https://upstox.com/stocks/monolithisch-india-ltd-share-price/.",
 "sources": [
 {
 "label": "Screener MONOLITH",
@@ -1229,17 +1245,17 @@
 "total": 74.4
 },
 "call": "WATCH",
-"targetLong": 1797.2,
+"targetLong": 1817.58,
 "expLongPct": 10.16,
 "bullLongPct": 45.04,
 "bearLongPct": -29.2,
 "fairPe": 104.4,
-"targetShort": 1876.22,
+"targetShort": 1897.5,
 "expShortPct": 15.0,
-"stopLoss": 1465.09,
+"stopLoss": 1481.7,
 "stopPct": -10.2,
-"entryLow": 1582.56,
-"entryHigh": 1647.82,
+"entryLow": 1600.5,
+"entryHigh": 1666.5,
 "rewardRisk": 1.47,
 "dataPct": 93,
 "confidence": "Medium",
@@ -1252,9 +1268,9 @@
 "sector": "Silver & fashion jewellery retail",
 "listed": "2022-12-20",
 "issuePrice": 30,
-"price": 444.85,
-"priceAsOf": "2026-12-11",
-"chg1dPct": -4.14,
+"price": 439.95,
+"priceAsOf": "2026-12-15",
+"chg1dPct": 0.56,
 "ret1mPct": -16.61,
 "ret3mPct": -20.65,
 "ret6mPct": -42.21,
@@ -1292,7 +1308,7 @@
 ],
 "thesis": "Retails 92.5% sterling-silver and fashion jewellery under the P. N. Gadgil brand; sales grew from 29 Cr (FY23) to 149 Cr (FY26) with high margins and low debt. Sep 2026 quarter sales of 54 Cr were the best yet.",
 "risk": "Growth has slowed (TTM profit +10%) after a steep re-rating down, and silver price swings and brand dependence on the parent group drive results.",
-"notes": "BSE-only (ticker GARGI). Price/returns/volume from 5paisa 10 Dec 3:31 PM; Screener confirms 464 close. Issue price 30 is pre any corporate action - Chittorgarh hints at a possible later action, not confirmed. Delivery % not found. Midday 11 Dec: price 464.05 (10 Dec close; 5paisa https://www.5paisa.com/stocks/gargi-share-price (INDmoney shows 460.00 / -3.36% for same day - sources conflict)) — no 11 Dec quote, kept latest close. Close 11 Dec: Fyers header 452.95 (-11.10 from 464.05 = 10 Dec close, so 11 Dec); page prices conflict (440/460 elsewhere). Volume shown 3,250 labeled in Rs - left null. (volume kept at last full session) | 14 Dec morning: quote pages conflicted (Rs 441-445, possible new 52-week low near 425); not refreshed. | Close 14 Dec: BusinessToday 11 Dec 2026 close: 444.85, which corrects the stored 452.95. No 14 Dec close found.",
+"notes": "BSE-only (ticker GARGI). Price/returns/volume from 5paisa 10 Dec 3:31 PM; Screener confirms 464 close. Issue price 30 is pre any corporate action - Chittorgarh hints at a possible later action, not confirmed. Delivery % not found. Midday 11 Dec: price 464.05 (10 Dec close; 5paisa https://www.5paisa.com/stocks/gargi-share-price (INDmoney shows 460.00 / -3.36% for same day - sources conflict)) — no 11 Dec quote, kept latest close. Close 11 Dec: Fyers header 452.95 (-11.10 from 464.05 = 10 Dec close, so 11 Dec); page prices conflict (440/460 elsewhere). Volume shown 3,250 labeled in Rs - left null. (volume kept at last full session) | 14 Dec morning: quote pages conflicted (Rs 441-445, possible new 52-week low near 425); not refreshed. | Close 14 Dec: BusinessToday 11 Dec 2026 close: 444.85, which corrects the stored 452.95. No 14 Dec close found. Morning 15 Dec: price 439.95 = 2026-12-15 09:47 IST (intraday; volume/traded value kept from last close) from https://www.5paisa.com/stocks/gargi-share-price.",
 "sources": [
 {
 "label": "Screener",
@@ -1326,17 +1342,17 @@
 "total": 73.5
 },
 "call": "WATCH",
-"targetLong": 792.22,
+"targetLong": 783.49,
 "expLongPct": 78.09,
 "bullLongPct": 134.48,
 "bearLongPct": -29.2,
 "fairPe": 18.67,
-"targetShort": 453.75,
+"targetShort": 448.75,
 "expShortPct": 2.0,
-"stopLoss": 390.58,
+"stopLoss": 386.28,
 "stopPct": -12.2,
-"entryLow": 431.5,
-"entryHigh": 449.3,
+"entryLow": 426.75,
+"entryHigh": 444.35,
 "rewardRisk": 0.16,
 "dataPct": 93,
 "confidence": "Medium",
@@ -1473,8 +1489,8 @@
 "ret3mPct": -3.45,
 "ret6mPct": -12.46,
 "ret1yPct": -39.0,
-"high52": 1244,
-"low52": 705,
+"high52": 1244.0,
+"low52": 705.0,
 "mcapCr": 1400,
 "pe": 8.84,
 "industryPe": null,
@@ -1497,7 +1513,7 @@
 "volume": 11000,
 "avgVolume": null,
 "deliveryPct": null,
-"tradedValueCr": 0.825,
+"tradedValueCr": 0.8252,
 "surveillance": "",
 "flags": [
 "Operating cash flow negative two years running: -Rs 41 Cr (FY26) and -Rs 27 Cr (FY25) while reporting profits",
@@ -1506,7 +1522,7 @@
 ],
 "thesis": "A 1971-founded power transmission and distribution EPC and consulting firm working mainly for state utilities, with H1 FY27 revenue up 46% to Rs 929 Cr and PAT up 35% to Rs 79 Cr. An order book of about Rs 4,000 Cr (roughly 2x annual sales) gives multi-year visibility, and the stock trades at under 9x earnings with ROCE near 47%.",
 "risk": "Growth is consuming cash: operating cash flow has been negative for two years and borrowings rose to Rs 151 Cr, so slow payments from state utilities could stretch the balance sheet.",
-"notes": "Price is Screener's 09 Dec 2026 close (Rs 777); Groww showed Rs 766.70 at an undated later session. Returns (1W/1M/3M/6M/1Y) and volume 16,800 are from BusinessToday as of 30 Nov 2026 (price then Rs 759.15); traded value computed from that day (16,800 x 759.15). 52-week high differs by source: Screener 1,244, BusinessToday 1,280, Groww 1,325, INDmoney 1,465. Equity capital Rs 18 Cr vs IPO size implies a bonus issue after listing (not verified). Industry P/E not shown (Screener peer median 13.1). Delivery %, avg volume, pledge not found. Tapetide pages could not be fetched. No ASM/GSM mention found. | 14 Dec morning quote: Rs 770.0 at 14 Dec intraday ~10:00 IST (Groww, untimestamped; prev close 767 = 11 Dec close), 400 shares so far; volume/traded value kept at 11 Dec full-day figures. | Close 14 Dec: Anand Rathi quote page 14 Dec 2026 (no time of day shown): 750.15, -2.20% vs prev close 767.00. Delivery % not found.",
+"notes": "Price is Screener's 09 Dec 2026 close (Rs 777); Groww showed Rs 766.70 at an undated later session. Returns (1W/1M/3M/6M/1Y) and volume 16,800 are from BusinessToday as of 30 Nov 2026 (price then Rs 759.15); traded value computed from that day (16,800 x 759.15). 52-week high differs by source: Screener 1,244, BusinessToday 1,280, Groww 1,325, INDmoney 1,465. Equity capital Rs 18 Cr vs IPO size implies a bonus issue after listing (not verified). Industry P/E not shown (Screener peer median 13.1). Delivery %, avg volume, pledge not found. Tapetide pages could not be fetched. No ASM/GSM mention found. | 14 Dec morning quote: Rs 770.0 at 14 Dec intraday ~10:00 IST (Groww, untimestamped; prev close 767 = 11 Dec close), 400 shares so far; volume/traded value kept at 11 Dec full-day figures. | Close 14 Dec: Anand Rathi quote page 14 Dec 2026 (no time of day shown): 750.15, -2.20% vs prev close 767.00. Delivery % not found. Morning 15 Dec: price 750.15 = 2026-12-14 close from https://www.indmoney.com/stocks/rajesh-power-services-ltd-share-price.",
 "sources": [
 {
 "label": "Screener",
@@ -1770,6 +1786,119 @@
 "rank": 17
 },
 {
+"sym": "544900",
+"name": "Complete Sports and Management India Ltd",
+"exchange": "BSE SME",
+"sector": "Amusement/leisure equipment",
+"listed": "2026-09-04",
+"issuePrice": 135,
+"price": 180.0,
+"priceAsOf": "2026-12-15",
+"chg1dPct": 2.92,
+"ret1mPct": -9.02,
+"ret3mPct": null,
+"ret6mPct": null,
+"ret1yPct": null,
+"high52": 220.0,
+"low52": 135.0,
+"mcapCr": 362,
+"pe": 17.6,
+"industryPe": null,
+"roe": 53.5,
+"roce": 65.0,
+"debtEquity": 0.01,
+"salesGrowthTtmPct": 3,
+"profitGrowthTtmPct": 57,
+"salesGrowth3yPct": 54,
+"profitGrowth3yPct": 144,
+"opmPct": 21,
+"cfoPositive": false,
+"promoterPct": 70.67,
+"promoterChgPts": null,
+"fiiPct": 0.53,
+"diiPct": 10.26,
+"pledgePct": null,
+"shareholders": 430,
+"shareholdersChgPct": null,
+"volume": 1000,
+"avgVolume": null,
+"deliveryPct": null,
+"tradedValueCr": 0.0174,
+"surveillance": "",
+"flags": [
+"Operating cash flow negative (-Rs 4 Cr) in FY26",
+"Debtor days 154; working capital days rose from ~44 to 92",
+"Only 430 shareholders - very narrow holder base"
+],
+"thesis": "Supplies, installs and maintains amusement and leisure equipment; H1 FY27 sales rose ~47% to Rs 63 Cr with OPM 24%. Growth in malls, theme parks and family entertainment centres could keep orders coming.",
+"risk": "Receivable-heavy business with negative operating cash flow; a thin shareholder base (430) can make price moves erratic.",
+"notes": "Ticker CSML on tapetide/brokers; BSE code 544900. Screener P/E 17.6 vs tapetide 21.20; screener ROE/ROCE 53.5/65.0 vs tapetide 54.0/65.5. Screener TTM sales growth 3% conflicts with H1 +47% YoY (likely TTM mixes pre-IPO annual data). Promoter change not computed: previous figure 96.80% (Jun 2026) was pre-IPO. Returns 1M/3M/6M/1Y not found for 10 Dec (indmoney only as of 23 Oct). Delivery % not found. Pledge not shown. Midday 11 Dec: price 175.0 (11 Dec 12:10 IST (15-min delayed); INDmoney https://www.indmoney.com/stocks/complete-sports-and-management-india-limited-share-price); partial-day volume so far 100,000 shares (~₹1.75 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: Kotak Neo BSE 11 Dec 15:30 (prev close 176). Volume is Kotak 'day traded volume' (unit mislabeled Rs) and equals stored value - treat with caution. | 14 Dec morning: no trade seen yet; Rs 174.0 is the 11 Dec close (rechecked). | Midday 14 Dec: price 174.0 (12:43 IST, ~15-min delayed quote; https://www.indmoney.com/stocks/complete-sports-and-management-india-limited-share-price); partial-day volume so far 1,000 shares — volume/traded value fields kept at last full session. | Close 14 Dec: Anand Rathi quote page 14 Dec 2026 (no time of day shown): 174.00, unchanged, only 1,000 shares traded. Dhan shows the 11 Dec close at 174 on 104,000 shares. No Dec 2026 news found. Morning 15 Dec: price 180.0 = 2026-12-15 09:39 IST (intraday; volume/traded value kept from last close) from https://www.5paisa.com/stocks/csml-share-price.",
+"sources": [
+{
+"label": "Screener 544900",
+"url": "https://www.screener.in/company/544900/"
+},
+{
+"label": "Tapetide CSML",
+"url": "https://tapetide.com/stocks/CSML.md"
+},
+{
+"label": "Chittorgarh listing",
+"url": "https://www.chittorgarh.com/news-detail/ipo-news/post-listed-ipo/complete-sports-and-management-ipo/2318/"
+},
+{
+"label": "INDmoney",
+"url": "https://www.indmoney.com/stocks/complete-sports-and-management-india-limited-share-price"
+},
+{
+"label": "Dhan",
+"url": "https://dhan.co/stocks/complete-sports-and-management-india-ltd-historical-price/"
+},
+{
+"label": "Kotak Neo",
+"url": "https://www.kotakneo.com/stocks/complete-sports-and-management-india-share-price/"
+},
+{
+"label": "Dhan",
+"url": "https://dhan.co/stocks/complete-sports-and-management-india-ltd-share-price/"
+},
+{
+"label": "Anand Rathi CSML quote",
+"url": "https://anandrathi.com/stocks/complete-sports-and-management-india-limited/share-price-today"
+},
+{
+"label": "Quote 15 Dec morning",
+"url": "https://www.5paisa.com/stocks/csml-share-price"
+}
+],
+"scores": {
+"quality": 8.0,
+"growth": 8.2,
+"value": 10,
+"momentum": 4.5,
+"liquidity": 1.5,
+"holding": 9.5,
+"safety": 5.5,
+"total": 70.7
+},
+"call": "WATCH",
+"targetLong": 274.29,
+"expLongPct": 52.38,
+"bullLongPct": 100.64,
+"bearLongPct": -29.2,
+"fairPe": 18.26,
+"targetShort": 189.18,
+"expShortPct": 5.1,
+"stopLoss": 151.2,
+"stopPct": -16.0,
+"entryLow": 174.6,
+"entryHigh": 181.8,
+"rewardRisk": 0.32,
+"dataPct": 87,
+"confidence": "Low",
+"rank": 18
+},
+{
 "sym": "MAXENGS",
 "name": "Maxwell Engineering Solutions Ltd",
 "exchange": "NSE SME",
@@ -1868,7 +1997,7 @@
 "rewardRisk": 0.77,
 "dataPct": 73,
 "confidence": "Low",
-"rank": 18
+"rank": 19
 },
 {
 "sym": "APSISAERO",
@@ -1884,7 +2013,7 @@
 "ret3mPct": null,
 "ret6mPct": null,
 "ret1yPct": null,
-"high52": 645,
+"high52": 645.0,
 "low52": 147.2,
 "mcapCr": 622,
 "pe": 75.8,
@@ -1908,7 +2037,7 @@
 "volume": 14000,
 "avgVolume": null,
 "deliveryPct": null,
-"tradedValueCr": 0.71,
+"tradedValueCr": 0.7116,
 "surveillance": "",
 "flags": [
 "OPM falling: 49.8% (FY25) -> 39.4% (H2 FY26) -> 30.4% (H1 FY27); H1 FY27 PAT Rs 3.97 Cr below prior half's Rs 4.24 Cr",
@@ -1917,7 +2046,7 @@
 ],
 "thesis": "Bengaluru maker of precision mechanical components for aerospace and healthcare; sales grew from Rs 10 Cr (FY23) to Rs 38 Cr TTM with positive operating cash flow and almost no debt. H1 FY27 sales were Rs 21.2 Cr vs Rs 13.7 Cr a year earlier.",
 "risk": "Valuation is rich (P/E ~76, ~11.7x book) while margins are compressing, leaving little room if growth slows.",
-"notes": "Price/mcap/P/E from screener id page 11 Dec 3:41 p.m. (meta shows mcap 617 / P/E 75.1); fundamentals from screener (10 Dec copy). D/E computed: borrowings Rs 3.46 Cr (Sep 2026) / equity ~Rs 53 Cr (book value Rs 43.9 x ~1.2 Cr shares). Returns not found for standard windows; Trade Brains quoted Rs 587.50 around 1 Oct 2026 (-12% to 11 Dec). Volume, delivery %, traded value not found (tapetide blocked) - liquidity unverified and could be thin given 521 holders. No ASM/GSM mention found. Kept as 5th pick mainly on quality/low debt; weakest on valuation. | 14 Dec morning quote: Rs 506.5 at 14 Dec intraday (time not shown); volume/traded value kept at 11 Dec full-day figures. | Close 14 Dec: 5paisa quote 14 Dec 15:41 IST Rs 508.25 (-1.57% vs prev close 516.35); volume 14,000 (another card on page says 14,600); no delivery %; no news.",
+"notes": "Price/mcap/P/E from screener id page 11 Dec 3:41 p.m. (meta shows mcap 617 / P/E 75.1); fundamentals from screener (10 Dec copy). D/E computed: borrowings Rs 3.46 Cr (Sep 2026) / equity ~Rs 53 Cr (book value Rs 43.9 x ~1.2 Cr shares). Returns not found for standard windows; Trade Brains quoted Rs 587.50 around 1 Oct 2026 (-12% to 11 Dec). Volume, delivery %, traded value not found (tapetide blocked) - liquidity unverified and could be thin given 521 holders. No ASM/GSM mention found. Kept as 5th pick mainly on quality/low debt; weakest on valuation. | 14 Dec morning quote: Rs 506.5 at 14 Dec intraday (time not shown); volume/traded value kept at 11 Dec full-day figures. | Close 14 Dec: 5paisa quote 14 Dec 15:41 IST Rs 508.25 (-1.57% vs prev close 516.35); volume 14,000 (another card on page says 14,600); no delivery %; no news. Morning 15 Dec: price 508.25 = 2026-12-14 close from https://www.5paisa.com/stocks/apsisaero-share-price.",
 "sources": [
 {
 "label": "Screener APSISAERO",
@@ -1965,115 +2094,6 @@
 "rewardRisk": 0.91,
 "dataPct": 80,
 "confidence": "Medium",
-"rank": 19
-},
-{
-"sym": "544900",
-"name": "Complete Sports and Management India Ltd",
-"exchange": "BSE SME",
-"sector": "Amusement/leisure equipment",
-"listed": "2026-09-04",
-"issuePrice": 135,
-"price": 174.0,
-"priceAsOf": "2026-12-14",
-"chg1dPct": 0.0,
-"ret1mPct": -9.02,
-"ret3mPct": null,
-"ret6mPct": null,
-"ret1yPct": null,
-"high52": 220.0,
-"low52": 135.0,
-"mcapCr": 362,
-"pe": 17.6,
-"industryPe": null,
-"roe": 53.5,
-"roce": 65.0,
-"debtEquity": 0.01,
-"salesGrowthTtmPct": 3,
-"profitGrowthTtmPct": 57,
-"salesGrowth3yPct": 54,
-"profitGrowth3yPct": 144,
-"opmPct": 21,
-"cfoPositive": false,
-"promoterPct": 70.67,
-"promoterChgPts": null,
-"fiiPct": 0.53,
-"diiPct": 10.26,
-"pledgePct": null,
-"shareholders": 430,
-"shareholdersChgPct": null,
-"volume": 1000,
-"avgVolume": null,
-"deliveryPct": null,
-"tradedValueCr": 0.0174,
-"surveillance": "",
-"flags": [
-"Operating cash flow negative (-Rs 4 Cr) in FY26",
-"Debtor days 154; working capital days rose from ~44 to 92",
-"Only 430 shareholders - very narrow holder base"
-],
-"thesis": "Supplies, installs and maintains amusement and leisure equipment; H1 FY27 sales rose ~47% to Rs 63 Cr with OPM 24%. Growth in malls, theme parks and family entertainment centres could keep orders coming.",
-"risk": "Receivable-heavy business with negative operating cash flow; a thin shareholder base (430) can make price moves erratic.",
-"notes": "Ticker CSML on tapetide/brokers; BSE code 544900. Screener P/E 17.6 vs tapetide 21.20; screener ROE/ROCE 53.5/65.0 vs tapetide 54.0/65.5. Screener TTM sales growth 3% conflicts with H1 +47% YoY (likely TTM mixes pre-IPO annual data). Promoter change not computed: previous figure 96.80% (Jun 2026) was pre-IPO. Returns 1M/3M/6M/1Y not found for 10 Dec (indmoney only as of 23 Oct). Delivery % not found. Pledge not shown. Midday 11 Dec: price 175.0 (11 Dec 12:10 IST (15-min delayed); INDmoney https://www.indmoney.com/stocks/complete-sports-and-management-india-limited-share-price); partial-day volume so far 100,000 shares (~₹1.75 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: Kotak Neo BSE 11 Dec 15:30 (prev close 176). Volume is Kotak 'day traded volume' (unit mislabeled Rs) and equals stored value - treat with caution. | 14 Dec morning: no trade seen yet; Rs 174.0 is the 11 Dec close (rechecked). | Midday 14 Dec: price 174.0 (12:43 IST, ~15-min delayed quote; https://www.indmoney.com/stocks/complete-sports-and-management-india-limited-share-price); partial-day volume so far 1,000 shares — volume/traded value fields kept at last full session. | Close 14 Dec: Anand Rathi quote page 14 Dec 2026 (no time of day shown): 174.00, unchanged, only 1,000 shares traded. Dhan shows the 11 Dec close at 174 on 104,000 shares. No Dec 2026 news found.",
-"sources": [
-{
-"label": "Screener 544900",
-"url": "https://www.screener.in/company/544900/"
-},
-{
-"label": "Tapetide CSML",
-"url": "https://tapetide.com/stocks/CSML.md"
-},
-{
-"label": "Chittorgarh listing",
-"url": "https://www.chittorgarh.com/news-detail/ipo-news/post-listed-ipo/complete-sports-and-management-ipo/2318/"
-},
-{
-"label": "INDmoney",
-"url": "https://www.indmoney.com/stocks/complete-sports-and-management-india-limited-share-price"
-},
-{
-"label": "Dhan",
-"url": "https://dhan.co/stocks/complete-sports-and-management-india-ltd-historical-price/"
-},
-{
-"label": "Kotak Neo",
-"url": "https://www.kotakneo.com/stocks/complete-sports-and-management-india-share-price/"
-},
-{
-"label": "Dhan",
-"url": "https://dhan.co/stocks/complete-sports-and-management-india-ltd-share-price/"
-},
-{
-"label": "Anand Rathi CSML quote",
-"url": "https://anandrathi.com/stocks/complete-sports-and-management-india-limited/share-price-today"
-}
-],
-"scores": {
-"quality": 8.0,
-"growth": 8.2,
-"value": 10,
-"momentum": 3.8,
-"liquidity": 1.5,
-"holding": 9.5,
-"safety": 5.5,
-"total": 69.6
-},
-"call": "WATCH",
-"targetLong": 265.15,
-"expLongPct": 52.38,
-"bullLongPct": 100.64,
-"bearLongPct": -29.2,
-"fairPe": 18.26,
-"targetShort": 180.19,
-"expShortPct": 3.56,
-"stopLoss": 146.16,
-"stopPct": -16.0,
-"entryLow": 168.78,
-"entryHigh": 175.74,
-"rewardRisk": 0.22,
-"dataPct": 87,
-"confidence": "Low",
 "rank": 20
 },
 {
@@ -2123,7 +2143,7 @@
 ],
 "thesis": "Ayurvedic products company with H1 FY27 sales of Rs 67 Cr (up from Rs 48 Cr) and profit of Rs 17 Cr (up from Rs 8 Cr). Almost debt free, 30% operating margin and 35% ROCE, at about 16x earnings after a 32% three-month fall.",
 "risk": "Profits are not turning into cash (receivables and working capital ballooning), so the earnings quality is the key question.",
-"notes": "Surveillance not verified: NSE/BSE ASM-GSM list pages were blocked; no ASM/GSM mention on screener, indmoney or kotakneo pages. Price/returns from indmoney (14 Dec close); fundamentals from screener (11 Dec close Rs 215; mcap/PE at that price). Screener TTM not shown; half-year sums are from quarterly data. Industry PE not shown (peer median 18.1). Indmoney 1Y +18.8% is since listing, so ret1yPct null. Delivery % for 14 Dec not found (kotakneo Nov copy: day 77.1%, month 74.2%). Shareholding Mar 2026 vs Sep 2026.",
+"notes": "Surveillance not verified: NSE/BSE ASM-GSM list pages were blocked; no ASM/GSM mention on screener, indmoney or kotakneo pages. Price/returns from indmoney (14 Dec close); fundamentals from screener (11 Dec close Rs 215; mcap/PE at that price). Screener TTM not shown; half-year sums are from quarterly data. Industry PE not shown (peer median 18.1). Indmoney 1Y +18.8% is since listing, so ret1yPct null. Delivery % for 14 Dec not found (kotakneo Nov copy: day 77.1%, month 74.2%). Shareholding Mar 2026 vs Sep 2026. Morning 15 Dec: price 204.8 = 2026-12-14 close from https://www.indmoney.com/stocks/krm-ayurveda-ltd-share-price.",
 "sources": [
 {
 "label": "Screener KRMAYURVED",
@@ -2168,6 +2188,123 @@
 "dataPct": 93,
 "confidence": "Low",
 "rank": 21
+},
+{
+"sym": "543895",
+"name": "Exhicon Events Media Solutions Ltd",
+"exchange": "BSE SME",
+"sector": "Exhibitions & events services",
+"listed": "2023-04-17",
+"issuePrice": 64,
+"price": 482.05,
+"priceAsOf": "2026-12-14",
+"chg1dPct": 0.43,
+"ret1mPct": -2.08,
+"ret3mPct": 1.48,
+"ret6mPct": 4.75,
+"ret1yPct": -10.85,
+"high52": 576.95,
+"low52": 390.0,
+"mcapCr": 790,
+"pe": 19.7,
+"industryPe": null,
+"roe": 26.1,
+"roce": 29.6,
+"debtEquity": 0.11,
+"salesGrowthTtmPct": 18,
+"profitGrowthTtmPct": 17,
+"salesGrowth3yPct": 51,
+"profitGrowth3yPct": 65,
+"opmPct": 27,
+"cfoPositive": true,
+"promoterPct": 44.42,
+"promoterChgPts": -4.91,
+"fiiPct": 0.0,
+"diiPct": 1.0,
+"pledgePct": null,
+"shareholders": 2168,
+"shareholdersChgPct": -8.1,
+"volume": 14000,
+"avgVolume": null,
+"deliveryPct": null,
+"tradedValueCr": 0.6749,
+"surveillance": "",
+"flags": [
+"Promoter holding cut 4.91 pts in six months (49.33% Mar 2026 to 44.42% Sep 2026)",
+"Debtor days 259 (standalone, Screener)",
+"Standalone ROE only ~11% vs consolidated 26% - most profit sits in subsidiaries"
+],
+"thesis": "Exhibition and conference infrastructure/media provider growing with India's MICE and trade-show market; consolidated sales rose from 59 Cr (FY23) to 203 Cr (FY26) with 27% operating margins and little debt.",
+"risk": "Promoters are selling down and very long receivable cycles mean reported profit converts slowly to cash.",
+"notes": "BSE-only (ticker EXHICON). Price and change from Screener 10 Dec close; fundamentals consolidated (standalone P/E 52). Returns from Fyers page (undated, ~early Dec, price 484.70) - approximate. Screener 52w 579/390; Fyers/5paisa show high 595. Volume/delivery for 10 Dec not found. Zerodha shows 1Y -14.17%. Midday 11 Dec: price 482.0 (10 Dec close (old value kept; not refreshed); Kotak Neo (9 Dec close 482.55, 52w 595/390) https://www.kotakneo.com/stocks/exhicon-events-media-solutions-share-price/) — no 11 Dec quote, kept latest close. Close 11 Dec: Angel One intraday 10:30 only; no close found. Kotak Neo: 9 Dec close 482.55, vol 39,000, delivery 78.8%. (volume kept at last full session) | Close 14 Dec: No confirmed 14 Dec close. Bajaj Finserv quote 14 Dec 14:52: Rs 480 (0%, prev close 480), volume 13,500, value Rs 64.8 lakh. 52w high: Bajaj 595 vs INDmoney 578.95 (rolling window). No surveillance/news after 23 Nov H1 results. Morning 15 Dec: price 482.05 = 2026-12-14 close from https://businesstoday.in/stocks/exhicon-events-media-solutions-ltd-share-price-388562.",
+"sources": [
+{
+"label": "Screener consolidated",
+"url": "https://www.screener.in/company/543895/consolidated/"
+},
+{
+"label": "Screener standalone",
+"url": "https://screener.in/company/543895"
+},
+{
+"label": "Fyers",
+"url": "https://fyers.in/stocks/exhicon-events-media-solutions-ltd"
+},
+{
+"label": "Zerodha",
+"url": "https://www.zerodha.com/markets/stocks/BSE/EXHICON/"
+},
+{
+"label": "Kotak Neo",
+"url": "https://www.kotakneo.com/stocks/exhicon-events-media-solutions-share-price/"
+},
+{
+"label": "Chittorgarh IPO",
+"url": "https://www.chittorgarh.com/ipo_faqs/exhicon-events-media-solutions-ipo/1406/"
+},
+{
+"label": "Angel One",
+"url": "https://www.angelone.in/stocks/exhicon-events-media-solutions-ltd"
+},
+{
+"label": "Bajaj Finserv Exhicon",
+"url": "https://www.bajajfinserv.in/investments/exhicon-share-price"
+},
+{
+"label": "INDmoney Exhicon",
+"url": "https://www.indmoney.com/stocks/exhicon-events-media-solutions-ltd-share-price"
+},
+{
+"label": "Quote 15 Dec morning",
+"url": "https://businesstoday.in/stocks/exhicon-events-media-solutions-ltd-share-price-388562"
+}
+],
+"scores": {
+"quality": 9.0,
+"growth": 8.0,
+"value": 8.5,
+"momentum": 5.1,
+"liquidity": 5,
+"holding": 3,
+"safety": 5.5,
+"total": 67.9
+},
+"call": "WATCH",
+"targetLong": 781.69,
+"expLongPct": 62.16,
+"bullLongPct": 113.51,
+"bearLongPct": -29.2,
+"fairPe": 21.75,
+"targetShort": 512.03,
+"expShortPct": 6.22,
+"stopLoss": 415.53,
+"stopPct": -13.8,
+"entryLow": 467.59,
+"entryHigh": 486.87,
+"rewardRisk": 0.45,
+"dataPct": 93,
+"confidence": "Medium",
+"rank": 22
 },
 {
 "sym": "EFFWA",
@@ -2216,7 +2353,7 @@
 ],
 "thesis": "Water-pollution-control EPC (effluent and water treatment plants) with steady growth: sales 145 Cr (FY24) to 253 Cr (FY26) and profit 14 Cr to 29 Cr. Tightening industrial effluent norms support demand.",
 "risk": "Long receivables and rising debt make it a working-capital-heavy contractor whose cash flow can swing negative.",
-"notes": "Price 287.90 / +2.18% is 5paisa INTRADAY at 10:41 IST on 10 Dec - official close not found; Screener last showed Rs280 (8 Dec close). P/E rescaled from Screener 19.3 at 280. Returns from 5paisa (10 Dec intraday). Volume conflicting on 5paisa (400 vs 30,800) - set null. Issue price is top of band 78-82. Not in tapetide 10 Dec delivery table. Midday 11 Dec: price 283.0 (10 Dec close; INDmoney https://www.indmoney.com/stocks/effwa-infra-and-research-ltd-share-price). Close 11 Dec: 5paisa 11 Dec 15:41. Volume 4,800 from Performance section (page also shows 11,200 = 10 Dec figure). A Rs 44.3 Cr JSW JFE ZLD order headline seen but date unverified - not reported. | Midday 14 Dec: price 283.55 (12:00 IST, ~15-min delayed quote; https://www.indmoney.com/stocks/effwa-infra-and-research-ltd-share-price); partial-day volume so far 1,600 shares — volume/traded value fields kept at last full session. | Close 14 Dec: 14 Dec: 5paisa 283.10 (-4.90, -1.70%) at 3:41 PM IST, volume 6,400 (performance section); delivery % not found.",
+"notes": "Price 287.90 / +2.18% is 5paisa INTRADAY at 10:41 IST on 10 Dec - official close not found; Screener last showed Rs280 (8 Dec close). P/E rescaled from Screener 19.3 at 280. Returns from 5paisa (10 Dec intraday). Volume conflicting on 5paisa (400 vs 30,800) - set null. Issue price is top of band 78-82. Not in tapetide 10 Dec delivery table. Midday 11 Dec: price 283.0 (10 Dec close; INDmoney https://www.indmoney.com/stocks/effwa-infra-and-research-ltd-share-price). Close 11 Dec: 5paisa 11 Dec 15:41. Volume 4,800 from Performance section (page also shows 11,200 = 10 Dec figure). A Rs 44.3 Cr JSW JFE ZLD order headline seen but date unverified - not reported. | Midday 14 Dec: price 283.55 (12:00 IST, ~15-min delayed quote; https://www.indmoney.com/stocks/effwa-infra-and-research-ltd-share-price); partial-day volume so far 1,600 shares — volume/traded value fields kept at last full session. | Close 14 Dec: 14 Dec: 5paisa 283.10 (-4.90, -1.70%) at 3:41 PM IST, volume 6,400 (performance section); delivery % not found. Morning 15 Dec: price 283.1 = 2026-12-14 close from https://www.5paisa.com/stocks/effwa-share-price.",
 "sources": [
 {
 "label": "Screener",
@@ -2260,119 +2397,6 @@
 "rewardRisk": 0.24,
 "dataPct": 93,
 "confidence": "Low",
-"rank": 22
-},
-{
-"sym": "543895",
-"name": "Exhicon Events Media Solutions Ltd",
-"exchange": "BSE SME",
-"sector": "Exhibitions & events services",
-"listed": "2023-04-17",
-"issuePrice": 64,
-"price": 480.0,
-"priceAsOf": "2026-12-11",
-"chg1dPct": -0.34,
-"ret1mPct": -2.08,
-"ret3mPct": 1.48,
-"ret6mPct": 4.75,
-"ret1yPct": -10.85,
-"high52": 595.0,
-"low52": 390.0,
-"mcapCr": 790,
-"pe": 19.7,
-"industryPe": null,
-"roe": 26.1,
-"roce": 29.6,
-"debtEquity": 0.11,
-"salesGrowthTtmPct": 18,
-"profitGrowthTtmPct": 17,
-"salesGrowth3yPct": 51,
-"profitGrowth3yPct": 65,
-"opmPct": 27,
-"cfoPositive": true,
-"promoterPct": 44.42,
-"promoterChgPts": -4.91,
-"fiiPct": 0.0,
-"diiPct": 1.0,
-"pledgePct": null,
-"shareholders": 2168,
-"shareholdersChgPct": -8.1,
-"volume": null,
-"avgVolume": null,
-"deliveryPct": null,
-"tradedValueCr": null,
-"surveillance": "",
-"flags": [
-"Promoter holding cut 4.91 pts in six months (49.33% Mar 2026 to 44.42% Sep 2026)",
-"Debtor days 259 (standalone, Screener)",
-"Standalone ROE only ~11% vs consolidated 26% - most profit sits in subsidiaries"
-],
-"thesis": "Exhibition and conference infrastructure/media provider growing with India's MICE and trade-show market; consolidated sales rose from 59 Cr (FY23) to 203 Cr (FY26) with 27% operating margins and little debt.",
-"risk": "Promoters are selling down and very long receivable cycles mean reported profit converts slowly to cash.",
-"notes": "BSE-only (ticker EXHICON). Price and change from Screener 10 Dec close; fundamentals consolidated (standalone P/E 52). Returns from Fyers page (undated, ~early Dec, price 484.70) - approximate. Screener 52w 579/390; Fyers/5paisa show high 595. Volume/delivery for 10 Dec not found. Zerodha shows 1Y -14.17%. Midday 11 Dec: price 482.0 (10 Dec close (old value kept; not refreshed); Kotak Neo (9 Dec close 482.55, 52w 595/390) https://www.kotakneo.com/stocks/exhicon-events-media-solutions-share-price/) — no 11 Dec quote, kept latest close. Close 11 Dec: Angel One intraday 10:30 only; no close found. Kotak Neo: 9 Dec close 482.55, vol 39,000, delivery 78.8%. (volume kept at last full session) | Close 14 Dec: No confirmed 14 Dec close. Bajaj Finserv quote 14 Dec 14:52: Rs 480 (0%, prev close 480), volume 13,500, value Rs 64.8 lakh. 52w high: Bajaj 595 vs INDmoney 578.95 (rolling window). No surveillance/news after 23 Nov H1 results.",
-"sources": [
-{
-"label": "Screener consolidated",
-"url": "https://www.screener.in/company/543895/consolidated/"
-},
-{
-"label": "Screener standalone",
-"url": "https://screener.in/company/543895"
-},
-{
-"label": "Fyers",
-"url": "https://fyers.in/stocks/exhicon-events-media-solutions-ltd"
-},
-{
-"label": "Zerodha",
-"url": "https://www.zerodha.com/markets/stocks/BSE/EXHICON/"
-},
-{
-"label": "Kotak Neo",
-"url": "https://www.kotakneo.com/stocks/exhicon-events-media-solutions-share-price/"
-},
-{
-"label": "Chittorgarh IPO",
-"url": "https://www.chittorgarh.com/ipo_faqs/exhicon-events-media-solutions-ipo/1406/"
-},
-{
-"label": "Angel One",
-"url": "https://www.angelone.in/stocks/exhicon-events-media-solutions-ltd"
-},
-{
-"label": "Bajaj Finserv Exhicon",
-"url": "https://www.bajajfinserv.in/investments/exhicon-share-price"
-},
-{
-"label": "INDmoney Exhicon",
-"url": "https://www.indmoney.com/stocks/exhicon-events-media-solutions-ltd-share-price"
-}
-],
-"scores": {
-"quality": 9.0,
-"growth": 8.0,
-"value": 8.5,
-"momentum": 5.1,
-"liquidity": 3,
-"holding": 3,
-"safety": 5.5,
-"total": 65.9
-},
-"call": "WATCH",
-"targetLong": 775.5,
-"expLongPct": 61.56,
-"bullLongPct": 112.73,
-"bearLongPct": -29.2,
-"fairPe": 21.67,
-"targetShort": 509.86,
-"expShortPct": 6.22,
-"stopLoss": 406.08,
-"stopPct": -15.4,
-"entryLow": 465.6,
-"entryHigh": 484.8,
-"rewardRisk": 0.4,
-"dataPct": 87,
-"confidence": "Low",
 "rank": 23
 },
 {
@@ -2382,15 +2406,15 @@
 "sector": "Industrial engineering / equipment",
 "listed": "2026-04-01",
 "issuePrice": 89,
-"price": 447.0,
-"priceAsOf": "2026-12-11",
-"chg1dPct": -1.38,
+"price": 424.85,
+"priceAsOf": "2026-12-14",
+"chg1dPct": -5.0,
 "ret1mPct": 56.5,
 "ret3mPct": null,
 "ret6mPct": null,
 "ret1yPct": null,
-"high52": 480,
-"low52": 76.5,
+"high52": 480.0,
+"low52": 76.54,
 "mcapCr": 935,
 "pe": 28.1,
 "industryPe": null,
@@ -2413,18 +2437,19 @@
 "volume": 27200,
 "avgVolume": null,
 "deliveryPct": null,
-"tradedValueCr": 1.216,
+"tradedValueCr": 1.73,
 "surveillance": "",
 "flags": [
 "Promoter holding fell 5.31 pts, 57.79% (Sep 2026) to 52.48% (Nov 2026)",
 "Related-party deals: buying promoter-linked Ranks and Hanutech for Rs 59.49 Cr (postal ballot, Nov 2026)",
 "Rs 169 Cr preferential issue (9.9 lakh shares + 50 lakh warrants) at Rs 283 vs market ~Rs 450",
 "FY26 operating cash flow only Rs 3 Cr vs net profit Rs 25 Cr; debtor days 169",
-"Price up ~56% in ~5 weeks (Rs 287.5 on 6 Nov to Rs 450)"
+"Price up ~56% in ~5 weeks (Rs 287.5 on 6 Nov to Rs 450)",
+"14 Dec 2026: hit 5% lower circuit on BSE at 424.85 (prev close 447.20); no company announcement cited (univest.in, Kotak Neo)"
 ],
 "thesis": "Sales rose from Rs 36 Cr (FY23) to Rs 169 Cr TTM while OPM climbed from 10% to 28%, and borrowings were cut from Rs 41 Cr to Rs 11 Cr. Folding the promoter group's precision-component and pumps/valves businesses into the listed company could widen its product range and customer base.",
 "risk": "Governance: promoter-linked acquisitions funded by a large preferential issue well below the market price, plus weak cash conversion, after a sharp run-up.",
-"notes": "Price Rs 450 is screener intraday 11 Dec 10:17 a.m., not the close. D/E computed: borrowings Rs 11 Cr / equity ~Rs 116 Cr (mcap 935 / P/B 8.06). ret1mPct computed from stockanalysis close Rs 287.50 (6 Nov 2026) to Rs 450 (11 Dec) - 35 days. Shareholders change is Sep -> Nov 2026. Multibagg says fully diluted promoter holding would be 51.70% after the preferential issue and warrants; MD stake 35.34%. Rajasthan Global Securities cut its stake to 11.93% (scanx headline). Volume, delivery %, traded value not found (tapetide blocked); stockanalysis 20-day avg volume 70,160 as of 6 Nov (~Rs 2 Cr/day then). No ASM/GSM mention found. | 14 Dec morning: no trade seen yet; Rs 449.0 is the 11 Dec close (rechecked). | Close 14 Dec: Screener (copy from 13 Dec) gives the 11 Dec close as 447, -1.38%, vs the stored 449. No 14 Dec close found. Latest announcements are the 25-28 Nov postal ballot and earnings call; nothing new since 10 Dec.",
+"notes": "Price Rs 450 is screener intraday 11 Dec 10:17 a.m., not the close. D/E computed: borrowings Rs 11 Cr / equity ~Rs 116 Cr (mcap 935 / P/B 8.06). ret1mPct computed from stockanalysis close Rs 287.50 (6 Nov 2026) to Rs 450 (11 Dec) - 35 days. Shareholders change is Sep -> Nov 2026. Multibagg says fully diluted promoter holding would be 51.70% after the preferential issue and warrants; MD stake 35.34%. Rajasthan Global Securities cut its stake to 11.93% (scanx headline). Volume, delivery %, traded value not found (tapetide blocked); stockanalysis 20-day avg volume 70,160 as of 6 Nov (~Rs 2 Cr/day then). No ASM/GSM mention found. | 14 Dec morning: no trade seen yet; Rs 449.0 is the 11 Dec close (rechecked). | Close 14 Dec: Screener (copy from 13 Dec) gives the 11 Dec close as 447, -1.38%, vs the stored 449. No 14 Dec close found. Latest announcements are the 25-28 Nov postal ballot and earnings call; nothing new since 10 Dec. Morning 15 Dec: price 424.85 = 2026-12-14 close from https://www.kotakneo.com/stocks/bse-tipco-engineering-india-share-price/.",
 "sources": [
 {
 "label": "Screener 544740",
@@ -2453,6 +2478,10 @@
 {
 "label": "INDmoney",
 "url": "https://www.indmoney.com/stocks/tipco-engineering-india-ltd-share-price"
+},
+{
+"label": "Quote 15 Dec morning",
+"url": "https://www.kotakneo.com/stocks/bse-tipco-engineering-india-share-price/"
 }
 ],
 "scores": {
@@ -2462,22 +2491,22 @@
 "momentum": 9.0,
 "liquidity": 7,
 "holding": 6,
-"safety": 2.5,
-"total": 84.0
+"safety": 1,
+"total": 82.5
 },
 "call": "AVOID",
-"targetLong": 508.17,
+"targetLong": 482.99,
 "expLongPct": 13.68,
 "bullLongPct": 49.69,
-"bearLongPct": -40.77,
+"bearLongPct": -46.56,
 "fairPe": 21.75,
-"targetShort": 522.1,
+"targetShort": 496.22,
 "expShortPct": 16.8,
-"stopLoss": 387.1,
-"stopPct": -13.4,
-"entryLow": 433.59,
-"entryHigh": 451.47,
-"rewardRisk": 1.25,
+"stopLoss": 365.37,
+"stopPct": -14.0,
+"entryLow": 412.1,
+"entryHigh": 429.1,
+"rewardRisk": 1.2,
 "dataPct": 87,
 "confidence": "Medium",
 "rank": 24
@@ -2530,7 +2559,7 @@
 ],
 "thesis": "Kids-focused garment maker with own plant in West Bengal; H1 FY27 sales +45% and profit +50% YoY at ~21% OPM. Trades near 11x earnings, so continued execution could re-rate it.",
 "risk": "Profits have scaled very fast while operating cash flow is negative - margins of 21% are unusually high for garments and need to show up in cash.",
-"notes": "52-week low 43.45 shown by both screener and tapetide conflicts with listing-day low of 114.80 (listed Aug 2026) - likely data artefact. FII % not shown separately (set null). Previous shareholding period not available. Returns not found. Delivery % not found. Pledge not shown. Midday 11 Dec: price 144.35 (11 Dec 12:32 IST (quote may be stale: shows 0.00% with day range 137.40-144.35); 5paisa https://www.5paisa.com/stocks/fascinate-share-price); partial-day volume so far 8,000 shares (~₹0.115 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: Dhan 11 Dec 14:51; prev close 144.35 (stored 144.35 was actually 10 Dec close). No close found. (volume kept at last full session) | 14 Dec morning quote: Rs 142.1 at 14 Dec intraday (Tickertape, time not shown); volume/traded value kept at 11 Dec full-day figures. | Close 14 Dec: 14 Dec: 5paisa 145.00 (+2.00, +1.40%) at 3:41 PM IST, volume 12,000; 11 Dec close was 143.00 on 17,600 shares (INDmoney/Dhan); delivery % not found.",
+"notes": "52-week low 43.45 shown by both screener and tapetide conflicts with listing-day low of 114.80 (listed Aug 2026) - likely data artefact. FII % not shown separately (set null). Previous shareholding period not available. Returns not found. Delivery % not found. Pledge not shown. Midday 11 Dec: price 144.35 (11 Dec 12:32 IST (quote may be stale: shows 0.00% with day range 137.40-144.35); 5paisa https://www.5paisa.com/stocks/fascinate-share-price); partial-day volume so far 8,000 shares (~₹0.115 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: Dhan 11 Dec 14:51; prev close 144.35 (stored 144.35 was actually 10 Dec close). No close found. (volume kept at last full session) | 14 Dec morning quote: Rs 142.1 at 14 Dec intraday (Tickertape, time not shown); volume/traded value kept at 11 Dec full-day figures. | Close 14 Dec: 14 Dec: 5paisa 145.00 (+2.00, +1.40%) at 3:41 PM IST, volume 12,000; 11 Dec close was 143.00 on 17,600 shares (INDmoney/Dhan); delivery % not found. Morning 15 Dec: price 145.0 = 2026-12-14 close from https://www.5paisa.com/stocks/fascinate-share-price.",
 "sources": [
 {
 "label": "Screener FASCINATE",
@@ -2636,7 +2665,7 @@
 ],
 "thesis": "Power distribution EPC contractor riding state discom upgrade spending; recent wins include Rs 466.8 Cr MGVCL, Rs 124 Cr DHBVN and a further Rs 463.6 Cr order, against TTM sales of Rs 621 Cr. Margins near 14-15% and ROCE above 50% at about 11x earnings.",
 "risk": "Profits are sitting in receivables from state discoms (246 debtor days), so growth needs ever more debt and the new rights issue; slow government payments would squeeze cash.",
-"notes": "Price and volume from Groww (10 Dec close matches Screener 681). Returns not found for 10 Dec; tapetide showed 1y -17.23% as of 13 Nov. Screener news line says promoter Nikesh Choksi stake 66.76% after a 10 Dec purchase (individual stake; total promoter group 70.79%). Delivery %, issue price, pledge not found. Midday 11 Dec: price 673.0 (11 Dec 12:39 IST; 5paisa https://www.5paisa.com/stocks/viviana-share-price); partial-day volume so far 8,809 shares (~₹0.593 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: INDmoney 11 Dec 15:29; volume 13.88K (rounded). No rights-issue price/record date news found beyond 21 Nov board approval. | 14 Dec morning quote: Rs 660.0 at 09:39 IST; volume/traded value kept at 11 Dec full-day figures. Promoter bought 14,911 shares (~Rs 1 Cr) on 10 Dec, stake 66.76%. | Close 14 Dec: 14 Dec: 5paisa 646.15 (-29.60, -4.38%) at 3:29 PM IST, volume 27,156 (about 2x the 13,880 traded 11 Dec; 11 Dec close 675.75 per INDmoney); no new announcement found; delivery % not found.",
+"notes": "Price and volume from Groww (10 Dec close matches Screener 681). Returns not found for 10 Dec; tapetide showed 1y -17.23% as of 13 Nov. Screener news line says promoter Nikesh Choksi stake 66.76% after a 10 Dec purchase (individual stake; total promoter group 70.79%). Delivery %, issue price, pledge not found. Midday 11 Dec: price 673.0 (11 Dec 12:39 IST; 5paisa https://www.5paisa.com/stocks/viviana-share-price); partial-day volume so far 8,809 shares (~₹0.593 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: INDmoney 11 Dec 15:29; volume 13.88K (rounded). No rights-issue price/record date news found beyond 21 Nov board approval. | 14 Dec morning quote: Rs 660.0 at 09:39 IST; volume/traded value kept at 11 Dec full-day figures. Promoter bought 14,911 shares (~Rs 1 Cr) on 10 Dec, stake 66.76%. | Close 14 Dec: 14 Dec: 5paisa 646.15 (-29.60, -4.38%) at 3:29 PM IST, volume 27,156 (about 2x the 13,880 traded 11 Dec; 11 Dec close 675.75 per INDmoney); no new announcement found; delivery % not found. Morning 15 Dec: price 646.15 = 2026-12-14 close from https://www.5paisa.com/stocks/viviana-share-price.",
 "sources": [
 {
 "label": "Screener",
@@ -2713,7 +2742,7 @@
 "ret6mPct": 16.77,
 "ret1yPct": 111.89,
 "high52": 533.8,
-"low52": 134,
+"low52": 134.0,
 "mcapCr": 751,
 "pe": 18.3,
 "industryPe": null,
@@ -2736,7 +2765,7 @@
 "volume": 56000,
 "avgVolume": null,
 "deliveryPct": null,
-"tradedValueCr": 1.802,
+"tradedValueCr": 1.8018,
 "surveillance": "",
 "flags": [
 "Institutions exiting: DII 6.79% to 1.91% and FII 0.82% to 0.04% between Mar and Sep 2026",
@@ -2746,7 +2775,7 @@
 ],
 "thesis": "Maker of electrical enclosures and equipment whose sales grew from Rs 28 Cr (FY24) to Rs 413 Cr TTM with ROCE near 34%. After a 38% fall from its high the valuation has come down to about 18x earnings.",
 "risk": "Growth is consuming cash and institutional holders have been selling; margins are slipping (18% to 13%), so momentum could keep unwinding.",
-"notes": "Price 329 and -4.90% from Screener (10 Dec close); Dhan shows 328 at 3:29 PM with volume 24,250. Returns from Dhan; its 1y figure equals its multi-year figures, so it may be since-listing. Listing date and issue price not found. Pledge and delivery % not found. Midday 11 Dec: price 319.95 (11 Dec 12:49 IST; 5paisa https://www.5paisa.com/stocks/indosmc-share-price); partial-day volume so far 47,250 shares (~₹1.512 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: 5paisa snapshot 11 Dec 12:49 IST (intraday, not close; volume partial-day). 11 Dec close not found. Prev close 328.65 (10 Dec, -5.09%). (volume kept at last full session) | 14 Dec morning: no trade seen yet; Rs 321.75 is the 11 Dec close (rechecked). | Close 14 Dec: No confirmed 14 Dec close. Bajaj Finserv quote 14 Dec 14:37: Rs 327 (+1.63% vs 321.75), volume 20,000. KotakNeo: 9 Dec close 345.60 (+7.5%) with 70.7% delivery. No surveillance/news seen.",
+"notes": "Price 329 and -4.90% from Screener (10 Dec close); Dhan shows 328 at 3:29 PM with volume 24,250. Returns from Dhan; its 1y figure equals its multi-year figures, so it may be since-listing. Listing date and issue price not found. Pledge and delivery % not found. Midday 11 Dec: price 319.95 (11 Dec 12:49 IST; 5paisa https://www.5paisa.com/stocks/indosmc-share-price); partial-day volume so far 47,250 shares (~₹1.512 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: 5paisa snapshot 11 Dec 12:49 IST (intraday, not close; volume partial-day). 11 Dec close not found. Prev close 328.65 (10 Dec, -5.09%). (volume kept at last full session) | 14 Dec morning: no trade seen yet; Rs 321.75 is the 11 Dec close (rechecked). | Close 14 Dec: No confirmed 14 Dec close. Bajaj Finserv quote 14 Dec 14:37: Rs 327 (+1.63% vs 321.75), volume 20,000. KotakNeo: 9 Dec close 345.60 (+7.5%) with 70.7% delivery. No surveillance/news seen. Morning 15 Dec: price 321.75 = 2026-12-11 close from https://www.indmoney.com/stocks/indo-smc-ltd-share-price.",
 "sources": [
 {
 "label": "Screener",
@@ -2815,9 +2844,9 @@
 "sector": "Gold & diamond jewellery (B2B)",
 "listed": "2024-08-07",
 "issuePrice": null,
-"price": 734.0,
-"priceAsOf": "2026-12-14",
-"chg1dPct": 1.8,
+"price": 725.0,
+"priceAsOf": "2026-12-15",
+"chg1dPct": 0.0,
 "ret1mPct": null,
 "ret3mPct": null,
 "ret6mPct": null,
@@ -2857,7 +2886,7 @@
 ],
 "thesis": "In-house manufacturer of gold, CZ and diamond jewellery selling B2B to retailers, growing sales 85% TTM with ROE above 35%. Gold price strength and lab-grown diamond demand support volume, and promoters raised their stake by 2.25 points.",
 "risk": "Working-capital-heavy model is burning cash (CFO -61 Cr) and funded by rising debt; a gold price correction or retailer payment delays could hit both earnings and liquidity.",
-"notes": "Price/volume/delivery from Tapetide 10 Dec. Mcap and P/E scaled from Screener (713 on 9 Dec: 1782 Cr, P/E 26.0). Debt/equity computed. Shareholding Mar 2026 -> Sep 2026. Bonus announced 23 Oct 2026 with record date notice 9 Dec 2026; check whether prices/52w high are bonus-adjusted. Industry P/E not shown (peer median 16.6). 1M/3M/6M returns, avg volume, issue price, pledge not found. Not in ASM/GSM list of 17 Nov 2026. Midday 11 Dec: price 725.0 (11 Dec 12:37 IST (15-min delayed); Dhan historical https://dhan.co/stocks/utssav-cz-gold-jewels-ltd-historical-price/); partial-day volume so far 58,800 shares (~₹4.28 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: Angel One 11 Dec 15:30. Delivery/1M not found (Tapetide blocked). | 14 Dec morning quote: Rs 734.0 at 09:33 IST; volume/traded value kept at 11 Dec full-day figures. | Close 14 Dec: No 14 Dec close found. All quote pages were stale copies (latest: Dhan, 9 Dec 11:08, 712.70, +4.99%). No new surveillance or news found.",
+"notes": "Price/volume/delivery from Tapetide 10 Dec. Mcap and P/E scaled from Screener (713 on 9 Dec: 1782 Cr, P/E 26.0). Debt/equity computed. Shareholding Mar 2026 -> Sep 2026. Bonus announced 23 Oct 2026 with record date notice 9 Dec 2026; check whether prices/52w high are bonus-adjusted. Industry P/E not shown (peer median 16.6). 1M/3M/6M returns, avg volume, issue price, pledge not found. Not in ASM/GSM list of 17 Nov 2026. Midday 11 Dec: price 725.0 (11 Dec 12:37 IST (15-min delayed); Dhan historical https://dhan.co/stocks/utssav-cz-gold-jewels-ltd-historical-price/); partial-day volume so far 58,800 shares (~₹4.28 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: Angel One 11 Dec 15:30. Delivery/1M not found (Tapetide blocked). | 14 Dec morning quote: Rs 734.0 at 09:33 IST; volume/traded value kept at 11 Dec full-day figures. | Close 14 Dec: No 14 Dec close found. All quote pages were stale copies (latest: Dhan, 9 Dec 11:08, 712.70, +4.99%). No new surveillance or news found. Morning 15 Dec: price 725.0 = 2026-12-15 09:40 IST (intraday; volume/traded value kept from last close) from https://dhan.co/stocks/utssav-cz-gold-jewels-ltd-share-price/.",
 "sources": [
 {
 "label": "Screener UTSSAV",
@@ -2882,6 +2911,10 @@
 {
 "label": "Screener (live, rounded)",
 "url": "https://screener.in/company/UTSSAV"
+},
+{
+"label": "Quote 15 Dec morning",
+"url": "https://dhan.co/stocks/utssav-cz-gold-jewels-ltd-share-price/"
 }
 ],
 "scores": {
@@ -2895,127 +2928,21 @@
 "total": 74.9
 },
 "call": "AVOID",
-"targetLong": 808.55,
+"targetLong": 798.63,
 "expLongPct": 10.16,
 "bullLongPct": 45.04,
 "bearLongPct": -40.77,
 "fairPe": 19.95,
-"targetShort": 808.87,
+"targetShort": 798.95,
 "expShortPct": 10.2,
-"stopLoss": 644.45,
+"stopLoss": 636.55,
 "stopPct": -12.2,
-"entryLow": 711.98,
-"entryHigh": 741.34,
+"entryLow": 703.25,
+"entryHigh": 732.25,
 "rewardRisk": 0.84,
 "dataPct": 87,
 "confidence": "Medium",
 "rank": 28
-},
-{
-"sym": "544330",
-"name": "Parmeshwar Metal Ltd",
-"exchange": "BSE SME",
-"sector": "Copper wire & rods (scrap recycling)",
-"listed": null,
-"issuePrice": null,
-"price": 199.0,
-"priceAsOf": "2026-12-11",
-"chg1dPct": -1.27,
-"ret1mPct": -23.67,
-"ret3mPct": -35.51,
-"ret6mPct": 0.5,
-"ret1yPct": 73.65,
-"high52": 344.4,
-"low52": 107.65,
-"mcapCr": 308,
-"pe": 6.57,
-"industryPe": null,
-"roe": 37.5,
-"roce": 43.4,
-"debtEquity": 0.16,
-"salesGrowthTtmPct": 60,
-"profitGrowthTtmPct": 198,
-"salesGrowth3yPct": 27,
-"profitGrowth3yPct": 54,
-"opmPct": 2.4,
-"cfoPositive": true,
-"promoterPct": 72.03,
-"promoterChgPts": 0.0,
-"fiiPct": 0.0,
-"diiPct": 0.0,
-"pledgePct": null,
-"shareholders": 690,
-"shareholdersChgPct": 44.65,
-"volume": 16000,
-"avgVolume": null,
-"deliveryPct": null,
-"tradedValueCr": 0.318,
-"surveillance": "",
-"flags": [
-"Price down 25.5% in 1 month and 35.5% in 3 months (Dhan, 10 Dec)",
-"FIIs (1.93%) and DIIs (4.07%) of Mar 2025 fully exited by Mar 2026",
-"Only 690 shareholders; tiny float",
-"TTM profit +198% on a thin 2.4% operating margin"
-],
-"thesis": "Recycles copper scrap into wire and rods, and volumes have scaled fast: TTM sales of Rs 2,553 Cr against Rs 1,382 Cr in FY25. At about 6.6x earnings with ROCE above 40% and positive operating cash flow, any steady margin would compound book value quickly.",
-"risk": "This is a 2% margin commodity processor, so a small swing in copper spreads can wipe out profit; the sharp 1-3 month price fall and institutional exit show sentiment has turned.",
-"notes": "Screener shows BSE SME code 544330 only; Dhan page header shows 'NSE: PARMESHWAR' (unverified). Volume, delivery %, listing date, issue price and pledge not found. Returns from Dhan (its 2-5y figures look like artefacts). Dhan P/E 9.50 vs Screener 6.57. Industry P/E not shown; Screener peer median P/E 10.4. groww page blocked (permission timeout). Midday 11 Dec: price 199.55 (11 Dec 12:35 IST (15-min delayed); Dhan historical https://dhan.co/stocks/parmeshwar-metal-ltd-historical-price/). Close 11 Dec: Kotak Neo 11 Dec 15:30 close 199 (low 195.05); volume 16,000 shown with ambiguous 'Rs' label; 1m return from Fyers (undated). INDmoney copy was stale (4 Dec). News: 9 Dec 2026: paid Rs 1.53 Cr cash for 15.3 lakh rights shares of 51% subsidiary Parmeshwar Copperx (incorporated Aug 2026, no turnover yet). | Close 14 Dec: No 14 Dec close found; INDmoney cache only went up to 4 Dec (199.60, -5%).",
-"sources": [
-{
-"label": "Screener",
-"url": "https://screener.in/company/544330"
-},
-{
-"label": "Dhan fundamentals",
-"url": "https://dhan.co/stocks/parmeshwar-metal-ltd-fundamental-analysis/"
-},
-{
-"label": "INDmoney (4 Dec)",
-"url": "https://indmoney.com/stocks/parmeshwar-metal-ltd-share-price"
-},
-{
-"label": "ASM/GSM list (17 Nov)",
-"url": "https://www.wrightresearch.in/stocks/asm-gsm-list/"
-},
-{
-"label": "Kotak Neo",
-"url": "https://www.kotakneo.com/stocks/parmeshwar-metal-share-price/"
-},
-{
-"label": "Fyers",
-"url": "https://fyers.in/stocks/parmeshwar-metal-ltd"
-},
-{
-"label": "Multibagg (Copperx)",
-"url": "https://www.multibagg.ai/market-pulse/articles/parmeshwar-metal-copperx-rights-issue-announcement-cmxg8ahjy00072sp67uqmgh5k"
-}
-],
-"scores": {
-"quality": 10,
-"growth": 9.4,
-"value": 10,
-"momentum": 3.2,
-"liquidity": 3,
-"holding": 8.5,
-"safety": 4.0,
-"total": 74.1
-},
-"call": "AVOID",
-"targetLong": 328.82,
-"expLongPct": 65.23,
-"bullLongPct": 117.56,
-"bearLongPct": -34.99,
-"fairPe": 7.39,
-"targetShort": 205.85,
-"expShortPct": 3.44,
-"stopLoss": 167.16,
-"stopPct": -16.0,
-"entryLow": 193.03,
-"entryHigh": 200.99,
-"rewardRisk": 0.21,
-"dataPct": 93,
-"confidence": "Low",
-"rank": 29
 },
 {
 "sym": "VIVIDEL",
@@ -3024,9 +2951,9 @@
 "sector": "Electrical panels & automation",
 "listed": "2026-04-07",
 "issuePrice": 555,
-"price": 835.0,
+"price": 839.1,
 "priceAsOf": "2026-12-14",
-"chg1dPct": 0.36,
+"chg1dPct": 0.85,
 "ret1mPct": -21.94,
 "ret3mPct": -55.93,
 "ret6mPct": -20.77,
@@ -3052,10 +2979,10 @@
 "pledgePct": null,
 "shareholders": 1446,
 "shareholdersChgPct": 113.59,
-"volume": 46860,
+"volume": 27960,
 "avgVolume": 37851,
 "deliveryPct": null,
-"tradedValueCr": 3.9,
+"tradedValueCr": 2.35,
 "surveillance": "",
 "flags": [
 "Price down ~58% from 52-week high of Rs 1,990; 3-month return -55.9%",
@@ -3067,7 +2994,7 @@
 ],
 "thesis": "Makes low- and medium-voltage electrical panels and automation systems, a business tied to industrial capex, data centres and power distribution. Sales grew 50% a year over 3 years with a 23% operating margin, ROCE near 59% and low debt.",
 "risk": "Very high receivables (213 debtor days) and a possibly negative recent operating cash flow mean reported profits may not be turning into cash; the steep price slide and institutional exit add sentiment risk.",
-"notes": "Price, 1-day change, volume and returns from 5paisa (11 Dec 2026, 3:41 PM); 5paisa's 1Y figure (+49.91%) equals the return since the Rs 555 issue price, so ret1yPct left null (listed under a year ago). Volume conflict on 5paisa (46,860 vs 21,420); used 46,860. Market cap Rs 802 Cr is Screener's at Rs 902 (10 Dec); at Rs 832 it is roughly Rs 740 Cr. P/E 22.8 also at Rs 902. Avg volume is StockAnalysis 20-day as of 8 Dec. Industry P/E not shown (peer median 22.8). Delivery %, pledge not found. Tapetide not fetched. No ASM/GSM mention found. | 14 Dec morning quote: Rs 835.05 at 09:39 IST, 9,960 shares so far; volume/traded value kept at 11 Dec full-day figures. | Midday 14 Dec: price 835.0 (time not shown, ~15-min delayed quote; https://tapetide.com/stocks/VIVIDEL) — volume/traded value fields kept at last full session. | Close 14 Dec: No 14 Dec price found (INDmoney/BusinessToday/KotakNeo copies stale, Nov-7 Dec; 5paisa page blocked). KotakNeo 7 Dec: 81.1% delivery. No new news since 10 Dec found (latest order news is Aug 2026).",
+"notes": "Price, 1-day change, volume and returns from 5paisa (11 Dec 2026, 3:41 PM); 5paisa's 1Y figure (+49.91%) equals the return since the Rs 555 issue price, so ret1yPct left null (listed under a year ago). Volume conflict on 5paisa (46,860 vs 21,420); used 46,860. Market cap Rs 802 Cr is Screener's at Rs 902 (10 Dec); at Rs 832 it is roughly Rs 740 Cr. P/E 22.8 also at Rs 902. Avg volume is StockAnalysis 20-day as of 8 Dec. Industry P/E not shown (peer median 22.8). Delivery %, pledge not found. Tapetide not fetched. No ASM/GSM mention found. | 14 Dec morning quote: Rs 835.05 at 09:39 IST, 9,960 shares so far; volume/traded value kept at 11 Dec full-day figures. | Midday 14 Dec: price 835.0 (time not shown, ~15-min delayed quote; https://tapetide.com/stocks/VIVIDEL) — volume/traded value fields kept at last full session. | Close 14 Dec: No 14 Dec price found (INDmoney/BusinessToday/KotakNeo copies stale, Nov-7 Dec; 5paisa page blocked). KotakNeo 7 Dec: 81.1% delivery. No new news since 10 Dec found (latest order news is Aug 2026). Morning 15 Dec: price 839.1 = 2026-12-14 close from https://www.indmoney.com/stocks/vivid-electromech-ltd-share-price.",
 "sources": [
 {
 "label": "Screener",
@@ -3104,6 +3031,10 @@
 {
 "label": "Kotak Neo Vivid Electromech",
 "url": "https://www.kotakneo.com/stocks/vivid-electromech-share-price/"
+},
+{
+"label": "Quote 15 Dec morning",
+"url": "https://www.indmoney.com/stocks/vivid-electromech-ltd-share-price"
 }
 ],
 "scores": {
@@ -3117,127 +3048,133 @@
 "total": 74.0
 },
 "call": "AVOID",
-"targetLong": 1169.93,
+"targetLong": 1175.67,
 "expLongPct": 40.11,
 "bullLongPct": 84.48,
 "bearLongPct": -46.56,
 "fairPe": 21.75,
-"targetShort": 851.7,
+"targetShort": 855.88,
 "expShortPct": 2.0,
-"stopLoss": 728.12,
+"stopLoss": 731.7,
 "stopPct": -12.8,
-"entryLow": 809.95,
-"entryHigh": 843.35,
+"entryLow": 813.93,
+"entryHigh": 847.49,
 "rewardRisk": 0.16,
 "dataPct": 93,
 "confidence": "Medium",
-"rank": 30
+"rank": 29
 },
 {
-"sym": "544895",
-"name": "Kwick Forensic Solutions Ltd",
+"sym": "544330",
+"name": "Parmeshwar Metal Ltd",
 "exchange": "BSE SME",
-"sector": "Forensic & law-enforcement solutions",
-"listed": "2026-09-03",
-"issuePrice": 90,
-"price": 110.45,
-"priceAsOf": "2026-12-11",
-"chg1dPct": -3.11,
-"ret1mPct": -41.03,
-"ret3mPct": null,
-"ret6mPct": null,
-"ret1yPct": null,
-"high52": 244,
-"low52": 103,
-"mcapCr": 244,
-"pe": 16.4,
+"sector": "Copper wire & rods (scrap recycling)",
+"listed": null,
+"issuePrice": null,
+"price": 189.05,
+"priceAsOf": "2026-12-14",
+"chg1dPct": -5.0,
+"ret1mPct": -23.67,
+"ret3mPct": -35.51,
+"ret6mPct": 0.5,
+"ret1yPct": 73.65,
+"high52": 344.4,
+"low52": 107.65,
+"mcapCr": 308,
+"pe": 6.57,
 "industryPe": null,
-"roe": 39.1,
-"roce": 51.4,
-"debtEquity": 0.0,
-"salesGrowthTtmPct": 63,
-"profitGrowthTtmPct": 58,
-"salesGrowth3yPct": 73,
-"profitGrowth3yPct": 96,
-"opmPct": 18,
+"roe": 37.5,
+"roce": 43.4,
+"debtEquity": 0.16,
+"salesGrowthTtmPct": 60,
+"profitGrowthTtmPct": 198,
+"salesGrowth3yPct": 27,
+"profitGrowth3yPct": 54,
+"opmPct": 2.4,
 "cfoPositive": true,
-"promoterPct": 64.65,
-"promoterChgPts": null,
-"fiiPct": 0.52,
-"diiPct": 9.33,
+"promoterPct": 72.03,
+"promoterChgPts": 0.0,
+"fiiPct": 0.0,
+"diiPct": 0.0,
 "pledgePct": null,
-"shareholders": 1098,
-"shareholdersChgPct": null,
-"volume": 56000,
+"shareholders": 690,
+"shareholdersChgPct": 44.65,
+"volume": 35000,
 "avgVolume": null,
 "deliveryPct": null,
-"tradedValueCr": 0.619,
-"surveillance": "Long Term ASM Stage I",
+"tradedValueCr": 0.66,
+"surveillance": "",
 "flags": [
-"In BSE Long Term ASM Stage I since 23 Nov 2026",
-"Price down ~53% from 52-week high of 244 after upper-circuit listing run (listed at 66.67% premium)",
-"H1 FY27 sales Rs 44 Cr vs Rs 65 Cr in H2 FY26 (-32% sequential)",
-"Down 3.5% intraday 11 Dec; day low 108.50 near lower circuit 108.30"
+"Price down 25.5% in 1 month and 35.5% in 3 months (Dhan, 10 Dec)",
+"FIIs (1.93%) and DIIs (4.07%) of Mar 2025 fully exited by Mar 2026",
+"Only 690 shareholders; tiny float",
+"TTM profit +198% on a thin 2.4% operating margin",
+"Closed at 5% lower circuit (189.05) on 14 Dec 2026, prev close 199.00 (INDmoney)",
+"Also hit 5% lower circuit on 4 Dec 2026 at 199.6 with no announced reason (Univest)"
 ],
-"thesis": "Supplies forensic kits, crime-scene vehicles and digital/DNA forensic tools to police and forensic labs; debt-free with positive operating cash flow. India's new criminal laws mandate forensic evidence collection, which should lift state spending on such equipment.",
-"risk": "Revenue depends on lumpy government orders (H1 sales fell sharply versus the prior half), and the stock is under ASM after a speculative post-listing spike.",
-"notes": "Ticker KWICK. Screener price 114 (+4.83%) labelled 10 Dec close. Tapetide (3 Dec): 115.65, low 103.80. Previous shareholding period not available. Returns, volume, delivery for 10 Dec not found. FY26 borrowing not reported in IPO page; screener shows 0. Pledge not shown. Midday 11 Dec: price 110.0 (11 Dec 12:44 IST (15-min delayed); INDmoney https://www.indmoney.com/stocks/kwick-forensic-solutions-ltd-share-price); partial-day volume so far 36,800 shares (~₹0.405 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: 5paisa 11 Dec 15:51 IST; day range 108.50-114.55; volume 56,000 conflicts with 1,56,800 elsewhere on page. LT-ASM kept from stored value (Trendlyne copy only to 16 Nov). | Close 14 Dec: No 14 Dec price found. The Screener price field was blank. New announcements: 27 Nov AP CID order for Rs 4.99 Cr and 3 Dec Mumbai DGP orders for Rs 3.46 Cr (positive, not flags). ASM status not re-checked.",
+"thesis": "Recycles copper scrap into wire and rods, and volumes have scaled fast: TTM sales of Rs 2,553 Cr against Rs 1,382 Cr in FY25. At about 6.6x earnings with ROCE above 40% and positive operating cash flow, any steady margin would compound book value quickly.",
+"risk": "This is a 2% margin commodity processor, so a small swing in copper spreads can wipe out profit; the sharp 1-3 month price fall and institutional exit show sentiment has turned.",
+"notes": "Screener shows BSE SME code 544330 only; Dhan page header shows 'NSE: PARMESHWAR' (unverified). Volume, delivery %, listing date, issue price and pledge not found. Returns from Dhan (its 2-5y figures look like artefacts). Dhan P/E 9.50 vs Screener 6.57. Industry P/E not shown; Screener peer median P/E 10.4. groww page blocked (permission timeout). Midday 11 Dec: price 199.55 (11 Dec 12:35 IST (15-min delayed); Dhan historical https://dhan.co/stocks/parmeshwar-metal-ltd-historical-price/). Close 11 Dec: Kotak Neo 11 Dec 15:30 close 199 (low 195.05); volume 16,000 shown with ambiguous 'Rs' label; 1m return from Fyers (undated). INDmoney copy was stale (4 Dec). News: 9 Dec 2026: paid Rs 1.53 Cr cash for 15.3 lakh rights shares of 51% subsidiary Parmeshwar Copperx (incorporated Aug 2026, no turnover yet). | Close 14 Dec: No 14 Dec close found; INDmoney cache only went up to 4 Dec (199.60, -5%). Morning 15 Dec: price 189.05 = 2026-12-14 close from https://www.indmoney.com/stocks/parmeshwar-metal-ltd-share-price.",
 "sources": [
 {
-"label": "Screener 544895",
-"url": "https://www.screener.in/company/544895/"
+"label": "Screener",
+"url": "https://screener.in/company/544330"
 },
 {
-"label": "Tapetide KWICK",
-"url": "https://tapetide.com/stocks/KWICK.md"
+"label": "Dhan fundamentals",
+"url": "https://dhan.co/stocks/parmeshwar-metal-ltd-fundamental-analysis/"
 },
 {
-"label": "Chittorgarh IPO",
-"url": "https://www.chittorgarh.com/ipo/kwick-forensic-solutions-ipo/2757/"
+"label": "INDmoney (4 Dec)",
+"url": "https://indmoney.com/stocks/parmeshwar-metal-ltd-share-price"
 },
 {
-"label": "Business Today listing",
-"url": "https://www.businesstoday.in/markets/stocks/story/kwick-forensic-solutions-shares-hit-upper-circuit-after-listing-stock-gains-75-over-ipo-price-553164-2026-09-03"
+"label": "ASM/GSM list (17 Nov)",
+"url": "https://www.wrightresearch.in/stocks/asm-gsm-list/"
 },
 {
-"label": "Trendlyne ASM dashboard",
-"url": "https://trendlyne.com/equity/asm-dashboard/active-stocks/"
+"label": "Kotak Neo",
+"url": "https://www.kotakneo.com/stocks/parmeshwar-metal-share-price/"
 },
 {
-"label": "5paisa",
-"url": "https://www.5paisa.com/stocks/kwick-share-price"
+"label": "Fyers",
+"url": "https://fyers.in/stocks/parmeshwar-metal-ltd"
 },
 {
-"label": "INDmoney",
-"url": "https://www.indmoney.com/stocks/kwick-forensic-solutions-ltd-share-price"
+"label": "Multibagg (Copperx)",
+"url": "https://www.multibagg.ai/market-pulse/articles/parmeshwar-metal-copperx-rights-issue-announcement-cmxg8ahjy00072sp67uqmgh5k"
+},
+{
+"label": "Quote 15 Dec morning",
+"url": "https://www.indmoney.com/stocks/parmeshwar-metal-ltd-share-price"
 }
 ],
 "scores": {
 "quality": 10,
-"growth": 10,
+"growth": 9.4,
 "value": 10,
-"momentum": 2.2,
+"momentum": 3.2,
 "liquidity": 5,
-"holding": 9.5,
+"holding": 8.5,
 "safety": 1,
-"total": 73.8
+"total": 73.1
 },
 "call": "AVOID",
-"targetLong": 190.61,
+"targetLong": 326.26,
 "expLongPct": 72.58,
 "bullLongPct": 127.23,
 "bearLongPct": -46.56,
-"fairPe": 19.27,
-"targetShort": 112.66,
-"expShortPct": 2.0,
-"stopLoss": 93.22,
+"fairPe": 7.72,
+"targetShort": 195.55,
+"expShortPct": 3.44,
+"stopLoss": 159.56,
 "stopPct": -15.6,
-"entryLow": 107.14,
-"entryHigh": 111.55,
-"rewardRisk": 0.13,
-"dataPct": 87,
+"entryLow": 183.38,
+"entryHigh": 190.94,
+"rewardRisk": 0.22,
+"dataPct": 93,
 "confidence": "Medium",
-"rank": 31
+"rank": 30
 },
 {
 "sym": "544924",
@@ -3246,9 +3183,9 @@
 "sector": "Transformers",
 "listed": "2026-09-18",
 "issuePrice": 273,
-"price": 169.0,
-"priceAsOf": "2026-12-14",
-"chg1dPct": -0.21,
+"price": 173.0,
+"priceAsOf": "2026-12-15",
+"chg1dPct": 1.97,
 "ret1mPct": -33.03,
 "ret3mPct": null,
 "ret6mPct": null,
@@ -3287,7 +3224,7 @@
 ],
 "thesis": "A Delhi-area transformer maker with a second plant and backward integration into tanks through a group company, selling into the power-grid build-out. FY26 numbers show ROCE of about 55%, positive operating cash flow and low debt, and the stock trades at under 13x earnings.",
 "risk": "Margins and quarterly profits fell sharply right after the IPO, so FY26 may have been a peak year; thin trading makes the price volatile.",
-"notes": "Price and 1-day change from Dhan (11 Dec 2026, 3:28 PM, BSE). Volume 25,600 and 1M return are from 5paisa for 10 Dec (5paisa also shows a conflicting 68,400); traded value computed 25,600 x 165.05. Listed under 3 months ago, so 3M/6M/1Y left null (about -38% vs issue price). Only Sep 2026 shareholding exists, so promoter and shareholder changes are null. Groww lists insider trades on 13 Nov 2026, details not found. Market cap and P/E from Screener at Rs 165. Industry P/E not shown (peer median 25.3). Delivery %, pledge not found. No ASM/GSM mention found. | 14 Dec morning quote: Rs 169.95 at 09:47 IST, 4,400 shares so far; volume/traded value kept at 11 Dec full-day figures. | Midday 14 Dec: price 169.0 (12:26 IST, ~15-min delayed quote; https://tapetide.com/stocks/544924.md); partial-day volume so far 9,200 shares — volume/traded value fields kept at last full session. | Close 14 Dec: No 14 Dec close. 5paisa 14 Dec 9:47 IST Rs 169.95 (+0.35%, prev close 169.35); INDmoney 11 Dec close Rs 168 (+1.73%, vol 1.17 lakh). Groww (8 Dec copy) shows 52w low 164 vs 150 elsewhere; also insider buy 109,600 sh at ~196.9 on 13 Nov and capex Rs 72.6 Cr/order book ~Rs 427 Cr.",
+"notes": "Price and 1-day change from Dhan (11 Dec 2026, 3:28 PM, BSE). Volume 25,600 and 1M return are from 5paisa for 10 Dec (5paisa also shows a conflicting 68,400); traded value computed 25,600 x 165.05. Listed under 3 months ago, so 3M/6M/1Y left null (about -38% vs issue price). Only Sep 2026 shareholding exists, so promoter and shareholder changes are null. Groww lists insider trades on 13 Nov 2026, details not found. Market cap and P/E from Screener at Rs 165. Industry P/E not shown (peer median 25.3). Delivery %, pledge not found. No ASM/GSM mention found. | 14 Dec morning quote: Rs 169.95 at 09:47 IST, 4,400 shares so far; volume/traded value kept at 11 Dec full-day figures. | Midday 14 Dec: price 169.0 (12:26 IST, ~15-min delayed quote; https://tapetide.com/stocks/544924.md); partial-day volume so far 9,200 shares — volume/traded value fields kept at last full session. | Close 14 Dec: No 14 Dec close. 5paisa 14 Dec 9:47 IST Rs 169.95 (+0.35%, prev close 169.35); INDmoney 11 Dec close Rs 168 (+1.73%, vol 1.17 lakh). Groww (8 Dec copy) shows 52w low 164 vs 150 elsewhere; also insider buy 109,600 sh at ~196.9 on 13 Nov and capex Rs 72.6 Cr/order book ~Rs 427 Cr. Morning 15 Dec: price 173.0 = 2026-12-15 09:40 IST (intraday; volume/traded value kept from last close) from https://dhan.co/stocks/raksan-transformers-ltd-share-price/.",
 "sources": [
 {
 "label": "Screener",
@@ -3316,6 +3253,10 @@
 {
 "label": "Midday quote 14 Dec",
 "url": "https://tapetide.com/stocks/544924.md"
+},
+{
+"label": "Quote 15 Dec morning",
+"url": "https://dhan.co/stocks/raksan-transformers-ltd-share-price/"
 }
 ],
 "scores": {
@@ -3329,17 +3270,123 @@
 "total": 72.0
 },
 "call": "AVOID",
-"targetLong": 279.25,
+"targetLong": 285.86,
 "expLongPct": 65.23,
 "bullLongPct": 117.56,
 "bearLongPct": -34.99,
 "fairPe": 14.29,
-"targetShort": 172.38,
+"targetShort": 176.46,
 "expShortPct": 2.0,
-"stopLoss": 141.96,
+"stopLoss": 145.32,
 "stopPct": -16.0,
-"entryLow": 163.93,
-"entryHigh": 170.69,
+"entryLow": 167.81,
+"entryHigh": 174.73,
+"rewardRisk": 0.13,
+"dataPct": 87,
+"confidence": "Low",
+"rank": 31
+},
+{
+"sym": "544895",
+"name": "Kwick Forensic Solutions Ltd",
+"exchange": "BSE SME",
+"sector": "Forensic & law-enforcement solutions",
+"listed": "2026-09-03",
+"issuePrice": 90,
+"price": 107.0,
+"priceAsOf": "2026-12-14",
+"chg1dPct": -3.12,
+"ret1mPct": -41.03,
+"ret3mPct": null,
+"ret6mPct": null,
+"ret1yPct": null,
+"high52": 244.0,
+"low52": 103.0,
+"mcapCr": 244,
+"pe": 16.4,
+"industryPe": null,
+"roe": 39.1,
+"roce": 51.4,
+"debtEquity": 0.0,
+"salesGrowthTtmPct": 63,
+"profitGrowthTtmPct": 58,
+"salesGrowth3yPct": 73,
+"profitGrowth3yPct": 96,
+"opmPct": 18,
+"cfoPositive": true,
+"promoterPct": 64.65,
+"promoterChgPts": null,
+"fiiPct": 0.52,
+"diiPct": 9.33,
+"pledgePct": null,
+"shareholders": 1098,
+"shareholdersChgPct": null,
+"volume": 43200,
+"avgVolume": null,
+"deliveryPct": null,
+"tradedValueCr": 0.4622,
+"surveillance": "Long Term ASM Stage I",
+"flags": [
+"In BSE Long Term ASM Stage I since 23 Nov 2026",
+"Price down ~53% from 52-week high of 244 after upper-circuit listing run (listed at 66.67% premium)",
+"H1 FY27 sales Rs 44 Cr vs Rs 65 Cr in H2 FY26 (-32% sequential)",
+"Down 3.5% intraday 11 Dec; day low 108.50 near lower circuit 108.30"
+],
+"thesis": "Supplies forensic kits, crime-scene vehicles and digital/DNA forensic tools to police and forensic labs; debt-free with positive operating cash flow. India's new criminal laws mandate forensic evidence collection, which should lift state spending on such equipment.",
+"risk": "Revenue depends on lumpy government orders (H1 sales fell sharply versus the prior half), and the stock is under ASM after a speculative post-listing spike.",
+"notes": "Ticker KWICK. Screener price 114 (+4.83%) labelled 10 Dec close. Tapetide (3 Dec): 115.65, low 103.80. Previous shareholding period not available. Returns, volume, delivery for 10 Dec not found. FY26 borrowing not reported in IPO page; screener shows 0. Pledge not shown. Midday 11 Dec: price 110.0 (11 Dec 12:44 IST (15-min delayed); INDmoney https://www.indmoney.com/stocks/kwick-forensic-solutions-ltd-share-price); partial-day volume so far 36,800 shares (~₹0.405 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: 5paisa 11 Dec 15:51 IST; day range 108.50-114.55; volume 56,000 conflicts with 1,56,800 elsewhere on page. LT-ASM kept from stored value (Trendlyne copy only to 16 Nov). | Close 14 Dec: No 14 Dec price found. The Screener price field was blank. New announcements: 27 Nov AP CID order for Rs 4.99 Cr and 3 Dec Mumbai DGP orders for Rs 3.46 Cr (positive, not flags). ASM status not re-checked. Morning 15 Dec: price 107.0 = 2026-12-14 close from https://www.indmoney.com/stocks/kwick-forensic-solutions-ltd-share-price.",
+"sources": [
+{
+"label": "Screener 544895",
+"url": "https://www.screener.in/company/544895/"
+},
+{
+"label": "Tapetide KWICK",
+"url": "https://tapetide.com/stocks/KWICK.md"
+},
+{
+"label": "Chittorgarh IPO",
+"url": "https://www.chittorgarh.com/ipo/kwick-forensic-solutions-ipo/2757/"
+},
+{
+"label": "Business Today listing",
+"url": "https://www.businesstoday.in/markets/stocks/story/kwick-forensic-solutions-shares-hit-upper-circuit-after-listing-stock-gains-75-over-ipo-price-553164-2026-09-03"
+},
+{
+"label": "Trendlyne ASM dashboard",
+"url": "https://trendlyne.com/equity/asm-dashboard/active-stocks/"
+},
+{
+"label": "5paisa",
+"url": "https://www.5paisa.com/stocks/kwick-share-price"
+},
+{
+"label": "INDmoney",
+"url": "https://www.indmoney.com/stocks/kwick-forensic-solutions-ltd-share-price"
+}
+],
+"scores": {
+"quality": 10,
+"growth": 10,
+"value": 10,
+"momentum": 2.2,
+"liquidity": 3,
+"holding": 9.5,
+"safety": 1,
+"total": 71.8
+},
+"call": "AVOID",
+"targetLong": 176.8,
+"expLongPct": 65.23,
+"bullLongPct": 117.56,
+"bearLongPct": -46.56,
+"fairPe": 18.45,
+"targetShort": 109.14,
+"expShortPct": 2.0,
+"stopLoss": 89.88,
+"stopPct": -16.0,
+"entryLow": 103.79,
+"entryHigh": 108.07,
 "rewardRisk": 0.13,
 "dataPct": 87,
 "confidence": "Low",
@@ -3395,7 +3442,7 @@
 ],
 "thesis": "Makes dehydrated vegetables (mainly carrots) for food manufacturers and importers, sourcing directly from farmers, with 40% 3-year sales CAGR and ~25% ROCE. Debt has been cut from 22.5 Cr to 15.1 Cr, and export/institutional demand for dehydrated ingredients is growing.",
 "risk": "Profits are not converting to cash (CFO ~0, receivables at 229 days), and margins are falling; the stock is down 42% in a year.",
-"notes": "Price/volume/delivery from Tapetide 10 Dec. Sources disagree on P/E: Screener 21.2 vs Tapetide 85.3 (Tapetide may use weaker recent half-year earnings). Screener shows shareholding only for Sep 2025 (218 holders) with no previous period, so promoterChgPts and shareholder change are null; DII not shown. Pledge 0 based on promoter 'no encumbrance' declaration for FY2026 (Jun 2026). Reg 32 deviation/variation statement filed 30 May 2026 (content not seen). Debt/equity computed. 1M/3M/6M returns, avg volume, issue price not found. Not in ASM/GSM list of 17 Nov 2026. Midday 11 Dec: price 173.0 (11 Dec 09:20 IST (early print, 15-min delayed); Dhan historical https://dhan.co/stocks/sawaliya-food-products-ltd-historical-price/); partial-day volume so far 205,200 shares (~₹3.5 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: INDmoney + 5paisa agree: 168.20, vol 35,400 (stored 2,05,200 appears to be another day). 1m return: INDmoney -4.51 vs 5paisa -7.07. News: 9-10 Dec 2026: 12th AGM notice for 31 Dec 2026 (routine). | Midday 14 Dec: price 160.0 (12:58 IST, ~15-min delayed quote; https://upstox.com/stocks/sawaliya-food-products-l-share-price/INE10VS01016); partial-day volume so far 46,800 shares — volume/traded value fields kept at last full session. | Close 14 Dec: 14 Dec: 5paisa/Dhan 171.20 (+3.00, +1.78%; prev close 168.20) at 3:28-3:41 PM IST, volume 2,21,400 (both sources agree); delivery % not found.",
+"notes": "Price/volume/delivery from Tapetide 10 Dec. Sources disagree on P/E: Screener 21.2 vs Tapetide 85.3 (Tapetide may use weaker recent half-year earnings). Screener shows shareholding only for Sep 2025 (218 holders) with no previous period, so promoterChgPts and shareholder change are null; DII not shown. Pledge 0 based on promoter 'no encumbrance' declaration for FY2026 (Jun 2026). Reg 32 deviation/variation statement filed 30 May 2026 (content not seen). Debt/equity computed. 1M/3M/6M returns, avg volume, issue price not found. Not in ASM/GSM list of 17 Nov 2026. Midday 11 Dec: price 173.0 (11 Dec 09:20 IST (early print, 15-min delayed); Dhan historical https://dhan.co/stocks/sawaliya-food-products-ltd-historical-price/); partial-day volume so far 205,200 shares (~₹3.5 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: INDmoney + 5paisa agree: 168.20, vol 35,400 (stored 2,05,200 appears to be another day). 1m return: INDmoney -4.51 vs 5paisa -7.07. News: 9-10 Dec 2026: 12th AGM notice for 31 Dec 2026 (routine). | Midday 14 Dec: price 160.0 (12:58 IST, ~15-min delayed quote; https://upstox.com/stocks/sawaliya-food-products-l-share-price/INE10VS01016); partial-day volume so far 46,800 shares — volume/traded value fields kept at last full session. | Close 14 Dec: 14 Dec: 5paisa/Dhan 171.20 (+3.00, +1.78%; prev close 168.20) at 3:28-3:41 PM IST, volume 2,21,400 (both sources agree); delivery % not found. Morning 15 Dec: price 171.2 = 2026-12-14 close from https://dhan.co/stocks/sawaliya-food-products-ltd-share-price/.",
 "sources": [
 {
 "label": "Screener SAWALIYA",
@@ -3464,14 +3511,14 @@
 "sector": "IT services & robotics",
 "listed": "2023-09-27",
 "issuePrice": null,
-"price": 1980.0,
-"priceAsOf": "2026-12-14",
+"price": 1910.05,
+"priceAsOf": "2026-12-15",
 "chg1dPct": -2.28,
 "ret1mPct": 32.51,
 "ret3mPct": null,
 "ret6mPct": null,
 "ret1yPct": null,
-"high52": 2070.0,
+"high52": 2038.05,
 "low52": 667.3,
 "mcapCr": 2831,
 "pe": 98.9,
@@ -3506,7 +3553,7 @@
 ],
 "thesis": "Software, app development and AI automation services plus robot manufacturing, with sales up 79% TTM and 34% OPM. Exposure to automation and robotics themes and 250+ projects across 30+ countries give room to scale.",
 "risk": "Stock near its 52-week high at ~99x earnings while promoters keep selling and receivables stay high, so earnings quality and supply from promoters are key risks.",
-"notes": "Price/volume/delivery from Tapetide top-deliveries 10 Dec; 1d change and 52w high 1960 from Groww (live page, no date). Screener page stale (4 Dec close 1778: mcap 2588 Cr, P/E 90.4); mcap and P/E scaled to 10 Dec price. Tapetide (19 Nov) 52w high 1822 is older. INDmoney 18 Nov showed 1M +11.29%, 3M +22.49%, 1Y +126.34% (not used, stale). Debt/equity computed (25 Cr vs ~231 Cr book). 1M/3M/6M/1Y returns as of 10 Dec, avg volume, issue price, pledge not found. Not in ASM/GSM list of 17 Nov 2026. Midday 11 Dec: price 2015.0 (11 Dec 12:37 IST (15-min delayed); INDmoney https://indmoney.com/stocks/kody-technolab-ltd-share-price); partial-day volume so far 24,500 shares (~₹4.94 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: 5paisa 11 Dec 15:41 IST; volume 96,000 (INDmoney showed 24.5K at 12:37 - verify). No Dec announcements found. | 14 Dec morning quote: Rs 2010.0 at 14 Dec intraday (Tickertape, time not shown); volume/traded value kept at 11 Dec full-day figures. | Midday 14 Dec: price 1980.0 (time not shown, ~15-min delayed quote; https://tapetide.com/stocks/KODYTECH) — volume/traded value fields kept at last full session. | Close 14 Dec: No 14 Dec close found (all quote pages stale). The NSE circular archive shows past Long-Term ASM Stage II (Dec 2025) and ESM (from 27 Jan 2026). Current status not verified, so the stored '' was left unchanged.",
+"notes": "Price/volume/delivery from Tapetide top-deliveries 10 Dec; 1d change and 52w high 1960 from Groww (live page, no date). Screener page stale (4 Dec close 1778: mcap 2588 Cr, P/E 90.4); mcap and P/E scaled to 10 Dec price. Tapetide (19 Nov) 52w high 1822 is older. INDmoney 18 Nov showed 1M +11.29%, 3M +22.49%, 1Y +126.34% (not used, stale). Debt/equity computed (25 Cr vs ~231 Cr book). 1M/3M/6M/1Y returns as of 10 Dec, avg volume, issue price, pledge not found. Not in ASM/GSM list of 17 Nov 2026. Midday 11 Dec: price 2015.0 (11 Dec 12:37 IST (15-min delayed); INDmoney https://indmoney.com/stocks/kody-technolab-ltd-share-price); partial-day volume so far 24,500 shares (~₹4.94 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: 5paisa 11 Dec 15:41 IST; volume 96,000 (INDmoney showed 24.5K at 12:37 - verify). No Dec announcements found. | 14 Dec morning quote: Rs 2010.0 at 14 Dec intraday (Tickertape, time not shown); volume/traded value kept at 11 Dec full-day figures. | Midday 14 Dec: price 1980.0 (time not shown, ~15-min delayed quote; https://tapetide.com/stocks/KODYTECH) — volume/traded value fields kept at last full session. | Close 14 Dec: No 14 Dec close found (all quote pages stale). The NSE circular archive shows past Long-Term ASM Stage II (Dec 2025) and ESM (from 27 Jan 2026). Current status not verified, so the stored '' was left unchanged. Morning 15 Dec: price 1910.05 = 2026-12-15 09:38 IST (intraday; volume/traded value kept from last close) from https://www.indmoney.com/stocks/kody-technolab-ltd-share-price.",
 "sources": [
 {
 "label": "Screener KODYTECH",
@@ -3556,17 +3603,17 @@
 "total": 71.0
 },
 "call": "AVOID",
-"targetLong": 2181.09,
+"targetLong": 2104.04,
 "expLongPct": 10.16,
 "bullLongPct": 45.04,
 "bearLongPct": -40.77,
 "fairPe": 74.18,
-"targetShort": 2312.64,
+"targetShort": 2230.94,
 "expShortPct": 16.8,
-"stopLoss": 1762.2,
+"stopLoss": 1699.94,
 "stopPct": -11.0,
-"entryLow": 1920.6,
-"entryHigh": 1999.8,
+"entryLow": 1852.75,
+"entryHigh": 1929.15,
 "rewardRisk": 1.53,
 "dataPct": 93,
 "confidence": "Medium",
@@ -3586,8 +3633,8 @@
 "ret3mPct": null,
 "ret6mPct": null,
 "ret1yPct": null,
-"high52": 477,
-"low52": 171,
+"high52": 477.0,
+"low52": 171.0,
 "mcapCr": 304,
 "pe": 25.7,
 "industryPe": null,
@@ -3610,7 +3657,7 @@
 "volume": 4000,
 "avgVolume": null,
 "deliveryPct": null,
-"tradedValueCr": 0.114,
+"tradedValueCr": 0.1136,
 "surveillance": "Long Term ASM Stage I",
 "flags": [
 "In BSE Long Term ASM Stage I since 30 Nov 2026",
@@ -3620,7 +3667,7 @@
 ],
 "thesis": "Asset-light D2C cosmetics and skincare brand (Recode) with outsourced manufacturing, 21% OPM and positive operating cash flow. Indian beauty spending is growing fast and a brand-led model can scale without heavy capex.",
 "risk": "Institutions have been selling since listing and the stock is under ASM; at ~26x earnings with flat H1 profit, the valuation leaves little room for a miss.",
-"notes": "Ticker RECODE. Price 285.40 (-2.93%) from tapetide/screener dated 10 Dec. Issue price not found. Return since listing +27.6% (tapetide). INDmoney (25 Nov): 1M -25.17, 3M +1.31, 1Y +41.27 - stale, not used. Volume/delivery for 10 Dec not found (2 Dec volume 20,400). Previous shareholding period is May 2026. ASM status from Trendlyne ASM dashboard (BSE). Midday 11 Dec: price 290.0 (11 Dec 12:17 IST; 5paisa https://www.5paisa.com/stocks/recode-share-price); partial-day volume so far 3,200 shares (~₹0.093 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: INDmoney 11 Dec 15:28 IST (15-min delayed); day range 284-290; delivery % not found. Trendlyne (3 Dec) confirms LT-ASM Stage I since 30 Nov. | Close 14 Dec: No 14 Dec close found; INDmoney still shows 284.00 (-0.49%, vol 4,000) as of 11 Dec.",
+"notes": "Ticker RECODE. Price 285.40 (-2.93%) from tapetide/screener dated 10 Dec. Issue price not found. Return since listing +27.6% (tapetide). INDmoney (25 Nov): 1M -25.17, 3M +1.31, 1Y +41.27 - stale, not used. Volume/delivery for 10 Dec not found (2 Dec volume 20,400). Previous shareholding period is May 2026. ASM status from Trendlyne ASM dashboard (BSE). Midday 11 Dec: price 290.0 (11 Dec 12:17 IST; 5paisa https://www.5paisa.com/stocks/recode-share-price); partial-day volume so far 3,200 shares (~₹0.093 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: INDmoney 11 Dec 15:28 IST (15-min delayed); day range 284-290; delivery % not found. Trendlyne (3 Dec) confirms LT-ASM Stage I since 30 Nov. | Close 14 Dec: No 14 Dec close found; INDmoney still shows 284.00 (-0.49%, vol 4,000) as of 11 Dec. Morning 15 Dec: price 284.0 = 2026-12-11 close from https://www.indmoney.com/stocks/recode-studios-ltd-share-price.",
 "sources": [
 {
 "label": "Screener 544755",
@@ -3688,8 +3735,8 @@
 "ret3mPct": null,
 "ret6mPct": null,
 "ret1yPct": null,
-"high52": 123,
-"low52": 99,
+"high52": 123.0,
+"low52": 99.0,
 "mcapCr": 383,
 "pe": 11.1,
 "industryPe": null,
@@ -3723,7 +3770,7 @@
 ],
 "thesis": "HVAC and electromechanical EPC plus O&M for offshore rigs, industrial and data-centre clients; revenue jumped from Rs 13.5 Cr (FY24) to Rs 278 Cr (FY26) and H1 FY27 sales +72%. Data-centre cooling demand could sustain order inflow.",
 "risk": "Explosive growth is being funded by working capital and fresh equity rather than cash generation; the large warrant issue dilutes existing holders.",
-"notes": "Price 102 is screener's 9 Dec close; 10 Dec close not found. Tapetide 20-session (12 Nov-10 Dec) average delivery 75.7% and average traded value Rs 1.19 Cr - not the 10 Dec figure, so deliveryPct/tradedValueCr left null. Promoter post-IPO 53.46% (pre-IPO 73.74%); only one listed shareholding period. Returns not found. Warrant price Rs 113 is above market, not a discount. Share count ~3.75 Cr derived from mcap/price. Midday 11 Dec: price 104.5 (10 Dec close; INDmoney https://www.indmoney.com/stocks/ravita-engineering-services-ltd-share-price). Close 11 Dec: 5paisa 11 Dec 15:41 IST; range 102.20-106.50. Warrant issue (10 Dec) already in stored flags; no further news found. | Close 14 Dec: 5paisa quote 14 Dec 15:41 IST Rs 100.70 (-3.77% vs 104.65); volume 33,600 (similar-stocks card shows 27,600, the 11 Dec figure); no delivery %.",
+"notes": "Price 102 is screener's 9 Dec close; 10 Dec close not found. Tapetide 20-session (12 Nov-10 Dec) average delivery 75.7% and average traded value Rs 1.19 Cr - not the 10 Dec figure, so deliveryPct/tradedValueCr left null. Promoter post-IPO 53.46% (pre-IPO 73.74%); only one listed shareholding period. Returns not found. Warrant price Rs 113 is above market, not a discount. Share count ~3.75 Cr derived from mcap/price. Midday 11 Dec: price 104.5 (10 Dec close; INDmoney https://www.indmoney.com/stocks/ravita-engineering-services-ltd-share-price). Close 11 Dec: 5paisa 11 Dec 15:41 IST; range 102.20-106.50. Warrant issue (10 Dec) already in stored flags; no further news found. | Close 14 Dec: 5paisa quote 14 Dec 15:41 IST Rs 100.70 (-3.77% vs 104.65); volume 33,600 (similar-stocks card shows 27,600, the 11 Dec figure); no delivery %. Morning 15 Dec: price 100.7 = 2026-12-14 close from https://www.5paisa.com/stocks/ravita-share-price.",
 "sources": [
 {
 "label": "Screener RAVITA",
@@ -3788,15 +3835,15 @@
 "sector": "Copper recycling / wires",
 "listed": "2024-08-20",
 "issuePrice": null,
-"price": 388.1,
-"priceAsOf": "2026-12-14",
-"chg1dPct": -2.18,
+"price": 390.1,
+"priceAsOf": "2026-12-15",
+"chg1dPct": -0.27,
 "ret1mPct": -33.26,
 "ret3mPct": null,
 "ret6mPct": null,
 "ret1yPct": null,
 "high52": 753.0,
-"low52": 270.3,
+"low52": 271.15,
 "mcapCr": 541,
 "pe": 9.17,
 "industryPe": null,
@@ -3829,7 +3876,7 @@
 ],
 "thesis": "Recycles copper scrap into rods, wires and conductors for power T&D and electronics; H1 FY27 sales Rs 1,962 Cr (+75%) and profit Rs 33 Cr (2.4x). Grid capex and copper demand support volumes, and it trades near 9x earnings.",
 "risk": "A low-margin, copper-price-linked trading-style business where small spread changes swing profits; the stock has already halved from its October peak.",
-"notes": "Price, volume, delivery from strike.money (10 Dec). 1M return computed from strike.money 11 Nov close 585.00 to 392.10. 52w low: screener 271 / strike 271.15 vs tapetide (13 Nov) 234.05. Issue price not seen in fetched pages. Shareholding comparison is Sep 2026 vs Mar 2026. Not in tapetide 10 Dec top-deliveries. Midday 11 Dec: price 392.1 (10 Dec close; INDmoney https://www.indmoney.com/stocks/sunlite-recycling-industries-ltd-share-price) — no 11 Dec quote, kept latest close. Close 11 Dec: 5paisa 11 Dec 15:41 IST; day range 390-400.45; vol 9,300 (page also shows 18,300 = 10 Dec). 5paisa shows 52w low 271.20 vs 270.30 elsewhere. | 14 Dec morning quote: Rs 386.6 at 14 Dec intraday (time not shown); volume/traded value kept at 11 Dec full-day figures. | Close 14 Dec: BusinessToday quote 14 Dec 2026 (no time of day shown): 388.10, -2.18% (-8.65). The stored value was 386.60. Delivery % not found.",
+"notes": "Price, volume, delivery from strike.money (10 Dec). 1M return computed from strike.money 11 Nov close 585.00 to 392.10. 52w low: screener 271 / strike 271.15 vs tapetide (13 Nov) 234.05. Issue price not seen in fetched pages. Shareholding comparison is Sep 2026 vs Mar 2026. Not in tapetide 10 Dec top-deliveries. Midday 11 Dec: price 392.1 (10 Dec close; INDmoney https://www.indmoney.com/stocks/sunlite-recycling-industries-ltd-share-price) — no 11 Dec quote, kept latest close. Close 11 Dec: 5paisa 11 Dec 15:41 IST; day range 390-400.45; vol 9,300 (page also shows 18,300 = 10 Dec). 5paisa shows 52w low 271.20 vs 270.30 elsewhere. | 14 Dec morning quote: Rs 386.6 at 14 Dec intraday (time not shown); volume/traded value kept at 11 Dec full-day figures. | Close 14 Dec: BusinessToday quote 14 Dec 2026 (no time of day shown): 388.10, -2.18% (-8.65). The stored value was 386.60. Delivery % not found. Morning 15 Dec: price 390.1 = 2026-12-15 09:32 IST (intraday; volume/traded value kept from last close) from https://dhan.co/stocks/sunlite-recycling-industries-ltd-share-price/.",
 "sources": [
 {
 "label": "Screener SUNLITE",
@@ -3866,6 +3913,10 @@
 {
 "label": "BusinessToday SUNLITE quote",
 "url": "https://businesstoday.in/stocks/sunlite-recycling-industries-ltd-sunlite-share-price-441118"
+},
+{
+"label": "Quote 15 Dec morning",
+"url": "https://dhan.co/stocks/sunlite-recycling-industries-ltd-share-price/"
 }
 ],
 "scores": {
@@ -3879,17 +3930,17 @@
 "total": 69.6
 },
 "call": "AVOID",
-"targetLong": 627.02,
+"targetLong": 630.26,
 "expLongPct": 61.56,
 "bullLongPct": 112.73,
 "bearLongPct": -34.99,
 "fairPe": 10.09,
-"targetShort": 395.86,
+"targetShort": 397.9,
 "expShortPct": 2.0,
-"stopLoss": 329.11,
+"stopLoss": 330.8,
 "stopPct": -15.2,
-"entryLow": 376.46,
-"entryHigh": 391.98,
+"entryLow": 378.4,
+"entryHigh": 394.0,
 "rewardRisk": 0.13,
 "dataPct": 93,
 "confidence": "Medium",
@@ -3988,113 +4039,6 @@
 "dataPct": 93,
 "confidence": "Low",
 "rank": 38
-},
-{
-"sym": "FONEBOX",
-"name": "Fonebox Retail Ltd",
-"exchange": "NSE SME",
-"sector": "Mobile & electronics retail",
-"listed": "2024-02-02",
-"issuePrice": null,
-"price": 119.0,
-"priceAsOf": "2026-12-11",
-"chg1dPct": 0.0,
-"ret1mPct": -20.72,
-"ret3mPct": null,
-"ret6mPct": null,
-"ret1yPct": 16.8,
-"high52": 176.0,
-"low52": 57.0,
-"mcapCr": 158,
-"pe": 13.2,
-"industryPe": null,
-"roe": 17.9,
-"roce": 44.4,
-"debtEquity": 0.0,
-"salesGrowthTtmPct": 87,
-"profitGrowthTtmPct": 134,
-"salesGrowth3yPct": 40,
-"profitGrowth3yPct": 62,
-"opmPct": 3.4,
-"cfoPositive": true,
-"promoterPct": 71.89,
-"promoterChgPts": -1.52,
-"fiiPct": 3.3,
-"diiPct": 0.0,
-"pledgePct": null,
-"shareholders": 616,
-"shareholdersChgPct": -2.07,
-"volume": 2000,
-"avgVolume": null,
-"deliveryPct": null,
-"tradedValueCr": 0.0238,
-"surveillance": "",
-"flags": [
-"30 lakh preferential shares allotted at Rs 85.80 (Sep 2026, share swap for NWOM Retailers) while stock traded ~Rs 150-160",
-"Promoter holding down 1.52 pts (73.41% -> 71.89%)",
-"Thin 3.4% operating margin",
-"Price ~32% below 52-week high of 176",
-"Very thin trading: only 1,000 shares on 10 Dec"
-],
-"thesis": "Multi-brand smartphone and electronics retailer with 294 mostly franchise stores; H1 FY27 sales nearly doubled to Rs 439 Cr and it is debt-free with positive operating cash flow. The NWOM acquisition adds scale.",
-"risk": "Wafer-thin retail margins and acquisition-led growth via cheap share issuance can dilute minority holders.",
-"notes": "1Y return +16.8% from tapetide (as of ~10 Dec). Promoter drop likely from preferential dilution, not necessarily selling. Issue price not seen in fetched pages. Volume/delivery for 10 Dec not found (chittorgarh 1 Dec: 2,000 shares). 52w high: screener/tapetide 176 vs chittorgarh 136.50. Shareholding Sep 2026 vs Mar 2026. Midday 11 Dec: price 119.0 (10 Dec close; 5paisa https://www.5paisa.com/stocks/fonebox-share-price) — no 11 Dec quote, kept latest close. Close 11 Dec: INDmoney last quote 11 Dec 14:51 IST (very thin trade; low 115). No Dec announcements found. (volume kept at last full session) | Close 14 Dec: BusinessToday 11 Dec 2026: 119.00, unchanged, 2,000 shares, range 115-119. No 14 Dec close found.",
-"sources": [
-{
-"label": "Screener FONEBOX",
-"url": "https://www.screener.in/company/FONEBOX/"
-},
-{
-"label": "Tapetide FONEBOX",
-"url": "https://tapetide.com/stocks/FONEBOX"
-},
-{
-"label": "Tijori alert - preferential",
-"url": "https://www.tijorialerts.com/company-updates/fonebox-retail-allots-30-lakh-shares-for-nwom-retailers-acquisition-161283/"
-},
-{
-"label": "Chittorgarh quote",
-"url": "https://www.chittorgarh.com/stockpricequote/fonebox-retail-limited/5982/"
-},
-{
-"label": "Groww",
-"url": "https://groww.in/stocks/fonebox-retail-ltd"
-},
-{
-"label": "INDmoney",
-"url": "https://www.indmoney.com/stocks/fonebox-retail-ltd-share-price"
-},
-{
-"label": "BusinessToday Fonebox quote",
-"url": "https://www.businesstoday.in/stocks/fonebox-retail-ltd-share-price-417681"
-}
-],
-"scores": {
-"quality": 8.5,
-"growth": 9.6,
-"value": 10,
-"momentum": 3.8,
-"liquidity": 1.5,
-"holding": 7.0,
-"safety": 2.5,
-"total": 67.9
-},
-"call": "AVOID",
-"targetLong": 183.52,
-"expLongPct": 54.22,
-"bullLongPct": 103.06,
-"bearLongPct": -40.77,
-"fairPe": 13.86,
-"targetShort": 124.9,
-"expShortPct": 4.96,
-"stopLoss": 99.96,
-"stopPct": -16.0,
-"entryLow": 115.43,
-"entryHigh": 120.19,
-"rewardRisk": 0.31,
-"dataPct": 87,
-"confidence": "Low",
-"rank": 39
 },
 {
 "sym": "SAVY",
@@ -4200,7 +4144,7 @@
 "rewardRisk": 0.62,
 "dataPct": 93,
 "confidence": "Low",
-"rank": 40
+"rank": 39
 },
 {
 "sym": "ALPEXSOLAR",
@@ -4217,7 +4161,7 @@
 "ret6mPct": null,
 "ret1yPct": -20.48,
 "high52": 1187.0,
-"low52": 587.05,
+"low52": 587.0,
 "mcapCr": 1794,
 "pe": 10.7,
 "industryPe": null,
@@ -4250,7 +4194,7 @@
 ],
 "thesis": "PV module maker with solar-pump, EPC and IPP businesses (26,000+ solar pumps installed), riding India's solar build-out with 130% 3-year sales CAGR and very high ROE. Recent MSEDCL order and start of new commercial production could restore growth, and the stock trades near 11x earnings.",
 "risk": "Debt-funded expansion with negative operating cash flow just as quarterly profit fell 62%; module price competition could squeeze margins further.",
-"notes": "Price/volume/delivery from Tapetide 10 Dec. Mcap and P/E scaled from Screener (730 on 8 Dec: 1864 Cr, P/E 11.1). Debt/equity computed (885 Cr / ~623 Cr equity). Shareholding Jun 2026 -> Sep 2026. Pledge from Tapetide. Industry P/E, 1M/3M/6M returns, avg volume, issue price not found. Not in ASM/GSM list of 17 Nov 2026. Midday 11 Dec: price 699.0 (11 Dec 10:44 IST; 5paisa https://www.5paisa.com/stocks/alpexsolar-share-price (snapshot 10:44, not midday)); partial-day volume so far 3,500 shares (~₹0.245 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: 5paisa 11 Dec 15:41 IST; range 686.10-716.90; vol 10,300 (page also lists 73,600 - likely prior figure). News: 4 Dec 2026: ~Rs 60 Cr MSEDCL order for 2,800 solar water pumps (PM-KUSUM B), 60-day execution. | Midday 14 Dec: price 687.0 (12:58 IST, ~15-min delayed quote; https://upstox.com/stocks/alpex-solar-limited-share-price/INE0R4701017/); partial-day volume so far 8,800 shares — volume/traded value fields kept at last full session. | Close 14 Dec: 5paisa quote 14 Dec 15:41 IST Rs 682.10 (-1.79% vs 694.55); volume 17,100 (another card shows 10,300); KotakNeo 8 Dec delivery 77.7%. No news.",
+"notes": "Price/volume/delivery from Tapetide 10 Dec. Mcap and P/E scaled from Screener (730 on 8 Dec: 1864 Cr, P/E 11.1). Debt/equity computed (885 Cr / ~623 Cr equity). Shareholding Jun 2026 -> Sep 2026. Pledge from Tapetide. Industry P/E, 1M/3M/6M returns, avg volume, issue price not found. Not in ASM/GSM list of 17 Nov 2026. Midday 11 Dec: price 699.0 (11 Dec 10:44 IST; 5paisa https://www.5paisa.com/stocks/alpexsolar-share-price (snapshot 10:44, not midday)); partial-day volume so far 3,500 shares (~₹0.245 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: 5paisa 11 Dec 15:41 IST; range 686.10-716.90; vol 10,300 (page also lists 73,600 - likely prior figure). News: 4 Dec 2026: ~Rs 60 Cr MSEDCL order for 2,800 solar water pumps (PM-KUSUM B), 60-day execution. | Midday 14 Dec: price 687.0 (12:58 IST, ~15-min delayed quote; https://upstox.com/stocks/alpex-solar-limited-share-price/INE0R4701017/); partial-day volume so far 8,800 shares — volume/traded value fields kept at last full session. | Close 14 Dec: 5paisa quote 14 Dec 15:41 IST Rs 682.10 (-1.79% vs 694.55); volume 17,100 (another card shows 10,300); KotakNeo 8 Dec delivery 77.7%. No news. Morning 15 Dec: price 682.1 = 2026-12-14 close from https://www.5paisa.com/stocks/alpexsolar-share-price.",
 "sources": [
 {
 "label": "Screener ALPEXSOLAR",
@@ -4310,6 +4254,113 @@
 "rewardRisk": 0.33,
 "dataPct": 93,
 "confidence": "Medium",
+"rank": 40
+},
+{
+"sym": "FONEBOX",
+"name": "Fonebox Retail Ltd",
+"exchange": "NSE SME",
+"sector": "Mobile & electronics retail",
+"listed": "2024-02-02",
+"issuePrice": null,
+"price": 115.0,
+"priceAsOf": "2026-12-14",
+"chg1dPct": -3.36,
+"ret1mPct": -20.72,
+"ret3mPct": null,
+"ret6mPct": null,
+"ret1yPct": 16.8,
+"high52": 176.0,
+"low52": 57.0,
+"mcapCr": 158,
+"pe": 13.2,
+"industryPe": null,
+"roe": 17.9,
+"roce": 44.4,
+"debtEquity": 0.0,
+"salesGrowthTtmPct": 87,
+"profitGrowthTtmPct": 134,
+"salesGrowth3yPct": 40,
+"profitGrowth3yPct": 62,
+"opmPct": 3.4,
+"cfoPositive": true,
+"promoterPct": 71.89,
+"promoterChgPts": -1.52,
+"fiiPct": 3.3,
+"diiPct": 0.0,
+"pledgePct": null,
+"shareholders": 616,
+"shareholdersChgPct": -2.07,
+"volume": 1000,
+"avgVolume": null,
+"deliveryPct": null,
+"tradedValueCr": 0.0115,
+"surveillance": "",
+"flags": [
+"30 lakh preferential shares allotted at Rs 85.80 (Sep 2026, share swap for NWOM Retailers) while stock traded ~Rs 150-160",
+"Promoter holding down 1.52 pts (73.41% -> 71.89%)",
+"Thin 3.4% operating margin",
+"Price ~32% below 52-week high of 176",
+"Very thin trading: only 1,000 shares on 10 Dec"
+],
+"thesis": "Multi-brand smartphone and electronics retailer with 294 mostly franchise stores; H1 FY27 sales nearly doubled to Rs 439 Cr and it is debt-free with positive operating cash flow. The NWOM acquisition adds scale.",
+"risk": "Wafer-thin retail margins and acquisition-led growth via cheap share issuance can dilute minority holders.",
+"notes": "1Y return +16.8% from tapetide (as of ~10 Dec). Promoter drop likely from preferential dilution, not necessarily selling. Issue price not seen in fetched pages. Volume/delivery for 10 Dec not found (chittorgarh 1 Dec: 2,000 shares). 52w high: screener/tapetide 176 vs chittorgarh 136.50. Shareholding Sep 2026 vs Mar 2026. Midday 11 Dec: price 119.0 (10 Dec close; 5paisa https://www.5paisa.com/stocks/fonebox-share-price) — no 11 Dec quote, kept latest close. Close 11 Dec: INDmoney last quote 11 Dec 14:51 IST (very thin trade; low 115). No Dec announcements found. (volume kept at last full session) | Close 14 Dec: BusinessToday 11 Dec 2026: 119.00, unchanged, 2,000 shares, range 115-119. No 14 Dec close found. Morning 15 Dec: price 115.0 = 2026-12-14 close from https://www.indmoney.com/stocks/fonebox-retail-ltd-share-price.",
+"sources": [
+{
+"label": "Screener FONEBOX",
+"url": "https://www.screener.in/company/FONEBOX/"
+},
+{
+"label": "Tapetide FONEBOX",
+"url": "https://tapetide.com/stocks/FONEBOX"
+},
+{
+"label": "Tijori alert - preferential",
+"url": "https://www.tijorialerts.com/company-updates/fonebox-retail-allots-30-lakh-shares-for-nwom-retailers-acquisition-161283/"
+},
+{
+"label": "Chittorgarh quote",
+"url": "https://www.chittorgarh.com/stockpricequote/fonebox-retail-limited/5982/"
+},
+{
+"label": "Groww",
+"url": "https://groww.in/stocks/fonebox-retail-ltd"
+},
+{
+"label": "INDmoney",
+"url": "https://www.indmoney.com/stocks/fonebox-retail-ltd-share-price"
+},
+{
+"label": "BusinessToday Fonebox quote",
+"url": "https://www.businesstoday.in/stocks/fonebox-retail-ltd-share-price-417681"
+}
+],
+"scores": {
+"quality": 8.5,
+"growth": 9.6,
+"value": 10,
+"momentum": 3.0,
+"liquidity": 1.5,
+"holding": 7.0,
+"safety": 2.5,
+"total": 66.7
+},
+"call": "AVOID",
+"targetLong": 177.35,
+"expLongPct": 54.22,
+"bullLongPct": 103.06,
+"bearLongPct": -40.77,
+"fairPe": 13.86,
+"targetShort": 118.68,
+"expShortPct": 3.2,
+"stopLoss": 96.6,
+"stopPct": -16.0,
+"entryLow": 111.55,
+"entryHigh": 116.15,
+"rewardRisk": 0.2,
+"dataPct": 87,
+"confidence": "Low",
 "rank": 41
 },
 {
@@ -4429,9 +4480,9 @@
 "sector": "Logistics / freight forwarding",
 "listed": "2023-12-19",
 "issuePrice": 125,
-"price": 325.15,
+"price": 328.85,
 "priceAsOf": "2026-12-14",
-"chg1dPct": -2.95,
+"chg1dPct": -1.85,
 "ret1mPct": -9.99,
 "ret3mPct": 5.45,
 "ret6mPct": -9.55,
@@ -4457,10 +4508,10 @@
 "pledgePct": 39.8,
 "shareholders": 4295,
 "shareholdersChgPct": 1.04,
-"volume": 8250,
+"volume": 26250,
 "avgVolume": 28400,
 "deliveryPct": null,
-"tradedValueCr": 0.276,
+"tradedValueCr": 0.8632,
 "surveillance": "",
 "flags": [
 "Promoter pledge 39.8% of holding (Screener)",
@@ -4469,7 +4520,7 @@
 ],
 "thesis": "Freight forwarding and customs-clearance business whose sales tripled from 149 Cr (FY24) to 446 Cr (FY26) with profit up from 10 Cr to 41 Cr. At about 11x trailing earnings and 21% ROE it is not expensively priced if the growth holds.",
 "risk": "Growth is being funded with debt and working capital (negative operating cash flow), and a large promoter pledge raises the chance of forced selling.",
-"notes": "Price, day change and 1M/3M/6M/1Y returns from 5paisa (10 Dec close). P/E 11.3 is Screener's 11.6 (at Rs347 on 3 Dec) rescaled to 337.6; Groww/5paisa show ~7 (likely a different profit basis). Mcap from Groww (534) / rescaled Screener. Not in tapetide 10 Dec delivery table; tapetide 20-session avg delivery 78.0%. Avg volume 28.4K from Chittorgarh. Screener financials are standalone. Midday 11 Dec: price 337.6 (10 Dec close; 5paisa https://www.5paisa.com/stocks/sjlogistic-share-price) — no 11 Dec quote, kept latest close. Close 11 Dec: INDmoney technical page 11 Dec 15:28 IST; range 333-337.05. 1m return not found. | Midday 14 Dec: price 325.15 (12:55 IST, ~15-min delayed quote; https://upstox.com/stocks/s-j-logistics-india-ltd-share-price/INE0F3301020/); partial-day volume so far 21,500 shares — volume/traded value fields kept at last full session. | Close 14 Dec: No 14 Dec close found; latest seen was 335.05 on 11 Dec (5paisa 0.00%, Kotak Neo -0.76%; vol 8,250).",
+"notes": "Price, day change and 1M/3M/6M/1Y returns from 5paisa (10 Dec close). P/E 11.3 is Screener's 11.6 (at Rs347 on 3 Dec) rescaled to 337.6; Groww/5paisa show ~7 (likely a different profit basis). Mcap from Groww (534) / rescaled Screener. Not in tapetide 10 Dec delivery table; tapetide 20-session avg delivery 78.0%. Avg volume 28.4K from Chittorgarh. Screener financials are standalone. Midday 11 Dec: price 337.6 (10 Dec close; 5paisa https://www.5paisa.com/stocks/sjlogistic-share-price) — no 11 Dec quote, kept latest close. Close 11 Dec: INDmoney technical page 11 Dec 15:28 IST; range 333-337.05. 1m return not found. | Midday 14 Dec: price 325.15 (12:55 IST, ~15-min delayed quote; https://upstox.com/stocks/s-j-logistics-india-ltd-share-price/INE0F3301020/); partial-day volume so far 21,500 shares — volume/traded value fields kept at last full session. | Close 14 Dec: No 14 Dec close found; latest seen was 335.05 on 11 Dec (5paisa 0.00%, Kotak Neo -0.76%; vol 8,250). Morning 15 Dec: price 328.85 = 2026-12-14 close from https://www.indmoney.com/stocks/s-j-logistics-india-ltd-share-price.",
 "sources": [
 {
 "label": "Screener",
@@ -4506,6 +4557,10 @@
 {
 "label": "Kotak Neo quote",
 "url": "https://www.kotakneo.com/stocks/s-j-logistics-india-share-price/"
+},
+{
+"label": "Quote 15 Dec morning",
+"url": "https://www.indmoney.com/stocks/s-j-logistics-india-ltd-share-price"
 }
 ],
 "scores": {
@@ -4513,26 +4568,26 @@
 "growth": 9.2,
 "value": 10,
 "momentum": 4.6,
-"liquidity": 3,
+"liquidity": 5,
 "holding": 4,
 "safety": 5.5,
-"total": 62.4
+"total": 64.4
 },
 "call": "AVOID",
-"targetLong": 477.56,
-"expLongPct": 46.87,
-"bullLongPct": 93.39,
+"targetLong": 504.73,
+"expLongPct": 53.48,
+"bullLongPct": 102.09,
 "bearLongPct": -29.2,
-"fairPe": 11.3,
-"targetShort": 345.7,
+"fairPe": 11.81,
+"targetShort": 349.63,
 "expShortPct": 6.32,
-"stopLoss": 275.08,
-"stopPct": -15.4,
-"entryLow": 315.4,
-"entryHigh": 328.4,
-"rewardRisk": 0.41,
+"stopLoss": 283.47,
+"stopPct": -13.8,
+"entryLow": 318.98,
+"entryHigh": 332.14,
+"rewardRisk": 0.46,
 "dataPct": 93,
-"confidence": "Low",
+"confidence": "Medium",
 "rank": 43
 },
 {
@@ -4542,14 +4597,14 @@
 "sector": "Electronics manufacturing / PCB",
 "listed": "2024-06-06",
 "issuePrice": null,
-"price": 1800.05,
+"price": 1801.9,
 "priceAsOf": "2026-12-14",
-"chg1dPct": -2.7,
+"chg1dPct": -2.6,
 "ret1mPct": -6.06,
 "ret3mPct": null,
 "ret6mPct": null,
 "ret1yPct": null,
-"high52": 2020.95,
+"high52": 2021.0,
 "low52": 696.1,
 "mcapCr": 4005,
 "pe": 80.0,
@@ -4570,10 +4625,10 @@
 "pledgePct": 0,
 "shareholders": 6016,
 "shareholdersChgPct": 2.21,
-"volume": 12300,
+"volume": 16900,
 "avgVolume": null,
 "deliveryPct": 67.8,
-"tradedValueCr": 2.273,
+"tradedValueCr": 3.05,
 "surveillance": "",
 "flags": [
 "Promoter holding down 3.86 pts (68.07% Sep 2026 -> 64.21% Nov 2026)",
@@ -4584,7 +4639,7 @@
 ],
 "thesis": "PCB assembly and design-led electronics manufacturer growing sales 65% TTM with 21% OPM, plus order wins in IoT/AI surveillance. DII holding jumped from 2.9% to 8.6%, showing institutional interest in India's electronics manufacturing push.",
 "risk": "Growth is not producing cash (negative CFO, high receivables) and the stock is priced at 80x earnings while promoters cut their stake.",
-"notes": "Price/volume/delivery from Tapetide top-deliveries 10 Dec; 1d change, mcap, P/E from Screener 10 Dec. Screener meta shows mcap 4045 Cr / P/E 80.8. Promoter drop: Screener cons says 4.42%, table shows 3.86 pts (used table); the drop alongside a DII rise suggests a share sale/placement (Oct 2026 EGM) but details not seen. CFO sources disagree (-2 Cr vs -40 Cr). Debt/equity computed (5 Cr vs ~296 Cr book). Pledge 0 per promoter no-encumbrance declaration FY26. Tapetide stock page stale (Oct 2026). 1M/3M/6M/1Y returns, avg volume, issue price not found. Not in ASM/GSM list of 17 Nov 2026. Midday 11 Dec: price 1870.0 (11 Dec 12:38 IST; 5paisa https://www.5paisa.com/stocks/aimtron-share-price); partial-day volume so far 5,500 shares (~₹1.028 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: INDmoney 11 Dec 15:29 IST close; range 1840-1881. Stored 1870 was a 12:38 snapshot. | Close 14 Dec: BusinessToday quote dated 14 Dec (no time) Rs 1,800.05 (-2.70% vs 1,849.95), day range 1,778-1,865.05; volume shown 12,300 equals 11 Dec figure so not used. No company news.",
+"notes": "Price/volume/delivery from Tapetide top-deliveries 10 Dec; 1d change, mcap, P/E from Screener 10 Dec. Screener meta shows mcap 4045 Cr / P/E 80.8. Promoter drop: Screener cons says 4.42%, table shows 3.86 pts (used table); the drop alongside a DII rise suggests a share sale/placement (Oct 2026 EGM) but details not seen. CFO sources disagree (-2 Cr vs -40 Cr). Debt/equity computed (5 Cr vs ~296 Cr book). Pledge 0 per promoter no-encumbrance declaration FY26. Tapetide stock page stale (Oct 2026). 1M/3M/6M/1Y returns, avg volume, issue price not found. Not in ASM/GSM list of 17 Nov 2026. Midday 11 Dec: price 1870.0 (11 Dec 12:38 IST; 5paisa https://www.5paisa.com/stocks/aimtron-share-price); partial-day volume so far 5,500 shares (~₹1.028 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: INDmoney 11 Dec 15:29 IST close; range 1840-1881. Stored 1870 was a 12:38 snapshot. | Close 14 Dec: BusinessToday quote dated 14 Dec (no time) Rs 1,800.05 (-2.70% vs 1,849.95), day range 1,778-1,865.05; volume shown 12,300 equals 11 Dec figure so not used. No company news. Morning 15 Dec: price 1801.9 = 2026-12-14 close from https://www.5paisa.com/stocks/aimtron-share-price.",
 "sources": [
 {
 "label": "Screener AIMTRON",
@@ -4626,17 +4681,17 @@
 "total": 60.7
 },
 "call": "AVOID",
-"targetLong": 1982.87,
+"targetLong": 1984.91,
 "expLongPct": 10.16,
 "bullLongPct": 45.04,
 "bearLongPct": -40.77,
 "fairPe": 60.0,
-"targetShort": 1937.57,
+"targetShort": 1939.57,
 "expShortPct": 7.64,
-"stopLoss": 1594.84,
+"stopLoss": 1596.48,
 "stopPct": -11.4,
-"entryLow": 1746.05,
-"entryHigh": 1818.05,
+"entryLow": 1747.84,
+"entryHigh": 1819.92,
 "rewardRisk": 0.67,
 "dataPct": 93,
 "confidence": "Medium",
@@ -4691,7 +4746,7 @@
 ],
 "thesis": "Makes printed and custom metal tin containers for food, FMCG and paint companies, with profit growth of 40% TTM. IPO money repays debt and funds working capital, which should lower interest costs and support growth.",
 "risk": "Low-margin, leveraged packaging business with slow 7% 3-year sales growth; newly listed stock with a short price history and quick 29% premium over issue.",
-"notes": "Listed on NSE SME 8 Dec 2026 at issue price 180 (Chittorgarh). Promoter change -26.65 pts is IPO dilution plus OFS (92.72% pre-IPO -> 66.07%), not market selling. 52w high/low is since listing. P/E disagrees: Screener 30.8 vs Tapetide 51.4. Debt/equity is pre-IPO (Chittorgarh); post-IPO it should be lower. Returns not applicable (2 trading days). Pledge, avg volume not found. Not in ASM/GSM list (list predates listing). Midday 11 Dec: price 223.0 (11 Dec ~10:15 IST (early session snapshot); Univest https://univest.in/stocks/ajpack/aj-packaging-ltd-share-price-today (high52 = 11 Dec day high 232)); partial-day volume so far 18,400 shares (~₹0.41 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: Tickertape 11 Dec 227.95 (no timestamp); Univest early session 223 (open 231.90, high 232, low 221.10). Close/volume not found. Listed 8 Dec so 1m return n/a. (volume kept at last full session) | Midday 14 Dec: price 223.0 (intraday, time not shown (15+ min delayed), ~15-min delayed quote; https://www.bajajfinservmarkets.in/stocks/aj-packaging-ltd); partial-day volume so far 17,600 shares — volume/traded value fields kept at last full session. | Close 14 Dec: Anand Rathi quote 14 Dec 2026 (no time of day shown): 219.70, -3.62%, volume 52,800. This conflicts with the stored 223 / 224,800 shares. Delivery % not found.",
+"notes": "Listed on NSE SME 8 Dec 2026 at issue price 180 (Chittorgarh). Promoter change -26.65 pts is IPO dilution plus OFS (92.72% pre-IPO -> 66.07%), not market selling. 52w high/low is since listing. P/E disagrees: Screener 30.8 vs Tapetide 51.4. Debt/equity is pre-IPO (Chittorgarh); post-IPO it should be lower. Returns not applicable (2 trading days). Pledge, avg volume not found. Not in ASM/GSM list (list predates listing). Midday 11 Dec: price 223.0 (11 Dec ~10:15 IST (early session snapshot); Univest https://univest.in/stocks/ajpack/aj-packaging-ltd-share-price-today (high52 = 11 Dec day high 232)); partial-day volume so far 18,400 shares (~₹0.41 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: Tickertape 11 Dec 227.95 (no timestamp); Univest early session 223 (open 231.90, high 232, low 221.10). Close/volume not found. Listed 8 Dec so 1m return n/a. (volume kept at last full session) | Midday 14 Dec: price 223.0 (intraday, time not shown (15+ min delayed), ~15-min delayed quote; https://www.bajajfinservmarkets.in/stocks/aj-packaging-ltd); partial-day volume so far 17,600 shares — volume/traded value fields kept at last full session. | Close 14 Dec: Anand Rathi quote 14 Dec 2026 (no time of day shown): 219.70, -3.62%, volume 52,800. This conflicts with the stored 223 / 224,800 shares. Delivery % not found. Morning 15 Dec: price 219.7 = 2026-12-14 close from https://www.tickertape.in/stocks/a-j-packaging-AJP.",
 "sources": [
 {
 "label": "Screener AJPACK",
@@ -4795,7 +4850,7 @@
 "volume": 320000,
 "avgVolume": null,
 "deliveryPct": 92.9,
-"tradedValueCr": 9.566,
+"tradedValueCr": 10.04,
 "surveillance": "",
 "flags": [
 "TTM profit down 79% and sales down 24% while P/E is ~225",
@@ -4810,7 +4865,7 @@
 ],
 "thesis": "Vulnerability-management and penetration-testing SaaS business with high stated margins (31% OPM) and almost no debt. Sep 2026 quarter revenue rose 33.5% YoY per Tapetide, so a recovery in sales could restore earnings from a depressed base.",
 "risk": "Earnings have collapsed (TTM profit -79%) and receivables are very high (324 debtor days), so reported revenue may be slow to turn into cash; valuation at ~225x earnings leaves no room for error.",
-"notes": "Price/volume/delivery from Tapetide 10 Dec. Screener shows mcap 599 Cr (meta 570 Cr). Debt/equity computed (0.75 Cr borrowings vs ~67 Cr book). Industry P/E not shown. 1M/3M/6M returns, avg volume, issue price, pledge not found. Tapetide lists an 'intimation on sale of securities' filing 8 Dec 2026, content not seen. Not in ASM/GSM list of 17 Nov 2026. Midday 11 Dec: price 298.95 (11 Dec 12:42 IST; 5paisa https://www.5paisa.com/stocks/tac-share-price); partial-day volume so far 316,600 shares (~₹9.46 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: INDmoney 11 Dec 15:29 IST: closed locked at 5% upper circuit, vol 3.20 lakh. No Dec 2026 catalyst found in news search. | 14 Dec morning quote: Rs 314.0 at 09:34 IST; volume/traded value kept at 11 Dec full-day figures. | Midday 14 Dec: price 313.85 (12:40 IST, ~15-min delayed quote; https://upstox.com/stocks/tac-infosec-limited-share-price/INE0SOY01013/); partial-day volume so far 551,600 shares — volume/traded value fields kept at last full session. | Midday 14 Dec: a circulars tracker shows TAC placed in Long Term ASM Stage I from 13 Apr 2026; current status not confirmed on NSE (not in a partial Dec list) — surveillance field left unchanged. | Close 14 Dec: No 14 Dec close found; 11 Dec close 298.95 (+4.99%, upper circuit) on 3.20 lakh shares (INDmoney). No new news found beyond the NSE results query already in flags.",
+"notes": "Price/volume/delivery from Tapetide 10 Dec. Screener shows mcap 599 Cr (meta 570 Cr). Debt/equity computed (0.75 Cr borrowings vs ~67 Cr book). Industry P/E not shown. 1M/3M/6M returns, avg volume, issue price, pledge not found. Tapetide lists an 'intimation on sale of securities' filing 8 Dec 2026, content not seen. Not in ASM/GSM list of 17 Nov 2026. Midday 11 Dec: price 298.95 (11 Dec 12:42 IST; 5paisa https://www.5paisa.com/stocks/tac-share-price); partial-day volume so far 316,600 shares (~₹9.46 Cr) — volume/traded value fields kept at last full session. Close 11 Dec: INDmoney 11 Dec 15:29 IST: closed locked at 5% upper circuit, vol 3.20 lakh. No Dec 2026 catalyst found in news search. | 14 Dec morning quote: Rs 314.0 at 09:34 IST; volume/traded value kept at 11 Dec full-day figures. | Midday 14 Dec: price 313.85 (12:40 IST, ~15-min delayed quote; https://upstox.com/stocks/tac-infosec-limited-share-price/INE0SOY01013/); partial-day volume so far 551,600 shares — volume/traded value fields kept at last full session. | Midday 14 Dec: a circulars tracker shows TAC placed in Long Term ASM Stage I from 13 Apr 2026; current status not confirmed on NSE (not in a partial Dec list) — surveillance field left unchanged. | Close 14 Dec: No 14 Dec close found; 11 Dec close 298.95 (+4.99%, upper circuit) on 3.20 lakh shares (INDmoney). No new news found beyond the NSE results query already in flags. Morning 15 Dec: price 313.85 = 2026-12-14 close from https://www.businesstoday.in/stocks/tac-infosec-ltd-tac-share-price-427467.",
 "sources": [
 {
 "label": "Screener TAC",
@@ -4839,6 +4894,10 @@
 {
 "label": "Midday quote 14 Dec",
 "url": "https://upstox.com/stocks/tac-infosec-limited-share-price/INE0SOY01013/"
+},
+{
+"label": "Quote 15 Dec morning",
+"url": "https://www.businesstoday.in/stocks/tac-infosec-ltd-tac-share-price-427467"
 }
 ],
 "scores": {
@@ -4908,9 +4967,9 @@
 "score": 85.5,
 "high": 584.3,
 "low": 562.55,
-"priceNow": 562.55,
-"asOf": "2026-12-14",
-"retPct": -3.72,
+"priceNow": 565.0,
+"asOf": "2026-12-15",
+"retPct": -3.3,
 "hitTarget": false,
 "hitStop": false
 },
@@ -4974,9 +5033,9 @@
 "score": 85.5,
 "high": 569.2,
 "low": 562.55,
-"priceNow": 562.55,
-"asOf": "2026-12-14",
-"retPct": -1.17,
+"priceNow": 565.0,
+"asOf": "2026-12-15",
+"retPct": -0.74,
 "hitTarget": false,
 "hitStop": false
 },
@@ -5041,6 +5100,94 @@
 "high": 1215.0,
 "low": 1215.0,
 "priceNow": 1215.0,
+"asOf": "2026-12-15",
+"retPct": 0.0,
+"hitTarget": false,
+"hitStop": false
+},
+{
+"sym": "FLYSBS",
+"name": "FlySBS Aviation Ltd",
+"madeOn": "2026-12-15",
+"scan": "Morning 15 Dec",
+"model": "sme-picks v1",
+"call": "BUY · long term",
+"price": 565.0,
+"targetShort": 622.63,
+"stopLoss": 516.41,
+"targetLong": 1068.42,
+"expShortPct": 10.2,
+"expLongPct": 89.1,
+"score": 85.5,
+"high": 565.0,
+"low": 565.0,
+"priceNow": 565.0,
+"asOf": "2026-12-15",
+"retPct": 0.0,
+"hitTarget": false,
+"hitStop": false
+},
+{
+"sym": "544844",
+"name": "Poojaa Precision Engg. Ltd",
+"madeOn": "2026-12-15",
+"scan": "Morning 15 Dec",
+"model": "sme-picks v1",
+"call": "BUY · long term",
+"price": 1215.0,
+"targetShort": 1383.88,
+"stopLoss": 1110.51,
+"targetLong": 1338.4,
+"expShortPct": 13.9,
+"expLongPct": 10.16,
+"score": 82.2,
+"high": 1215.0,
+"low": 1215.0,
+"priceNow": 1215.0,
+"asOf": "2026-12-15",
+"retPct": 0.0,
+"hitTarget": false,
+"hitStop": false
+},
+{
+"sym": "DANISH",
+"name": "Danish Power Ltd",
+"madeOn": "2026-12-15",
+"scan": "Morning 15 Dec",
+"model": "sme-picks v1",
+"call": "BUY · long term",
+"price": 920.0,
+"targetShort": 967.1,
+"stopLoss": 824.32,
+"targetLong": 1329.85,
+"expShortPct": 5.12,
+"expLongPct": 44.55,
+"score": 78.4,
+"high": 920.0,
+"low": 920.0,
+"priceNow": 920.0,
+"asOf": "2026-12-14",
+"retPct": 0.0,
+"hitTarget": false,
+"hitStop": false
+},
+{
+"sym": "ACCENTMIC",
+"name": "Accent Microcell Ltd",
+"madeOn": "2026-12-15",
+"scan": "Morning 15 Dec",
+"model": "sme-picks v1",
+"call": "BUY · long term",
+"price": 564.95,
+"targetShort": 597.27,
+"stopLoss": 503.94,
+"targetLong": 758.3,
+"expShortPct": 5.72,
+"expLongPct": 34.22,
+"score": 75.6,
+"high": 564.95,
+"low": 564.95,
+"priceNow": 564.95,
 "asOf": "2026-12-14",
 "retPct": 0.0,
 "hitTarget": false,
