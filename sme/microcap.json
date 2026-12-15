@@ -7,17 +7,17 @@
 "winRatePct": null
 },
 "model": "microcap-brain v1",
-"updatedAt": "2026-12-15T05:14:11Z",
+"updatedAt": "2026-12-15T11:13:13Z",
 "by": "Claude small-cap scan",
-"notes": "Price refresh: 11 of the 15 oldest prices updated (Quanto, Diksha, Manas, Praruh, Propshop, Airpro, Utkal, Mehul, Mopshop, Cash UR Drive, Mobilise) from dated public quote pages because screener.in served only stale cached copies; Shantidoot, Integrity, Krupalu and PDP had no newer dated price; P/E and 1-year return not re-read; none added or removed.",
+"notes": "Price refresh: 7 of the 15 oldest prices updated (Vigor Plast, Advance Technoforge, Jivial, ENS, GenXAI, Himalaya Nutravedics, Harikanta) from screener.in; the other 8 (Shantidoot, Integrity, Krupalu, Diksha, PDP, Marushika, Robokidz, Nexus) had no newer dated price because screener served stale copies; no new results; none added or removed.",
 "universe": "NSE/BSE main board and SME companies under ₹200 Cr",
-"scan": "Price refresh 15 Dec 10:41 IST"
+"scan": "Price refresh 15 Dec 16:41 IST"
 },
 "stocks": [
 {
-"price": 134,
-"mcapCr": 183,
-"pe": 23.9,
+"price": 132,
+"mcapCr": 180,
+"pe": 23.5,
 "bookValue": 38.0,
 "divYieldPct": 0,
 "roce": 71.2,
@@ -50,12 +50,12 @@
 "name": "ENS Enterprises Ltd",
 "exchange": "BSE SME",
 "sector": "IT - Software",
-"priceAsOf": "2026-12-11",
+"priceAsOf": "2026-12-15",
 "listedSince": "2026",
 "surveillance": "",
 "thesis": "Noida-based digital-commerce enablement/software firm whose sales grew from 7.4 Cr (FY23) to 51.4 Cr (FY26) with margins expanding to ~23%.",
 "risk": "Profits are not converting to cash (debtor days ~122) and the latest half-year shows a decline, so reported growth may not persist.",
-"notes": "Screener page id/1286107 (standalone/consolidated not stated; direct /company/544876/ URL blocked by permission timeout). TTM sales/PAT not shown as absolutes; derived = FY26 - H1 FY26 + H1 FY27 (PAT 7.66 matches mcap/PE 183/23.9). Only one shareholding period (Sep 2026) shown, so promoter and shareholder change null; pledge not shown. Stock price CAGR blank (recent listing, likely 2026 but not stated). Surveillance not checked.",
+"notes": "Price as of 15 Dec 4:01 pm (screener header; year not shown, inferred 2026). The page's meta description showed older figures (mcap 175 Cr, P/E 22.9); header values were used. 1Y price CAGR blank. Latest half-year: Sep 2026, nothing newer.",
 "flags": [
 "Operating cash flow -1.10 Cr in FY26 vs net profit 8.40 Cr; 3-yr CFO 1.51 Cr vs PAT 13.0 Cr",
 "Debtor days 121.6 (FY26), up from 38 in FY23",
@@ -74,7 +74,7 @@
 ],
 "sources": [
 {
-"label": "Screener - ENS Enterprises",
+"label": "Screener",
 "url": "https://www.screener.in/company/id/1286107/"
 }
 ]
@@ -120,7 +120,7 @@
 "surveillance": "",
 "thesis": "K-12 STEM/robotics edtech with sales growing 38 -> 59 -> 93 Cr over FY24-FY26 and H1 FY27 nearly tripling, with expanding margins.",
 "risk": "Profits are not converting to cash (receivables ballooning, debt-funded working capital), typical of government/school contract businesses.",
-"notes": "Consolidated page used for price/mcap/PE/BV/ROE/balance sheet/CFO/ratios (ROCE blank there; standalone ROCE 63.6%). Consolidated H1 Sep 2026 sales 61 Cr, PAT 8 Cr, but Sep 2025 comparative is standalone only, so TTM and H1 YoY computed from standalone figures (TTM = FY26 + H1FY27 - H1FY26). Growth TTM 59/96 are screener standalone. 3y growth, stock CAGR, prior shareholding, listing year not found. FY26 standalone column labelled 'Forecast' on screener. 52w high/low labelled 'High / Low'. Dec 2026: sold associate Growingen Solutions stake (Rs 50,000); appointed retired IAS officer as Senior Advisor. No ASM/GSM or SEBI action found.",
+"notes": "No newer price found: screener (consolidated and standalone copies, the latest fetched 2026-12-14 03:40 UTC) still shows 11 Dec close 154 (mcap 168 Cr). Zerodha shows 151 / mcap 164 Cr / PE 16.33 but gives no date, so it was not used. 52w high/low 233/118 re-read. Latest results column is Sep 2026 (H1 FY27), so no newer results.",
 "flags": [
 "Operating cash flow negative 3 years running (-4, -2, -5 Cr FY24-FY26) while PAT summed 17.16 Cr",
 "Debtor days jumped from 89 (FY25) to 279 (FY26)",
@@ -149,8 +149,8 @@
 ]
 },
 {
-"price": 74.1,
-"mcapCr": 133,
+"price": 76.4,
+"mcapCr": 137,
 "pe": 14.6,
 "bookValue": 48.8,
 "divYieldPct": 0,
@@ -184,12 +184,12 @@
 "name": "GenXAI Analytics Ltd",
 "exchange": "NSE SME",
 "sector": "IT services / analytics & automation",
-"priceAsOf": "2026-12-11",
+"priceAsOf": "2026-12-14",
 "listedSince": null,
 "surveillance": "",
 "thesis": "A long-running (2007) analytics, bots and digital-transformation IT services firm with 5-year sales growth of 56% CAGR, positive cash flow and a freshly enlarged equity base to fund growth.",
 "risk": "Receivables are climbing and margins are falling from an unusually high FY25 level, so profits may normalise lower.",
-"notes": "Screener standalone figures (page notes a consolidated view exists); data 2026-12-11. Results are half-yearly. Screener reports TTM profit growth as 1%, shown as given. Only Jun and Sep 2026 shareholding periods are shown, so changes are null. The source of the H1 FY27 equity raise (IPO, preferential issue or rights) was not verified; a trendlyne rights page exists. Listing year was not found. Surveillance was not checked.",
+"notes": "Price is the 14 Dec close from the screener consolidated page. P/E is left null because of a basis mismatch: the consolidated page shows 9.85, and the standalone page (stale, 11 Dec, 74.1) shows 14.6. 1Y CAGR is blank on screener. Latest results column is Sep 2026, so no newer results.",
 "flags": [
 "Debtor days rose from 41 (FY24) to 121 (FY26)",
 "OPM jumped from 9% (FY23) to 40% (FY25), now easing to about 32%",
@@ -209,7 +209,11 @@
 ],
 "sources": [
 {
-"label": "Screener GenXAI",
+"label": "Screener consolidated",
+"url": "https://www.screener.in/company/GENXAI/consolidated/"
+},
+{
+"label": "Screener standalone",
 "url": "https://www.screener.in/company/GENXAI/"
 }
 ]
@@ -288,9 +292,9 @@
 ]
 },
 {
-"price": 127,
-"mcapCr": 112,
-"pe": 13.3,
+"price": 129,
+"mcapCr": 114,
+"pe": 13.6,
 "bookValue": 53.7,
 "divYieldPct": 0,
 "roce": 52.2,
@@ -323,12 +327,12 @@
 "name": "Himalaya Nutravedics India Ltd",
 "exchange": "BSE SME",
 "sector": "Ayurvedic / nutraceutical formulations & contract manufacturing",
-"priceAsOf": "2026-12-11",
+"priceAsOf": "2026-12-14",
 "listedSince": null,
 "surveillance": "",
 "thesis": "An Ayurvedic and nutraceutical maker that also does third-party contract manufacturing, a growing category; H1 FY27 sales rose 36% YoY with OPM above 20%.",
 "risk": "Profits are not converting to cash and are partly flattered by a low tax rate, so earnings quality is the key risk.",
-"notes": "Screener page with no consolidated label (treated as standalone); data 2026-12-12. Screener shows no TTM column, so TTM was computed from FY26 and the half-years. Results are half-yearly. DII holding is not shown. Only one shareholding period (Sep 2026) is shown. High/Low is not labelled as 52-week. Listing year was not confirmed. Surveillance was not checked.",
+"notes": "Price is the 14 Dec close (+1.69%) from screener. 1Y CAGR is blank. Latest results column is Sep 2026, so no newer results.",
 "flags": [
 "Operating cash flow was negative every year (-0.55, -1.39, -3.83 Cr) while profit rose",
 "Very low tax rate (0.57% in H1 FY26), and Screener lists low tax as a con",
@@ -348,15 +352,15 @@
 ],
 "sources": [
 {
-"label": "Screener Himalaya Nutravedics",
+"label": "Screener",
 "url": "https://www.screener.in/company/544943/"
 }
 ]
 },
 {
-"price": 58.4,
-"mcapCr": 57.6,
-"pe": 7.34,
+"price": 56.8,
+"mcapCr": 56.0,
+"pe": 7.14,
 "bookValue": 45.2,
 "divYieldPct": 0,
 "roce": 50.5,
@@ -389,12 +393,12 @@
 "name": "Harikanta Overseas Ltd",
 "exchange": "BSE SME",
 "sector": "Textiles - synthetic fabric manufacturing",
-"priceAsOf": "2026-12-11",
+"priceAsOf": "2026-12-14",
 "listedSince": null,
 "surveillance": "",
 "thesis": "A synthetic fabric maker whose sales rose from 11 Cr (FY24) to 57 Cr TTM with OPM holding around 18%, trading at about 7x earnings with no debt.",
 "risk": "The margin jump from low single digits to 18% plus ballooning receivables raises doubts on whether profits are real and sustainable.",
-"notes": "Screener standalone figures (page notes a consolidated view exists); data snapshot not dated, fetched 2026-12-12 with an 11 Dec close. Results are half-yearly. Only Jun and Sep 2026 shareholding periods are shown, so changes are null. High/Low is not labelled as 52-week. Listing year was not confirmed. Surveillance was not checked.",
+"notes": "Price is the 14 Dec close (-2.72%) from screener, near its 52w low of 53.1. The page meta shows slightly different figures (mcap 57.6, PE 7.34); the header values are used. 1Y CAGR is blank. Latest results column is Sep 2026, so no newer results.",
 "flags": [
 "Debtor days jumped from 39 (FY25) to 108 (FY26)",
 "Weak cash conversion: 3-year CFO of 1.96 Cr against 11.78 Cr PAT",
@@ -414,7 +418,7 @@
 ],
 "sources": [
 {
-"label": "Screener Harikanta Overseas",
+"label": "Screener",
 "url": "https://www.screener.in/company/544769/"
 }
 ]
@@ -529,7 +533,7 @@
 "surveillance": "",
 "thesis": "Bihar-focused construction contractor/developer that scaled sales from ~10 Cr to 25-30 Cr with high ROE and almost no debt; recent quarters show sales of 27-29 Cr per quarter.",
 "risk": "Latest quarter shows near-zero profit and the stock is richly valued and thinly traded, so price can move violently on little volume.",
-"notes": "Figures appear standalone (announcements refer to standalone results). Price from screener stored copy retrieved 2026-11-30 showing '23 Nov' close (year assumed 2026). Screener shows quarterly columns Jun/Sep 2026 but an older copy lists Sep 2025 (17.53 Cr) as a half-year, so the Sep 2026 vs Sep 2025 YoY (62.7/-98.5) may compare quarter vs half-year - treat with caution. TTM sales/PAT not found (no TTM column, incomplete quarters). Debt/equity from latest balance sheet shown (Sep 2025: borrowings 0.06 / equity 11.69); Mar 2026 balance sheet not shown. Debtor days 134 from screener cons; WC days FY26 blank (93.94 in FY25). FII/DII split not shown. Shareholders: 49 (Mar 2026), 62 (Sep 2026); year-ago figure not found. Listed 2022 (BSE SME IPO prospectus Sep 2022). No ASM/GSM or SEBI action found.",
+"notes": "No newer price found. Screener (cache retrieved 2026-11-30) still shows Rs 532 '23 Nov - close price' (mcap 95.7 Cr, P/E 25.4, High/Low 594/152, 1y CAGR 75%), which is not newer than the last known date. The alternate screener id page was an even older cache (22 Oct). Research360 page did not load data. The latest results column is Sep 2026; nothing newer.",
 "flags": [
 "Sep 2026 quarter net profit 0.01 Cr on 28.66 Cr sales; OPM collapsed to 2.48% (from 10.2% Sep 2025, 8.2% Jun 2026)",
 "FY26 sales -17% (30.19 -> 25.13 Cr) and PAT -17% (5.31 -> 4.41 Cr)",
@@ -552,12 +556,8 @@
 "url": "https://www.screener.in/company/543598/"
 },
 {
-"label": "Screener (id page)",
+"label": "Screener (id)",
 "url": "https://www.screener.in/company/id/1275295/"
-},
-{
-"label": "BSE SME IPO prospectus",
-"url": "https://www.bseindia.com/corporates/download/318655/SME_IPO%20Open/01.%20Prospectus_Shantidoot_20220901203343.pdf"
 }
 ]
 },
@@ -752,7 +752,7 @@
 "surveillance": "",
 "thesis": "A small medical-disposables trader whose quarterly sales rose from 1.17 Cr to 3.71 Cr YoY; if margins recover, profits could scale with volume.",
 "risk": "Tiny, low-margin trading business with weak cash conversion, negative reserves and low promoter skin in the game.",
-"notes": "Screener page with no consolidated suffix (standalone assumed). Price dated 11 Dec close. Debtor days rose 78.9 (FY24) -> 85.5 (FY25) then fell to 61.2 (FY26); WC days rising 29.5 -> 58.9. FII/DII/pledge not shown. Listing year not found. No surveillance search done for this name.",
+"notes": "No newer price found: screener (fetched 2026-12-13) still shows 11 Dec close 32.8 (mcap 18.0 Cr, PE 23.0, 1Y CAGR 104%). The consolidated and id pages show blank fields, and Google Finance is stale (Jun). 52w high/low 38.3/13.3 re-read. Latest results column is Sep 2026 (quarterly), so no newer results.",
 "flags": [
 "Negative reserves (-3.30 Cr, Sep 2026) from past losses (FY20 loss -5.30 Cr); high ROE is flattered by tiny equity",
 "3-yr operating cash flow -0.14 Cr vs net profit 1.45 Cr",
@@ -772,7 +772,7 @@
 ],
 "sources": [
 {
-"label": "Screener 538874",
+"label": "Screener",
 "url": "https://www.screener.in/company/538874/"
 }
 ]
@@ -1394,7 +1394,7 @@
 "surveillance": "",
 "thesis": "Logistics revenue more than doubled in the Sep 2026 half (33.1 Cr vs 12.7 Cr) with OPM recovering to 10.4%, and promoters have been buying shares in the open market.",
 "risk": "Margins have been volatile (4.4% to 21.5% across halves) and receivables/working capital are lengthening, so the H1 jump may not hold or convert to cash.",
-"notes": "Price from Google Finance (Dec 9 09:19 IST, 88.95; mcap 264.58M INR); screener stored copy shows 92.1 at 04 Dec close with mcap 27.4 Cr - P/E 10.1 is screener's at 92.1. Screener basis not labelled. FII/DII not shown. promoterChg and shareholdersChg are Sep 2025 to Sep 2026. Half-year YoY = Sep 2026 vs Sep 2025. Debt/equity uses Sep 2026 balance sheet. Some news headlines (scanx) misstate FY26 profit as 125.61 crore; it is 1.26 Cr. listedSince not confirmed (earliest shareholding Mar 2025). Surveillance not checked for this name.",
+"notes": "No newer price found. Screener cache (retrieved 2026-12-05) shows Rs 92.1 '04 Dec - close price' (mcap 27.4 Cr, P/E 10.1, High/Low 109/46, 1y CAGR 47%), which is older than the last known 88.95 on 2026-12-09. The consolidated page had a blank header. Stockanalysis statistics cache is from Nov 20 (92.00). The latest results column is Sep 2026; nothing newer.",
 "flags": [
 "Operating cash flow FY26 -1.64 Cr vs PAT 1.26 Cr",
 "Working capital days rose 39.1 (FY25) to 67.6 (FY26); debtor days ~71",
@@ -1413,16 +1413,12 @@
 ],
 "sources": [
 {
-"label": "Screener PDP Shipping",
+"label": "Screener",
 "url": "https://www.screener.in/company/544378/"
 },
 {
-"label": "Google Finance 544378",
-"url": "https://www.google.com/finance/quote/544378:BOM"
-},
-{
-"label": "Whalesbook FY26 results",
-"url": "https://www.whalesbook.com/corporate-news/English/transportation/PDP-Shipping-Posts-2765percent-Revenue-Growth-Profit-Declines-4041percent-in-FY26/6a19b67d6ec823f1f29272d2"
+"label": "StockAnalysis",
+"url": "https://stockanalysis.com/quote/bom/544378/statistics/"
 }
 ]
 },
@@ -1613,7 +1609,7 @@
 "surveillance": "",
 "thesis": "Jamnagar maker of brass and copper sheets, strips, rods and components whose H1 FY27 sales of 62.75 Cr matched all of FY26, so if the volume holds, earnings could be several times FY26.",
 "risk": "The sudden jump in sales and profit came with deeply negative operating cash flow and rising debt, so reported earnings may not turn into cash.",
-"notes": "Screener (standalone assumed; not labelled). Only Sep-2026 half column shown, so YoY and absolute TTM sales/PAT not found -> null. Price date shown as '03 Dec' (year inferred 2026; page fetched 12-Dec-2026). D/E from Sep-2026 BS (15.49/(5.87+18.12)). cfo3y/pat3y = FY24-FY26. Promoter/shareholder change = Sep-2026 vs Sep-2025. FII and pledge not shown. IPO subscription disagreement: chittorgarh 1.19x vs niftytrader search snippet 0.07x. No ASM/GSM found (no dedicated search).",
+"notes": "No newer price found. Screener (cache retrieved 2026-12-15) shows Rs 28.5 '03 Dec - close price' (mcap 16.7 Cr, P/E 2.43, High/Low 56.6/22.8, 1y CAGR -49%). Stockanalysis shows 28.51 'At close: Dec 3, 2026' (checked Dec 12). The last trade appears to still be Dec 3, so the stock is illiquid with no newer trade. The latest results column is Sep 2026; nothing newer.",
 "flags": [
 "FY26 operating cash flow -11.05 Cr vs PAT 2.77 Cr; 3y CFO -10.26 Cr vs PAT 6.47 Cr",
 "H1 FY27 sales 62.75 Cr roughly equal to all of FY26 (62.26 Cr); TTM profit growth shown as 1400% - verify",
@@ -1634,12 +1630,12 @@
 ],
 "sources": [
 {
-"label": "Screener Krupalu",
+"label": "Screener",
 "url": "https://www.screener.in/company/544509/"
 },
 {
-"label": "Chittorgarh IPO",
-"url": "https://www.chittorgarh.com/ipo/krupalu-metals-ipo/2431/"
+"label": "StockAnalysis",
+"url": "https://stockanalysis.com/quote/bom/544509/"
 }
 ]
 },
@@ -2177,7 +2173,7 @@
 "surveillance": "",
 "thesis": "Gujarat Class-A civil contractor (roads, bridges, buildings) whose order execution has driven sales up ~5x in four years with H1 FY27 sales of 119 Cr vs 65 Cr.",
 "risk": "Low-margin contracting with negative FY26 operating cash flow means growth is consuming working capital and depends on government payment cycles.",
-"notes": "Figures likely standalone (announcements refer to standalone results). Price shows '26 Nov' close (year assumed 2026); screener figures rounded to whole crores so H1 profit YoY (3 vs 2 Cr) is approximate. Promoter change vs Sep 2025; shareholder change Sep 2026 vs Sep 2025. FII/DII not shown. Listing year not found on page (shareholding history starts Jun 2025). No ASM/GSM or SEBI action found.",
+"notes": "No newer price found. Both screener pages (id and INTEGRITY) still show Rs 190 '26 Nov - close price' (mcap 81.7 Cr, P/E 10.8, High/Low 205/105, 1y CAGR 36-37%), the same as the last known date. Research360 did not load quote data. The latest results column is Sep 2026; nothing newer.",
 "flags": [
 "FY26 operating cash flow -8 Cr vs PAT 7 Cr; 3-year CFO 3 Cr vs PAT 11 Cr",
 "Working capital days swung from -22 (FY25) to 25 (FY26)",
@@ -2196,8 +2192,12 @@
 ],
 "sources": [
 {
-"label": "Screener",
+"label": "Screener (id)",
 "url": "https://www.screener.in/company/id/1285456/"
+},
+{
+"label": "Screener",
+"url": "https://www.screener.in/company/INTEGRITY/"
 }
 ]
 },
@@ -2764,9 +2764,9 @@
 ]
 },
 {
-"price": 59.8,
-"mcapCr": 61.9,
-"pe": 6.42,
+"price": 58.8,
+"mcapCr": 60.9,
+"pe": 6.33,
 "bookValue": 43.0,
 "divYieldPct": 0,
 "roce": 35.2,
@@ -2794,17 +2794,17 @@
 "shareholdersChgPct": 29.5,
 "high52": 120,
 "low52": 44.8,
-"ret1yPct": -23,
+"ret1yPct": -25,
 "sym": "VIGOR",
 "name": "Vigor Plast India Ltd",
 "exchange": "NSE SME",
 "sector": "CPVC/UPVC pipes and fittings",
-"priceAsOf": "2026-12-10",
+"priceAsOf": "2026-12-15",
 "listedSince": null,
 "surveillance": "",
 "thesis": "A branded CPVC/UPVC pipe maker whose margins expanded from about 8% to 28% over FY23-FY26 while sales rose 21% a year and cash conversion stayed strong. At P/E about 6.4 with low debt, steady demand from plumbing and irrigation could keep it compounding.",
 "risk": "The last two quarters show a sales dip, and margins this high may not hold against large pipe brands.",
-"notes": "Standalone figures. qSales/qProfit YoY compare Sep 2026 quarter with Sep 2025 quarter. debtEquity uses Sep 2026 (9.36/(10.35+34.20)); Mar 2026 would be 0.16. Promoter and shareholder changes are Sep 2026 vs Sep 2025. Pledge not shown (null). Listing year not found. One news/surveillance search found nothing specific.",
+"notes": "Intraday price as of 15 Dec 3:41 pm (screener id page; year not shown, inferred 2026). Standard VIGOR page was a stale 10 Dec copy (59.8). Latest results column on screener: Sep 2026 (quarterly), nothing newer.",
 "flags": [
 "Latest quarter (Sep 2026) sales 15.22 Cr vs 16.89 Cr a year earlier (-9.9%) and profit 2.25 vs 2.41 Cr",
 "Screener checklist says the company might be capitalizing interest cost",
@@ -2822,12 +2822,12 @@
 ],
 "sources": [
 {
-"label": "Screener: Vigor Plast India",
-"url": "https://www.screener.in/company/VIGOR/"
+"label": "Screener (id page, 15 Dec)",
+"url": "https://www.screener.in/company/id/1285631"
 },
 {
-"label": "Screener screen: 20%+ Sales & Profit Growth, ROE >30%",
-"url": "https://www.screener.in/screens/737346/20-sales-profit-growth-roe-30/"
+"label": "Screener",
+"url": "https://www.screener.in/company/VIGOR/"
 }
 ]
 },
@@ -2902,9 +2902,9 @@
 ]
 },
 {
-"price": 73.9,
-"mcapCr": 66.7,
-"pe": 12.6,
+"price": 72.2,
+"mcapCr": 65.2,
+"pe": 12.3,
 "bookValue": 41.6,
 "divYieldPct": 0,
 "roce": 24.6,
@@ -2937,12 +2937,12 @@
 "name": "Advance Technoforge Ltd",
 "exchange": "BSE SME",
 "sector": "Forgings / precision-machined components",
-"priceAsOf": "2026-12-10",
+"priceAsOf": "2026-12-15",
 "listedSince": "2026",
 "surveillance": "",
 "thesis": "Rajkot forging and machining supplier to auto, oil and gas, earthmoving, railway and valve customers; IPO funds new machinery and working capital, and H1 FY27 shows sales up 66% with margins far above FY22-24 levels.",
 "risk": "Margin expansion is recent and revenue growth was flat until H1 FY27, so a slowdown in customer orders could reverse earnings.",
-"notes": "Screener standalone (not labelled). Screener TTM sales growth shows -1% although TTM sales 64.94 vs FY26 50.01 - reported as shown. Half-year YoY = Sep-2026 vs Sep-2025. D/E from Sep-2026 BS (13.14/(9.03+28.50)). cfo3y/pat3y = FY24-FY26. Only Sep-2026 shareholding shown; FII/DII not shown -> null. Stock price CAGR blank. No surveillance found (no dedicated search).",
+"notes": "Price as of 15 Dec 4:01 pm (screener id page; year not shown, inferred 2026). 1Y price CAGR blank on screener. The 544843 page was a stale 10 Dec copy (73.9). Latest half-year: Sep 2026, nothing newer.",
 "flags": [
 "Trades ~22% below Aug-2026 IPO price of Rs95 (Rs73.9); listed at discount and hit lower circuit on debut",
 "FY26 sales fell slightly (50.68 -> 50.01 Cr) while PAT rose ~50%",
@@ -2961,12 +2961,12 @@
 ],
 "sources": [
 {
-"label": "Screener Advance Technoforge",
-"url": "https://www.screener.in/company/544843/"
+"label": "Screener (id page, 15 Dec)",
+"url": "https://www.screener.in/company/id/1286059/"
 },
 {
-"label": "Chittorgarh IPO",
-"url": "https://www.chittorgarh.com/ipo/advance-technoforge-ipo/2307/"
+"label": "Screener",
+"url": "https://www.screener.in/company/544843/"
 }
 ]
 },
@@ -3011,7 +3011,7 @@
 "surveillance": "",
 "thesis": "An IT/telecom infrastructure integrator (data centres, smart cities, cybersecurity) growing sales ~47% a year with margins rising from 6% to 14%, and CFO turned slightly positive in FY26.",
 "risk": "Weak cash conversion and 181 debtor days mean reported growth could be absorbed by working capital or receivable write-offs.",
-"notes": "Standalone figures (consolidated view exists). Price is 10 Dec close. qSales/qProfit YoY from screener 'MCap with less than 200' screen (71.59% / 126.37%); company page shows rounded 83 vs 49 sales, 7 vs 3 profit. D/E = 16/(9+46) Sep 2026. cfo3y = FY24 -7 + FY25 0 + FY26 2; pat3y = 2+6+9. Only Mar 2026 and Sep 2026 shareholding shown (promoter unchanged 58.19, shareholders 213 -> 183) - not a full year, so change fields null. High/Low period not stated. Pledge and 1y return not found.",
+"notes": "No price newer than 10 Dec (113) could be confirmed: screener standalone and consolidated pages were cached copies from 10 Dec; Tickertape copy dated 14 Oct 2026; TradingView shows 110.00 with no date ('No trades'), so not used. The 10 Dec header showed mcap 96.5 Cr, P/E 7.44, 52w 138/78.1, but these were not refreshed, so they are left null. Latest half-year: Sep 2026.",
 "flags": [
 "Cumulative operating cash flow FY24-26 is -5 Cr against 17 Cr reported profit",
 "Debtor days 181; working-capital days rose from ~61 to 112",
@@ -3030,16 +3030,12 @@
 ],
 "sources": [
 {
-"label": "Screener - Marushika Technology",
+"label": "Screener",
 "url": "https://www.screener.in/company/MARUSHIKA/"
 },
 {
-"label": "Screener screen - MCap with less than 200",
-"url": "https://www.screener.in/screens/6361/mcap-with-less-than-200"
-},
-{
-"label": "HDFC Sky - Marushika lists at Rs 120",
-"url": "https://hdfcsky.com/news/marushika-technology-lists-at-rs-120-on-nse-sme"
+"label": "TradingView",
+"url": "https://in.tradingview.com/symbols/NSE-MARUSHIKA/"
 }
 ]
 },
@@ -3178,9 +3174,9 @@
 ]
 },
 {
-"price": 63.8,
-"mcapCr": 29.8,
-"pe": 9.05,
+"price": 63.4,
+"mcapCr": 29.6,
+"pe": 9.01,
 "bookValue": 77.5,
 "divYieldPct": 0,
 "roce": 43.4,
@@ -3213,12 +3209,12 @@
 "name": "Jivial Industries Ltd",
 "exchange": "BSE SME",
 "sector": "Aluminium railings & fixtures (building products)",
-"priceAsOf": "2026-12-10",
+"priceAsOf": "2026-12-14",
 "listedSince": "2026",
 "surveillance": "",
 "thesis": "Small aluminium-railing maker growing sales (FY26 17.6 Cr, 3-yr CAGR 28%) and using IPO money for new machinery, which could lift capacity.",
 "risk": "Profits are not converting into cash and latest-half margins fell sharply, on a very illiquid SME stock.",
-"notes": "Screener page not labelled; URL without /consolidated suggests standalone. No TTM column on screener: salesTtm/patTtm computed as FY26 - H1FY26 + H1FY27 from screener half-year figures (implied PAT from mcap/PE ~3.3 Cr). Only one shareholding period (Sep 2026), so promoter/shareholder change not found. Pledge not shown. Stock price CAGR blank. No ASM/GSM or SEBI news found in one search. Debt/equity uses Sep 2026 balance sheet.",
+"notes": "Close price as of 14 Dec (screener id page; year not shown, inferred 2026). Trading near its 52w low of 63.0. 1Y price CAGR blank. The 544805 page was a stale 10 Dec copy (63.8). Latest half-year: Sep 2026, nothing newer.",
 "flags": [
 "Price 63.8 is ~67% below IPO price 196 (listed 1 Jul 2026 at 20% discount)",
 "IPO undersubscribed 0.93x (retail 0.22x)",
@@ -3239,12 +3235,12 @@
 ],
 "sources": [
 {
-"label": "Screener Jivial",
-"url": "https://www.screener.in/company/544805/"
+"label": "Screener (id page, 14 Dec close)",
+"url": "https://www.screener.in/company/id/1286024/"
 },
 {
-"label": "5paisa listing news",
-"url": "https://www.5paisa.com/index.php/news/jivial-industries-ipo-listing"
+"label": "Screener",
+"url": "https://www.screener.in/company/544805/"
 }
 ]
 },
@@ -3588,7 +3584,7 @@
 "surveillance": "",
 "thesis": "A 1998-founded maker of PET bottles, preforms and caps whose sales have grown about 66% a year for 3 years with margins rising to about 15%, and H1 FY27 nearly doubled profit. IPO money cut debt to about 0.35x equity.",
 "risk": "Growth is consuming working capital (negative CFO), and with about 100 shareholders the stock can be hard to trade.",
-"notes": "Standalone screener.in figures; price is the 30 Nov 2026 close (stored page copy). TTM sales and PAT computed from page figures (FY26 minus H1 FY26 plus H1 FY27); screener shows no TTM row. Half-year YoY = Sep 2026 vs Sep 2025. FII, pledge and 1y return not shown; shareholding only for Jun and Sep 2026 (promoter unchanged at 69.24%), so 1-year changes are null. IPO: Rs 18 Cr fixed-price issue, 17-19 Jun 2026, listed at Rs 114.50 (+7.32%) per 5paisa. No ASM/GSM status found.",
+"notes": "No newer price found. Screener cache (retrieved 2026-12-02) shows Rs 198 '30 Nov - close price' (mcap 103 Cr, P/E 17.1, High/Low 207/100), which is older than the last known 207.9 on 2026-12-08. The consolidated screener page had a blank header. Stockanalysis cache is from Nov 3 (190.10). The latest results column is Sep 2026; nothing newer.",
 "flags": [
 "CFO negative Rs -3.77 Cr in FY26; 3-year CFO Rs -3.0 Cr vs PAT Rs 7.76 Cr",
 "Only 101 shareholders (Sep 2026, down from 183 in Jun 2026), so very thin float and liquidity"
@@ -3605,24 +3601,12 @@
 ],
 "sources": [
 {
-"label": "Screener.in - Diksha Polymers",
+"label": "Screener",
 "url": "https://www.screener.in/company/544798/"
 },
 {
-"label": "5paisa - Diksha Polymers listing",
-"url": "https://www.5paisa.com/news/diksha-polymers-ipo-listing"
-},
-{
-"label": "Chittorgarh - Diksha Polymers IPO",
-"url": "https://www.chittorgarh.com/ipo_news/diksha-polymers-ipo/2568/"
-},
-{
-"label": "Screener screen MCap < 200",
-"url": "https://www.screener.in/screens/6361/mcap-with-less-than-200"
-},
-{
-"label": "Business Standard",
-"url": "https://www.business-standard.com/markets/diksha-polymers-ltd-share-price-95793.html"
+"label": "StockAnalysis",
+"url": "https://stockanalysis.com/quote/bom/544798/"
 }
 ]
 },
@@ -3804,8 +3788,8 @@
 "expUp1Pct": 37.9,
 "expUpLPct": 99.4,
 "model": "microcap-brain v1",
-"priceNow": 59.8,
-"retPct": 0.0
+"priceNow": 58.8,
+"retPct": -1.67
 },
 {
 "sym": "544843",
@@ -3818,8 +3802,8 @@
 "expUp1Pct": 37.9,
 "expUpLPct": 99.4,
 "model": "microcap-brain v1",
-"priceNow": 73.9,
-"retPct": 0.0
+"priceNow": 72.2,
+"retPct": -2.3
 },
 {
 "sym": "544546",
