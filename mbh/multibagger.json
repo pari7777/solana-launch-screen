@@ -19,10 +19,10 @@
 },
 "model": "mbh v1",
 "asOf": "2026-12-15",
-"scan": "Morning 15 Dec (prices as of 09:32-09:51 IST / 14 Dec close)",
-"notes": "Morning light refresh: SME prices copied from SME scan; main-board stocks not refreshed (Close scan only).",
+"scan": "Midday 15 Dec (prices as of 10:18-12:50 IST for SME names; main-board names not refreshed)",
+"notes": "Midday: SME prices/flags copied from SME scan; no new candidates.",
 "by": "Claude multibagger scan",
-"updatedAt": "2026-12-15T04:30:56Z"
+"updatedAt": "2026-12-15T07:30:30Z"
 },
 "winners": [
 {
@@ -2234,9 +2234,9 @@
 "sector": "Aviation - private jet charter",
 "listed": "2025-08-08",
 "issuePrice": null,
-"price": 565.0,
+"price": 578.0,
 "priceAsOf": "2026-12-15",
-"chg1dPct": -0.01,
+"chg1dPct": 2.29,
 "ret1mPct": 0.01,
 "ret3mPct": null,
 "ret6mPct": null,
@@ -2316,7 +2316,7 @@
 "url": "https://dhan.co/stocks/flysbs-aviation-ltd-share-price/"
 }
 ],
-"likeness": 81.3,
+"likeness": 81.4,
 "parts": {
 "growth": 8.4,
 "quality": 9.5,
@@ -2325,7 +2325,7 @@
 "owners": 6.7,
 "value": 10.0,
 "theme": null,
-"trend": 9.7
+"trend": 9.8
 },
 "dataPct": 80,
 "opRisk": 0,
@@ -2333,7 +2333,7 @@
 "opWhy": [],
 "orderBookToSales": null,
 "verdict": "Candidate",
-"potential2yPct": 59.9,
+"potential2yPct": 60.0,
 "rank": 9
 },
 {
@@ -2560,9 +2560,9 @@
 "sector": "EPC / turnkey construction",
 "listed": "2024-08-06",
 "issuePrice": null,
-"price": 331.0,
+"price": 330.0,
 "priceAsOf": "2026-12-15",
-"chg1dPct": -1.47,
+"chg1dPct": -1.77,
 "ret1mPct": -4.5,
 "ret3mPct": -22.95,
 "ret6mPct": -3.74,
@@ -2644,7 +2644,7 @@
 "url": "https://www.indmoney.com/stocks/sathlokhar-synergys-eandc-global-ltd-share-price"
 }
 ],
-"likeness": 79.3,
+"likeness": 79.2,
 "parts": {
 "growth": 10.0,
 "quality": 6.8,
@@ -2653,7 +2653,7 @@
 "owners": 8.9,
 "value": 10.0,
 "theme": null,
-"trend": 5.0
+"trend": 4.9
 },
 "dataPct": 80,
 "opRisk": 5,
@@ -2663,7 +2663,7 @@
 ],
 "orderBookToSales": null,
 "verdict": "Candidate",
-"potential2yPct": 56.6,
+"potential2yPct": 56.5,
 "rank": 12
 },
 {
@@ -2985,9 +2985,9 @@
 "sector": "Cinema exhibition",
 "listed": "2025-08-14",
 "issuePrice": 177,
-"price": 216.5,
-"priceAsOf": "2026-12-14",
-"chg1dPct": -1.19,
+"price": 221.65,
+"priceAsOf": "2026-12-15",
+"chg1dPct": -1.49,
 "ret1mPct": -5.21,
 "ret3mPct": null,
 "ret6mPct": null,
@@ -3060,7 +3060,7 @@
 "url": "https://groww.in/stocks/connplex-cinemas-ltd"
 }
 ],
-"likeness": 76.6,
+"likeness": 76.9,
 "parts": {
 "growth": 7.8,
 "quality": 8.0,
@@ -3069,7 +3069,7 @@
 "owners": 8.7,
 "value": 10.0,
 "theme": null,
-"trend": 4.8
+"trend": 5.4
 },
 "dataPct": 80,
 "opRisk": 5,
@@ -3079,7 +3079,7 @@
 ],
 "orderBookToSales": null,
 "verdict": "Candidate",
-"potential2yPct": 43.9,
+"potential2yPct": 44.3,
 "rank": 16
 },
 {
@@ -3195,9 +3195,9 @@
 "sector": "Pharma excipients (MCC)",
 "listed": "2023-12-15",
 "issuePrice": 140,
-"price": 564.95,
-"priceAsOf": "2026-12-14",
-"chg1dPct": -0.83,
+"price": 553.85,
+"priceAsOf": "2026-12-15",
+"chg1dPct": -1.65,
 "ret1mPct": -5.67,
 "ret3mPct": -21.12,
 "ret6mPct": 15.06,
@@ -3278,7 +3278,7 @@
 "url": "https://upstox.com/stocks/accent-microcell-limited-share-price/"
 }
 ],
-"likeness": 74.0,
+"likeness": 73.9,
 "parts": {
 "growth": 6.4,
 "quality": 7.7,
@@ -3295,7 +3295,7 @@
 "opWhy": [],
 "orderBookToSales": null,
 "verdict": "Candidate",
-"potential2yPct": 48.6,
+"potential2yPct": 48.5,
 "rank": 18
 },
 {
@@ -3307,9 +3307,9 @@
 "sector": "Solar EPC / RESCO",
 "listed": "2023-08-11",
 "issuePrice": 118,
-"price": 185.15,
-"priceAsOf": "2026-12-14",
-"chg1dPct": -0.72,
+"price": 185.5,
+"priceAsOf": "2026-12-15",
+"chg1dPct": 2.43,
 "ret1mPct": -23.09,
 "ret3mPct": -23.85,
 "ret6mPct": -42.41,
@@ -3420,6 +3420,111 @@
 "rank": 19
 },
 {
+"sym": "MAXENGS",
+"name": "Maxwell Engineering Solutions Ltd",
+"exchange": "NSE SME",
+"board": "SME",
+"series": null,
+"sector": "Precision components for pelletizing systems",
+"listed": "2026-11-06",
+"issuePrice": 158,
+"price": 350.0,
+"priceAsOf": "2026-12-15",
+"chg1dPct": -0.85,
+"ret1mPct": null,
+"ret3mPct": null,
+"ret6mPct": null,
+"ret1yPct": null,
+"ret3yPct": null,
+"high52": 404.0,
+"low52": 242.55,
+"mcapCr": 507,
+"pe": 41.4,
+"industryPe": null,
+"roe": 62.6,
+"roce": 49.0,
+"debtEquity": 0.67,
+"salesGrowthTtmPct": 33,
+"profitGrowthTtmPct": 29,
+"salesGrowth3yPct": 41.38,
+"profitGrowth3yPct": 272,
+"opmPct": 52,
+"cfoPositive": true,
+"salesCr": null,
+"orderBookCr": null,
+"orderBookAsOf": null,
+"promoterPct": 71.36,
+"promoterChgPts": null,
+"fiiPct": 3.42,
+"diiPct": 8.44,
+"pledgePct": null,
+"shareholders": 1095,
+"shareholdersChgPct": null,
+"volume": null,
+"deliveryPct": null,
+"tradedValueCr": null,
+"surveillance": "",
+"tailwind": "",
+"migration": "",
+"upperCircuits1m": null,
+"prefAllotment": "",
+"sebiAction": "",
+"opSignals": [],
+"flags": [
+"Newly listed (6 Nov 2026); price 370 is +134% over 158 issue price",
+"Short operating history: incorporated Sep 2022, own facility only since Jul 2025",
+"Debtor days rose 53 -> 73"
+],
+"thesis": "Niche maker of die plates, blades and cutter hubs for underwater pelletizing systems used in polymer compounding and plastics recycling, with 52% OPM and ~49% ROCE. IPO-funded machinery and building capex could expand capacity in a specialised, replacement-driven product line.",
+"risk": "Very small revenue base (about 31 Cr in FY26) and a short track record; at ~41x earnings after a 134% rise from issue, any slowdown would hurt the price.",
+"notes": "From the SME Stock Picks scan (call there: WATCH). Order book, theme and operator checks not yet researched for this page. ote; https://tapetide.com/stocks/MAXENGS.md); partial-day volume so far 2,400 shares — volume/traded value fields kept at last full session. | Close 14 Dec: No 14 Dec close found; latest seen was 359.20 (-2.93%, vol 71,200) on 11 Dec 3:29 PM (Dhan); 52w 404.00/158.00 per Dhan (low = IPO-era figure).",
+"sources": [
+{
+"label": "Screener MAXENGS",
+"url": "https://www.screener.in/company/MAXENGS/"
+},
+{
+"label": "Tapetide MAXENGS",
+"url": "https://tapetide.com/stocks/MAXENGS.md"
+},
+{
+"label": "Chittorgarh Maxwell Engineering IPO",
+"url": "https://www.chittorgarh.com/ipo/maxwell-engineering-solutions-ipo/2704/"
+},
+{
+"label": "Wright Research ASM/GSM list (17 Nov 2026)",
+"url": "https://www.wrightresearch.in/stocks/asm-gsm-list/"
+},
+{
+"label": "Angel One",
+"url": "https://www.angelone.in/stocks/maxwell-engineering-solutions-ltd"
+},
+{
+"label": "Dhan quote",
+"url": "https://dhan.co/stocks/maxwell-engineering-solutions-ltd-share-price/"
+}
+],
+"likeness": 73.0,
+"parts": {
+"growth": 6.6,
+"quality": 9.3,
+"orders": null,
+"size": 10,
+"owners": 10.0,
+"value": 3.8,
+"theme": null,
+"trend": 9.1
+},
+"dataPct": 80,
+"opRisk": 0,
+"opLevel": "Low",
+"opWhy": [],
+"orderBookToSales": null,
+"verdict": "Candidate",
+"potential2yPct": 6.9,
+"rank": 20
+},
+{
 "sym": "544291",
 "name": "Rajesh Power Services Ltd",
 "exchange": "BSE SME",
@@ -3528,111 +3633,6 @@
 "orderBookToSales": null,
 "verdict": "Candidate",
 "potential2yPct": 39.2,
-"rank": 20
-},
-{
-"sym": "MAXENGS",
-"name": "Maxwell Engineering Solutions Ltd",
-"exchange": "NSE SME",
-"board": "SME",
-"series": null,
-"sector": "Precision components for pelletizing systems",
-"listed": "2026-11-06",
-"issuePrice": 158,
-"price": 365.95,
-"priceAsOf": "2026-12-14",
-"chg1dPct": 1.88,
-"ret1mPct": null,
-"ret3mPct": null,
-"ret6mPct": null,
-"ret1yPct": null,
-"ret3yPct": null,
-"high52": 404.0,
-"low52": 242.55,
-"mcapCr": 507,
-"pe": 41.4,
-"industryPe": null,
-"roe": 62.6,
-"roce": 49.0,
-"debtEquity": 0.67,
-"salesGrowthTtmPct": 33,
-"profitGrowthTtmPct": 29,
-"salesGrowth3yPct": 41.38,
-"profitGrowth3yPct": 272,
-"opmPct": 52,
-"cfoPositive": true,
-"salesCr": null,
-"orderBookCr": null,
-"orderBookAsOf": null,
-"promoterPct": 71.36,
-"promoterChgPts": null,
-"fiiPct": 3.42,
-"diiPct": 8.44,
-"pledgePct": null,
-"shareholders": 1095,
-"shareholdersChgPct": null,
-"volume": null,
-"deliveryPct": null,
-"tradedValueCr": null,
-"surveillance": "",
-"tailwind": "",
-"migration": "",
-"upperCircuits1m": null,
-"prefAllotment": "",
-"sebiAction": "",
-"opSignals": [],
-"flags": [
-"Newly listed (6 Nov 2026); price 370 is +134% over 158 issue price",
-"Short operating history: incorporated Sep 2022, own facility only since Jul 2025",
-"Debtor days rose 53 -> 73"
-],
-"thesis": "Niche maker of die plates, blades and cutter hubs for underwater pelletizing systems used in polymer compounding and plastics recycling, with 52% OPM and ~49% ROCE. IPO-funded machinery and building capex could expand capacity in a specialised, replacement-driven product line.",
-"risk": "Very small revenue base (about 31 Cr in FY26) and a short track record; at ~41x earnings after a 134% rise from issue, any slowdown would hurt the price.",
-"notes": "From the SME Stock Picks scan (call there: WATCH). Order book, theme and operator checks not yet researched for this page. ote; https://tapetide.com/stocks/MAXENGS.md); partial-day volume so far 2,400 shares — volume/traded value fields kept at last full session. | Close 14 Dec: No 14 Dec close found; latest seen was 359.20 (-2.93%, vol 71,200) on 11 Dec 3:29 PM (Dhan); 52w 404.00/158.00 per Dhan (low = IPO-era figure).",
-"sources": [
-{
-"label": "Screener MAXENGS",
-"url": "https://www.screener.in/company/MAXENGS/"
-},
-{
-"label": "Tapetide MAXENGS",
-"url": "https://tapetide.com/stocks/MAXENGS.md"
-},
-{
-"label": "Chittorgarh Maxwell Engineering IPO",
-"url": "https://www.chittorgarh.com/ipo/maxwell-engineering-solutions-ipo/2704/"
-},
-{
-"label": "Wright Research ASM/GSM list (17 Nov 2026)",
-"url": "https://www.wrightresearch.in/stocks/asm-gsm-list/"
-},
-{
-"label": "Angel One",
-"url": "https://www.angelone.in/stocks/maxwell-engineering-solutions-ltd"
-},
-{
-"label": "Dhan quote",
-"url": "https://dhan.co/stocks/maxwell-engineering-solutions-ltd-share-price/"
-}
-],
-"likeness": 72.2,
-"parts": {
-"growth": 6.6,
-"quality": 9.3,
-"orders": null,
-"size": 10,
-"owners": 10.0,
-"value": 3.8,
-"theme": null,
-"trend": 7.7
-},
-"dataPct": 80,
-"opRisk": 0,
-"opLevel": "Low",
-"opWhy": [],
-"orderBookToSales": null,
-"verdict": "Candidate",
-"potential2yPct": 6.3,
 "rank": 21
 },
 {
@@ -4014,6 +4014,119 @@
 "rank": 25
 },
 {
+"sym": "DANISH",
+"name": "Danish Power Ltd",
+"exchange": "NSE SME",
+"board": "SME",
+"series": null,
+"sector": "Transformers / electrical equipment",
+"listed": "2024-10-29",
+"issuePrice": 380,
+"price": 908.0,
+"priceAsOf": "2026-12-15",
+"chg1dPct": -1.23,
+"ret1mPct": -8.05,
+"ret3mPct": 3.27,
+"ret6mPct": -0.45,
+"ret1yPct": 46.12,
+"ret3yPct": null,
+"high52": 1094.9,
+"low52": 550.5,
+"mcapCr": 1776.4,
+"pe": 22.1,
+"industryPe": null,
+"roe": 17.1,
+"roce": 22.5,
+"debtEquity": 0.03,
+"salesGrowthTtmPct": 27,
+"profitGrowthTtmPct": 20,
+"salesGrowth3yPct": 40,
+"profitGrowth3yPct": 101,
+"opmPct": 17,
+"cfoPositive": true,
+"salesCr": null,
+"orderBookCr": null,
+"orderBookAsOf": null,
+"promoterPct": 73.62,
+"promoterChgPts": 0.0,
+"fiiPct": 0.22,
+"diiPct": 4.34,
+"pledgePct": null,
+"shareholders": 4943,
+"shareholdersChgPct": -16.49,
+"volume": 19950,
+"deliveryPct": 87.3,
+"tradedValueCr": 1.8354,
+"surveillance": "",
+"tailwind": "",
+"migration": "",
+"upperCircuits1m": null,
+"prefAllotment": "",
+"sebiAction": "",
+"opSignals": [],
+"flags": [],
+"thesis": "Jaipur transformer maker focused on solar and wind projects plus substation automation; sales rose from 188 Cr (FY23) to 521 Cr (FY26) and profit from 9 Cr to 70 Cr. Almost debt-free, with renewable capacity additions driving transformer demand.",
+"risk": "Dependence on renewable project cycles and commodity (copper/steel) input costs; operating cash flow was negative in FY25.",
+"notes": "From the SME Stock Picks scan (call there: BUY · long term). Order book, theme and operator checks not yet researched for this page. ,650 shares — volume/traded value fields kept at last full session. | Close 14 Dec: 14 Dec: Business Today quote 920.00 (-7.00, -0.76%) dated Dec 14 (no time); volume not refreshed (BT shows 19,950, which matches 5paisa's prior-session figure); delivery % not found (tapetide/screener fetch blocked).",
+"sources": [
+{
+"label": "Screener",
+"url": "https://www.screener.in/company/DANISH/"
+},
+{
+"label": "5paisa",
+"url": "https://www.5paisa.com/stocks/danish-share-price"
+},
+{
+"label": "Tapetide top deliveries",
+"url": "https://tapetide.com/insight/top-deliveries?cap=sme"
+},
+{
+"label": "Tapetide",
+"url": "https://tapetide.com/stocks/DANISH.md"
+},
+{
+"label": "5paisa IPO",
+"url": "https://www.5paisa.com/sme-ipo/danish-power-ltd-ipo"
+},
+{
+"label": "Dhan",
+"url": "https://dhan.co/stocks/danish-power-ltd-share-price/"
+},
+{
+"label": "Multibagg (order)",
+"url": "https://www.multibagg.ai/market-pulse/articles/danish-power-transformer-orders-cmxf96ody000e2mljdbikzbr3"
+},
+{
+"label": "Midday quote 14 Dec",
+"url": "https://www.indmoney.com/stocks/danish-power-ltd-share-price/technical-analysis"
+},
+{
+"label": "Business Today quote",
+"url": "https://www.businesstoday.in/stocks/danish-power-ltd-danish-share-price-454985"
+}
+],
+"likeness": 68.6,
+"parts": {
+"growth": 6.0,
+"quality": 7.5,
+"orders": null,
+"size": 7,
+"owners": 10.0,
+"value": 6.0,
+"theme": null,
+"trend": 9.2
+},
+"dataPct": 80,
+"opRisk": 0,
+"opLevel": "Low",
+"opWhy": [],
+"orderBookToSales": null,
+"verdict": "Watch",
+"potential2yPct": 19.7,
+"rank": 26
+},
+{
 "sym": "SUPREMEPWR",
 "name": "Supreme Power Equipment Ltd",
 "exchange": "NSE SME",
@@ -4100,119 +4213,6 @@
 "orderBookToSales": 2.39,
 "verdict": "Watch",
 "potential2yPct": 17.6,
-"rank": 26
-},
-{
-"sym": "DANISH",
-"name": "Danish Power Ltd",
-"exchange": "NSE SME",
-"board": "SME",
-"series": null,
-"sector": "Transformers / electrical equipment",
-"listed": "2024-10-29",
-"issuePrice": 380,
-"price": 920.0,
-"priceAsOf": "2026-12-14",
-"chg1dPct": -0.76,
-"ret1mPct": -8.05,
-"ret3mPct": 3.27,
-"ret6mPct": -0.45,
-"ret1yPct": 46.12,
-"ret3yPct": null,
-"high52": 1094.9,
-"low52": 550.5,
-"mcapCr": 1776.4,
-"pe": 22.1,
-"industryPe": null,
-"roe": 17.1,
-"roce": 22.5,
-"debtEquity": 0.03,
-"salesGrowthTtmPct": 27,
-"profitGrowthTtmPct": 20,
-"salesGrowth3yPct": 40,
-"profitGrowth3yPct": 101,
-"opmPct": 17,
-"cfoPositive": true,
-"salesCr": null,
-"orderBookCr": null,
-"orderBookAsOf": null,
-"promoterPct": 73.62,
-"promoterChgPts": 0.0,
-"fiiPct": 0.22,
-"diiPct": 4.34,
-"pledgePct": null,
-"shareholders": 4943,
-"shareholdersChgPct": -16.49,
-"volume": 19950,
-"deliveryPct": 87.3,
-"tradedValueCr": 1.8354,
-"surveillance": "",
-"tailwind": "",
-"migration": "",
-"upperCircuits1m": null,
-"prefAllotment": "",
-"sebiAction": "",
-"opSignals": [],
-"flags": [],
-"thesis": "Jaipur transformer maker focused on solar and wind projects plus substation automation; sales rose from 188 Cr (FY23) to 521 Cr (FY26) and profit from 9 Cr to 70 Cr. Almost debt-free, with renewable capacity additions driving transformer demand.",
-"risk": "Dependence on renewable project cycles and commodity (copper/steel) input costs; operating cash flow was negative in FY25.",
-"notes": "From the SME Stock Picks scan (call there: BUY · long term). Order book, theme and operator checks not yet researched for this page. ,650 shares — volume/traded value fields kept at last full session. | Close 14 Dec: 14 Dec: Business Today quote 920.00 (-7.00, -0.76%) dated Dec 14 (no time); volume not refreshed (BT shows 19,950, which matches 5paisa's prior-session figure); delivery % not found (tapetide/screener fetch blocked).",
-"sources": [
-{
-"label": "Screener",
-"url": "https://www.screener.in/company/DANISH/"
-},
-{
-"label": "5paisa",
-"url": "https://www.5paisa.com/stocks/danish-share-price"
-},
-{
-"label": "Tapetide top deliveries",
-"url": "https://tapetide.com/insight/top-deliveries?cap=sme"
-},
-{
-"label": "Tapetide",
-"url": "https://tapetide.com/stocks/DANISH.md"
-},
-{
-"label": "5paisa IPO",
-"url": "https://www.5paisa.com/sme-ipo/danish-power-ltd-ipo"
-},
-{
-"label": "Dhan",
-"url": "https://dhan.co/stocks/danish-power-ltd-share-price/"
-},
-{
-"label": "Multibagg (order)",
-"url": "https://www.multibagg.ai/market-pulse/articles/danish-power-transformer-orders-cmxf96ody000e2mljdbikzbr3"
-},
-{
-"label": "Midday quote 14 Dec",
-"url": "https://www.indmoney.com/stocks/danish-power-ltd-share-price/technical-analysis"
-},
-{
-"label": "Business Today quote",
-"url": "https://www.businesstoday.in/stocks/danish-power-ltd-danish-share-price-454985"
-}
-],
-"likeness": 68.4,
-"parts": {
-"growth": 6.0,
-"quality": 7.5,
-"orders": null,
-"size": 7,
-"owners": 10.0,
-"value": 6.0,
-"theme": null,
-"trend": 8.9
-},
-"dataPct": 80,
-"opRisk": 0,
-"opLevel": "Low",
-"opWhy": [],
-"orderBookToSales": null,
-"verdict": "Watch",
-"potential2yPct": 19.6,
 "rank": 27
 },
 {
@@ -5160,9 +5160,9 @@
 "trend": 9.6
 },
 "model": "mbh v1",
-"priceNow": 565.0,
+"priceNow": 578.0,
 "asOf": "2026-12-15",
-"retPct": 0.44,
+"retPct": 2.75,
 "open": true
 },
 {
@@ -5232,9 +5232,9 @@
 "trend": 5.4
 },
 "model": "mbh v1",
-"priceNow": 331.0,
+"priceNow": 330.0,
 "asOf": "2026-12-15",
-"retPct": -1.47,
+"retPct": -1.77,
 "open": true
 },
 {
@@ -5328,9 +5328,9 @@
 "trend": 4.8
 },
 "model": "mbh v1",
-"priceNow": 216.5,
-"asOf": "2026-12-14",
-"retPct": 0.0,
+"priceNow": 221.65,
+"asOf": "2026-12-15",
+"retPct": 2.38,
 "open": true
 },
 {
@@ -5376,9 +5376,9 @@
 "trend": 9.8
 },
 "model": "mbh v1",
-"priceNow": 564.95,
-"asOf": "2026-12-14",
-"retPct": 0.0,
+"priceNow": 553.85,
+"asOf": "2026-12-15",
+"retPct": -1.96,
 "open": true
 },
 {
@@ -5400,9 +5400,9 @@
 "trend": 2.2
 },
 "model": "mbh v1",
-"priceNow": 185.15,
-"asOf": "2026-12-14",
-"retPct": 0.0,
+"priceNow": 185.5,
+"asOf": "2026-12-15",
+"retPct": 0.19,
 "open": true
 },
 {
@@ -5448,9 +5448,9 @@
 "trend": 7.7
 },
 "model": "mbh v1",
-"priceNow": 365.95,
-"asOf": "2026-12-14",
-"retPct": 0.0,
+"priceNow": 350.0,
+"asOf": "2026-12-15",
+"retPct": -4.36,
 "open": true
 },
 {
