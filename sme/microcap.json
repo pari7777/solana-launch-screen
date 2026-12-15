@@ -1,17 +1,17 @@
 {
 "meta": {
 "track": {
-"picks": 10,
+"picks": 12,
 "graded": 0,
 "avgRetPct": null,
 "winRatePct": null
 },
 "model": "microcap-brain v1",
-"updatedAt": "2026-12-15T17:16:37Z",
+"updatedAt": "2026-12-15T23:17:05Z",
 "by": "Claude small-cap scan",
-"notes": "Deep run: full refresh of 8 (Airpro, Vectras, Black Opal, Robokidz, Qualiance, Kheria, Paluck, Himalaya Nutravedics); added 4 new (Party Cruisers, Positron Energy, Shri Techtex, Jay Ambe Supermarkets); none removed. New red flags: Vectras and Himalaya negative operating cash flow, Qualiance first-half sales and profit down.",
+"notes": "Deep run: full refresh of 8 (Shantidoot, Integrity, Krupalu, Shri Techtex, Diksha, Jay Ambe, PDP Shipping, Marushika); added 5 new (WSFX Global Pay, Shakti Polytarp, Teja Engineering, Green Asia Impex, Gujarat Containers); none removed. Shantidoot FY26 figures differ between screener and news; Krupalu P/E and TTM growth left blank (looked inconsistent).",
 "universe": "NSE/BSE main board and SME companies under ₹200 Cr",
-"scan": "Deep run 15 Dec 22:41 IST"
+"scan": "Deep run 16 Dec 04:41 IST"
 },
 "stocks": [
 {
@@ -519,7 +519,7 @@
 "debtEquity": 0.01,
 "cfo3yCr": 8.44,
 "pat3yCr": 10.96,
-"debtorDays": 134,
+"debtorDays": 111.71,
 "wcDays": 93.94,
 "promoterPct": 72.07,
 "promoterChgPts": 0,
@@ -534,28 +534,29 @@
 "sym": "543598",
 "name": "Shantidoot Infra Services Ltd",
 "exchange": "BSE SME",
-"sector": "Realty / Construction (Bihar)",
+"sector": "Realty / Construction (residential & commercial projects, Bihar)",
 "priceAsOf": "2026-11-23",
 "listedSince": "2022",
 "surveillance": "",
-"thesis": "Bihar-focused construction contractor/developer that scaled sales from ~10 Cr to 25-30 Cr with high ROE and almost no debt; recent quarters show sales of 27-29 Cr per quarter.",
-"risk": "Latest quarter shows near-zero profit and the stock is richly valued and thinly traded, so price can move violently on little volume.",
-"notes": "No newer price found. Screener (cache retrieved 2026-11-30) still shows Rs 532 '23 Nov - close price' (mcap 95.7 Cr, P/E 25.4, High/Low 594/152, 1y CAGR 75%), which is not newer than the last known date. The alternate screener id page was an even older cache (22 Oct). Research360 page did not load data. The latest results column is Sep 2026; nothing newer.",
+"thesis": "Bihar-focused construction/real-estate contractor whose quarterly sales rose to ~27-29 Cr in Jun/Sep 2026 vs 17.6 Cr a year earlier, with high historic ROE and almost no debt; a proposed rise in authorised capital (Rs 3 Cr to 13 Cr) may fund growth.",
+"risk": "Profitability fell sharply in the latest quarter and reported annual figures conflict across sources, in a highly illiquid SME stock.",
+"notes": "Screener figures appear standalone (announcements say standalone). Price is the 23 Nov 2026 close from a stored Screener copy. No TTM P&L column on Screener, so salesTtmCr/patTtmCr not found; TTM growth (-17%) appears to be FY26 vs FY25. Quarter YoY = Sep 2026 vs Sep 2025 quarter. Latest balance sheet shown is Sep 2025 (D/E 0.06/11.69). FY26 debtor/WC days blank; FY25 values used. FII/DII/pledge not shown. Screener FY26 numbers conflict with news reports of the filed FY26 result (45.02 Cr revenue, 1.43 Cr PAT). No ASM/GSM or SEBI news found in one search. Listed 2022 (SME IPO prospectus Sep 2022).",
 "flags": [
-"Sep 2026 quarter net profit 0.01 Cr on 28.66 Cr sales; OPM collapsed to 2.48% (from 10.2% Sep 2025, 8.2% Jun 2026)",
-"FY26 sales -17% (30.19 -> 25.13 Cr) and PAT -17% (5.31 -> 4.41 Cr)",
-"Trades at 7.8x book after 75% 1y rise; last price 23 Nov 2026 at -5% (circuit), only 62 shareholders - very illiquid",
-"Debtor days up from 87.2 to 134"
+"Screener FY26 (sales 25.13 Cr, PAT 4.41 Cr) disagrees with FY26 result reported in news (revenue Rs 4,501.81 lakh, PAT Rs 143.55 lakh, EPS 7.98, May 2026)",
+"Sep 2026 quarter OPM fell to 2.48% and PAT to 0.01 Cr vs 0.65 Cr a year earlier",
+"Debtor days jumped from 15.7 (FY24) to 111.7 (FY25)",
+"Only 62 shareholders: extremely thin float/liquidity",
+"Trades at ~7.8x book value"
 ],
 "pros": [
-"Almost debt free",
+"Almost debt free (borrowings 0.06 Cr, Sep 2025)",
 "3-year ROE 46%",
-"FY26 operating cash flow 5.67 Cr exceeded PAT 4.41 Cr"
+"Sales 3y CAGR 37%"
 ],
 "cons": [
-"Price 7.8x book value",
-"Latest-quarter margin collapse",
-"Extremely thin shareholder base / trading"
+"Margin collapse in Sep 2026 quarter (OPM 2.48%)",
+"Debtor days up to ~112",
+"Price ~7.8x book; tiny shareholder base"
 ],
 "sources": [
 {
@@ -563,8 +564,16 @@
 "url": "https://www.screener.in/company/543598/"
 },
 {
-"label": "Screener (id)",
+"label": "Screener (id page)",
 "url": "https://www.screener.in/company/id/1275295/"
+},
+{
+"label": "Whalesbook FY26 result",
+"url": "https://www.whalesbook.com/corporate-news/English/industrial-goodsservices/Shantidoot-Infra-Services-Posts-Rs-143-Cr-Profit-Boosts-Share-Capital/6a1204b02fc5dcd6d8439fa0"
+},
+{
+"label": "BSE SME prospectus",
+"url": "https://www.bseindia.com/corporates/download/318655/SME_IPO%20Open/01.%20Prospectus_Shantidoot_20220901203343.pdf"
 }
 ]
 },
@@ -1361,11 +1370,11 @@
 ]
 },
 {
-"price": 88.95,
+"price": 89.0,
 "mcapCr": 26.5,
-"pe": 10.1,
+"pe": 9.73,
 "bookValue": 74.9,
-"divYieldPct": 1.63,
+"divYieldPct": 1.69,
 "roce": 9.51,
 "roe": 6.44,
 "opmPct": 6.71,
@@ -1380,8 +1389,8 @@
 "debtEquity": 0.03,
 "cfo3yCr": 1.39,
 "pat3yCr": 5.68,
-"debtorDays": 71.0,
-"wcDays": 67.6,
+"debtorDays": 71.03,
+"wcDays": 67.63,
 "promoterPct": 71.02,
 "promoterChgPts": 1.41,
 "pledgePct": null,
@@ -1390,42 +1399,42 @@
 "shareholders": 405,
 "shareholdersChgPct": -12.0,
 "high52": 109,
-"low52": 46.0,
-"ret1yPct": 47,
+"low52": 46,
+"ret1yPct": 37,
 "sym": "544378",
 "name": "PDP Shipping & Projects Ltd",
 "exchange": "BSE SME",
-"sector": "Transport Services - Logistics Solution Provider",
+"sector": "Transport Services / Logistics",
 "priceAsOf": "2026-12-09",
 "listedSince": "2025",
 "surveillance": "",
-"thesis": "Logistics revenue more than doubled in the Sep 2026 half (33.1 Cr vs 12.7 Cr) with OPM recovering to 10.4%, and promoters have been buying shares in the open market.",
-"risk": "Margins have been volatile (4.4% to 21.5% across halves) and receivables/working capital are lengthening, so the H1 jump may not hold or convert to cash.",
-"notes": "No newer price found. Screener cache (retrieved 2026-12-05) shows Rs 92.1 '04 Dec - close price' (mcap 27.4 Cr, P/E 10.1, High/Low 109/46, 1y CAGR 47%), which is older than the last known 88.95 on 2026-12-09. The consolidated page had a blank header. Stockanalysis statistics cache is from Nov 20 (92.00). The latest results column is Sep 2026; nothing newer.",
+"thesis": "Debt-free logistics firm whose H1 FY27 sales (33 Cr) exceeded all of FY26, at under 10x earnings; promoters have been raising their stake.",
+"risk": "Project-logistics revenue and margins are lumpy, and rising receivables have pushed operating cash flow negative.",
+"notes": "Screener (stored copy 2026-12-15); standalone/consolidated not stated (a consolidated URL also exists). FII/DII not shown on page. Promoter change vs Sep 2025 (69.61). Pledge not shown. Listed Mar 2025 (IPO Mar 10-12 2025; Business Standard reports 20% listing discount). Surveillance/adverse news not found (no dedicated search done).",
 "flags": [
-"Operating cash flow FY26 -1.64 Cr vs PAT 1.26 Cr",
-"Working capital days rose 39.1 (FY25) to 67.6 (FY26); debtor days ~71",
-"FY26 PAT fell ~40% to 1.26 Cr while sales rose ~28%; OPM fell 15.2% to 6.7%",
-"Shareholder count fell from 698 (Mar 2025) to 405 (Sep 2026)"
+"FY26 operating cash flow negative (-1.64 Cr) and OPM fell to 6.7% from 15.2%",
+"Debtor days jumped from 30 (FY24) to 71 (FY26); WC days from 0 to 68",
+"Shareholders fell from 698 (Mar 2025) to 405 (Sep 2026)",
+"Listed at ~20% discount to issue price in Mar 2025"
 ],
 "pros": [
-"Almost debt free (borrowings 0.72 Cr at Sep 2026)",
-"H1 FY27 sales 33.08 Cr vs 12.71 Cr a year earlier; PAT 2.38 Cr vs 0.92 Cr",
-"Promoter raising stake via open-market buys (69.61% to 71.02% in a year); pays dividend (yield 1.63%)"
+"Almost debt free (D/E 0.03)",
+"H1 FY27 sales 33.1 Cr, +160% YoY; profit +159%",
+"Trades ~1.2x book, P/E 9.7, pays dividend"
 ],
 "cons": [
-"Low ROE 6.4% / ROCE 9.5% last year",
-"3-yr profit growth -9%",
-"Debtor and working-capital days rising"
+"Lumpy, volatile margins (4%-22% by half)",
+"3y profit CAGR -9%",
+"Low ROE 6.4%"
 ],
 "sources": [
 {
-"label": "Screener",
+"label": "Screener PDP Shipping",
 "url": "https://www.screener.in/company/544378/"
 },
 {
-"label": "StockAnalysis",
-"url": "https://stockanalysis.com/quote/bom/544378/statistics/"
+"label": "Business Standard listing",
+"url": "https://www.business-standard.com/amp/markets/news/pdp-shipping-projects-ipo-listing-shares-list-at-20-discount-on-bse-sme-125031800195_1.html"
 }
 ]
 },
@@ -1610,30 +1619,28 @@
 "sym": "544509",
 "name": "Krupalu Metals Ltd",
 "exchange": "BSE SME",
-"sector": "Brass and copper products",
+"sector": "Industrial Products / Copper & brass sheets, strips, components",
 "priceAsOf": "2026-12-03",
 "listedSince": "2025",
 "surveillance": "",
-"thesis": "Jamnagar maker of brass and copper sheets, strips, rods and components whose H1 FY27 sales of 62.75 Cr matched all of FY26, so if the volume holds, earnings could be several times FY26.",
-"risk": "The sudden jump in sales and profit came with deeply negative operating cash flow and rising debt, so reported earnings may not turn into cash.",
-"notes": "No newer price found. Screener (cache retrieved 2026-12-15) shows Rs 28.5 '03 Dec - close price' (mcap 16.7 Cr, P/E 2.43, High/Low 56.6/22.8, 1y CAGR -49%). Stockanalysis shows 28.51 'At close: Dec 3, 2026' (checked Dec 12). The last trade appears to still be Dec 3, so the stock is illiquid with no newer trade. The latest results column is Sep 2026; nothing newer.",
+"thesis": "Gujarat brass/copper sheet and component maker whose H1 FY27 sales (62.75 Cr) matched full FY26 sales and whose profit has grown steadily (0.38 Cr FY22 to 2.77 Cr FY26).",
+"risk": "Growth is funded by working capital and debt, with persistently negative operating cash flow.",
+"notes": "Standalone/consolidated not stated. Price is the 03 Dec 2026 close from a stored Screener copy. Screener shows only the Sep 2026 period (H1 FY27: sales 62.75 Cr, PAT 2.88 Cr), so YoY was not found; no TTM row, so salesTtmCr/patTtmCr null. TTM growth (192%/1400%) and P/E 2.43 look computed inconsistently; treat with caution. D/E = 15.49/(5.87+18.12), Sep 2026. FII and pledge not shown. Listed BSE SME Sep 2025 at Rs 57.60. No ASM/GSM or SEBI news found. P/E and TTM growth on screener looked inconsistent; left blank this run.",
 "flags": [
-"FY26 operating cash flow -11.05 Cr vs PAT 2.77 Cr; 3y CFO -10.26 Cr vs PAT 6.47 Cr",
-"H1 FY27 sales 62.75 Cr roughly equal to all of FY26 (62.26 Cr); TTM profit growth shown as 1400% - verify",
-"Borrowings up from 8.37 Cr (FY25) to 15.49 Cr (Sep-26)",
-"Exchange sought clarification on price movement (29-Oct and reply 18-Nov-2026)",
-"Trades ~60% below Sep-2025 IPO price of Rs72; 1-year return -49%",
-"Working capital days rose 36 -> 86"
+"Operating cash flow -11.05 Cr in FY26 vs PAT 2.77 Cr; 3y CFO -10.26 Cr vs PAT 6.47 Cr",
+"Working capital days rose from 35.8 to 86.3; debtor days 16.8 to 39.3",
+"Borrowings rose to 15.49 Cr (Sep 2026) from 13.12 Cr",
+"Listed Sep 2025 at a ~20% discount; stock down 49% in 1 year"
 ],
 "pros": [
-"P/E 2.43 and price ~0.70x book",
-"3y ROE ~29.5%",
-"H1 FY27 PAT 2.88 Cr above full FY26 PAT 2.77 Cr"
+"Trades at ~0.7x book value",
+"3-year ROE 29.5%",
+"H1 FY27 sales 62.75 Cr already about equal to all of FY26 (62.26 Cr)"
 ],
 "cons": [
-"Thin margins (OPM ~7-8%)",
-"Heavy cash burn into working capital",
-"Illiquid: tiny mcap, 306 shareholders, last price 3-Dec"
+"Deeply negative operating cash flow",
+"Rising working capital and debt",
+"Screener P/E and TTM growth look distorted"
 ],
 "sources": [
 {
@@ -1641,8 +1648,12 @@
 "url": "https://www.screener.in/company/544509/"
 },
 {
-"label": "StockAnalysis",
-"url": "https://stockanalysis.com/quote/bom/544509/"
+"label": "Business Standard debut",
+"url": "https://www.business-standard.com/amp/markets/capital-market-news/bse-sme-krupalu-metals-hammered-down-on-debut-125091600934_1.html"
+},
+{
+"label": "5paisa listing",
+"url": "https://www.5paisa.com/index.php/news/krupalu-metals-ipo-listing"
 }
 ]
 },
@@ -2177,37 +2188,41 @@
 "sym": "INTEGRITY",
 "name": "Integrity Infrabuild Developers Ltd",
 "exchange": "NSE SME",
-"sector": "Construction / Civil Construction (Gujarat)",
+"sector": "Construction / Civil Construction",
 "priceAsOf": "2026-11-26",
 "listedSince": "2025",
 "surveillance": "",
-"thesis": "Gujarat Class-A civil contractor (roads, bridges, buildings) whose order execution has driven sales up ~5x in four years with H1 FY27 sales of 119 Cr vs 65 Cr.",
-"risk": "Low-margin contracting with negative FY26 operating cash flow means growth is consuming working capital and depends on government payment cycles.",
-"notes": "No newer price found. Both screener pages (id and INTEGRITY) still show Rs 190 '26 Nov - close price' (mcap 81.7 Cr, P/E 10.8, High/Low 205/105, 1y CAGR 36-37%), the same as the last known date. Research360 did not load quote data. The latest results column is Sep 2026; nothing newer.",
+"thesis": "Gujarat Class-A civil contractor whose half-year sales rose to 119 Cr in Sep 2026 from 65 Cr a year earlier, with ROE above 40% and moderate debt (D/E ~0.38).",
+"risk": "Thin contractor margins and negative FY26 operating cash flow mean growth is consuming working capital.",
+"notes": "Standalone (consolidated page falls back to standalone). Price is 26 Nov 2026 close from a stored Screener copy. Screener figures are rounded to whole crores, so half-year profit YoY (3 vs 2 Cr = +50%) is approximate. D/E = 13/(5+29), Sep 2026. CFO/PAT 3y = FY24-FY26. Promoter change vs Sep 2025. FII/DII/pledge not shown. Listed on NSE Emerge May 2025 (flat debut). No ASM/GSM or SEBI news found.",
 "flags": [
-"FY26 operating cash flow -8 Cr vs PAT 7 Cr; 3-year CFO 3 Cr vs PAT 11 Cr",
-"Working capital days swung from -22 (FY25) to 25 (FY26)",
+"Operating cash flow -8 Cr in FY26 despite PAT 7 Cr; 3y CFO 3 Cr vs PAT 11 Cr",
+"Working capital days swung from -22 (FY25) to +25 (FY26)",
 "H1 FY27 OPM fell to 6% from 9%",
-"Shareholder count fell 204 -> 143 (-29.9%) in a year; promoter stake diluted 72.09% -> 70.45%"
+"Promoter stake fell 72.09% to 70.45%; shareholders down from 204 to 143"
 ],
 "pros": [
-"Sales grew 33 -> 174 Cr FY22-FY26, TTM 228 Cr",
 "3-year ROE 45%",
+"Sales 3y CAGR 57%, TTM sales 228 Cr",
 "Low P/E 10.8"
 ],
 "cons": [
-"Weak cash conversion",
-"Thin margins (6-9%) typical of civil contracting",
-"No dividend despite profits"
+"Weak cash conversion (FY26 CFO -8 Cr)",
+"Margins thin and falling (6% in H1 FY27)",
+"No dividend; shareholder count shrinking"
 ],
 "sources": [
 {
-"label": "Screener (id)",
-"url": "https://www.screener.in/company/id/1285456/"
-},
-{
 "label": "Screener",
 "url": "https://www.screener.in/company/INTEGRITY/"
+},
+{
+"label": "Screener consolidated",
+"url": "https://www.screener.in/company/INTEGRITY/consolidated/"
+},
+{
+"label": "Business Standard listing",
+"url": "https://www.business-standard.com/amp/markets/news/integrity-infrabuild-developers-shares-make-flat-debut-on-nse-sme-platform-125052000257_1.html"
 }
 ]
 },
@@ -3004,8 +3019,8 @@
 "salesGrowthTtmPct": 37,
 "profitGrowth3yPct": 185,
 "profitGrowthTtmPct": 40,
-"qSalesYoYPct": 71.6,
-"qProfitYoYPct": 126.4,
+"qSalesYoYPct": 69.4,
+"qProfitYoYPct": 133.3,
 "debtEquity": 0.29,
 "cfo3yCr": -5,
 "pat3yCr": 17,
@@ -3024,37 +3039,37 @@
 "sym": "MARUSHIKA",
 "name": "Marushika Technology Ltd",
 "exchange": "NSE SME",
-"sector": "IT hardware / IT and telecom infrastructure, cybersecurity, data centres",
+"sector": "IT Hardware / IT and telecom infrastructure integration",
 "priceAsOf": "2026-12-10",
 "listedSince": "2026",
 "surveillance": "",
-"thesis": "An IT/telecom infrastructure integrator (data centres, smart cities, cybersecurity) growing sales ~47% a year with margins rising from 6% to 14%, and CFO turned slightly positive in FY26.",
-"risk": "Weak cash conversion and 181 debtor days mean reported growth could be absorbed by working capital or receivable write-offs.",
-"notes": "No price newer than 10 Dec (113) could be confirmed: screener standalone and consolidated pages were cached copies from 10 Dec; Tickertape copy dated 14 Oct 2026; TradingView shows 110.00 with no date ('No trades'), so not used. The 10 Dec header showed mcap 96.5 Cr, P/E 7.44, 52w 138/78.1, but these were not refreshed, so they are left null. Latest half-year: Sep 2026.",
+"thesis": "IT/telecom infrastructure integrator for data centres, cybersecurity and smart-city projects; sales and margins have risen fast and H1 FY27 sales were up ~69% YoY.",
+"risk": "Long receivable cycles with government/PSU clients mean growth consumes cash and depends on timely payment.",
+"notes": "Screener (stored copy 2026-12-12), standalone figures shown in whole crores (rounded), so half-year YoY % (83 vs 49 sales, 7 vs 3 profit) is imprecise. Only Mar 2026 and Sep 2026 shareholding shown, so 1y changes not available. Pledge not shown. Stock Price CAGR blank (listed Feb 2026 per IPO pages; IPO opened 12 Feb 2026). Surveillance/adverse news not found (no dedicated search done).",
 "flags": [
-"Cumulative operating cash flow FY24-26 is -5 Cr against 17 Cr reported profit",
-"Debtor days 181; working-capital days rose from ~61 to 112",
-"Listed Feb 2026 at Rs 120 and slipped below issue price; trades at 113",
-"Very few shareholders (183)"
+"Debtor days very high: 181 (FY26), 238-252 in FY23-24",
+"Operating cash flow negative or nil every year FY23-FY25; 3y CFO sum about -5 Cr vs PAT 17 Cr",
+"Working capital days rose from 46 to 112",
+"Borrowings rose from 7 Cr to 16 Cr in H1 FY27"
 ],
 "pros": [
-"Sales 3y CAGR 47%, TTM sales 151 Cr; H1 FY27 sales +72%, profit +126% YoY",
-"ROCE 34.6%, P/E 7.4; debt cut from 21 Cr to 7-16 Cr after IPO",
-"FII 5.6% and DII 8.6% holding"
+"Sales grew from 37 Cr (FY23) to 151 Cr TTM",
+"ROCE 34.6%, ROE 28.9%",
+"P/E 7.4"
 ],
 "cons": [
-"Profits not yet converting to cash",
-"Receivables-heavy project/supply business",
-"No dividend"
+"Very slow collections (debtor days 181)",
+"Profits not converting to cash",
+"Govt/PSU-dependent order flow"
 ],
 "sources": [
 {
-"label": "Screener",
+"label": "Screener Marushika Technology",
 "url": "https://www.screener.in/company/MARUSHIKA/"
 },
 {
-"label": "TradingView",
-"url": "https://in.tradingview.com/symbols/NSE-MARUSHIKA/"
+"label": "Chittorgarh IPO",
+"url": "https://www.chittorgarh.com/ipo/marushika-technology-ipo/2606/"
 }
 ]
 },
@@ -3567,8 +3582,8 @@
 ]
 },
 {
-"price": 207.9,
-"mcapCr": 108,
+"price": 198,
+"mcapCr": 103,
 "pe": 17.1,
 "bookValue": 54.8,
 "divYieldPct": 0,
@@ -3595,41 +3610,42 @@
 "diiPct": 7.07,
 "shareholders": 101,
 "shareholdersChgPct": null,
-"high52": 207.9,
-"low52": 100.05,
+"high52": 207,
+"low52": 100,
 "ret1yPct": null,
 "sym": "544798",
 "name": "Diksha Polymers Ltd",
 "exchange": "BSE SME",
-"sector": "Plastics / PET packaging",
-"priceAsOf": "2026-12-08",
+"sector": "Industrial Products / Packaging (PET bottles, preforms, caps)",
+"priceAsOf": "2026-11-30",
 "listedSince": "2026",
 "surveillance": "",
-"thesis": "A 1998-founded maker of PET bottles, preforms and caps whose sales have grown about 66% a year for 3 years with margins rising to about 15%, and H1 FY27 nearly doubled profit. IPO money cut debt to about 0.35x equity.",
-"risk": "Growth is consuming working capital (negative CFO), and with about 100 shareholders the stock can be hard to trade.",
-"notes": "No newer price found. Screener cache (retrieved 2026-12-02) shows Rs 198 '30 Nov - close price' (mcap 103 Cr, P/E 17.1, High/Low 207/100), which is older than the last known 207.9 on 2026-12-08. The consolidated screener page had a blank header. Stockanalysis cache is from Nov 3 (190.10). The latest results column is Sep 2026; nothing newer.",
+"thesis": "PET packaging maker that grew sales from 11 Cr (FY23) to 51 Cr (FY26) with expanding margins, and H1 FY27 sales grew 71%; IPO money cut debt.",
+"risk": "Profits are not yet converting to cash (FY26 CFO negative) and the stock is illiquid with ~100 shareholders.",
+"notes": "Screener page (stored copy 2026-12-02), standalone/consolidated not stated. TTM sales/PAT not shown on page; computed as FY26 + H1 FY27 - H1 FY26 from reported half-years (P/E 17.1 on 103 Cr mcap is consistent with PAT ~6.0). Screener's 'TTM' sales growth 20% equals FY26 vs FY25. FII and pledge not shown. Only two shareholding periods (Jun/Sep 2026) so 1y promoter/shareholder change not available. Stock Price CAGR blank (listed Jun 2026, BSE SME IPO Jun 17-19 2026 per chittorgarh). debtEquity uses Sep 2026 balance sheet. Surveillance/adverse news not found (no dedicated search done).",
 "flags": [
-"CFO negative Rs -3.77 Cr in FY26; 3-year CFO Rs -3.0 Cr vs PAT Rs 7.76 Cr",
-"Only 101 shareholders (Sep 2026, down from 183 in Jun 2026), so very thin float and liquidity"
+"Operating cash flow negative in FY26 (-3.77 Cr) despite 4.12 Cr profit; 3y CFO sum -3.0 Cr vs PAT 7.76 Cr",
+"Shareholder count fell from 183 (Jun 2026) to 101 (Sep 2026)",
+"Very small equity base pre-IPO inflates ROE (64%)"
 ],
 "pros": [
-"Sales up from Rs 11 Cr (FY23) to Rs 51 Cr (FY26); H1 FY27 sales +71% and profit +97% YoY",
-"OPM expanded from 4% (FY23) to about 15-16%",
-"Trades well above its June 2026 IPO (listed at Rs 114.50, price Rs 198)"
+"H1 FY27 sales +71% and profit +97% YoY",
+"OPM rose steadily from 4% (FY23) to 14.6% (FY26)",
+"Borrowings cut from 15.10 Cr to 9.86 Cr after IPO"
 ],
 "cons": [
-"Operating cash flow turned negative as it grew",
-"Debtor days rose from 28.5 (FY24) to 49.6 (FY26)",
-"Small (Rs 103 Cr) and illiquid; P/E 17 is fuller than peers"
+"Negative operating cash flow in FY26",
+"Debtor days rose from 41 to 50",
+"Only ~6 months listed; thin shareholder base"
 ],
 "sources": [
 {
-"label": "Screener",
+"label": "Screener Diksha Polymers",
 "url": "https://www.screener.in/company/544798/"
 },
 {
-"label": "StockAnalysis",
-"url": "https://stockanalysis.com/quote/bom/544798/"
+"label": "Chittorgarh IPO",
+"url": "https://www.chittorgarh.com/ipo_news/diksha-polymers-ipo/2568/"
 }
 ]
 },
@@ -3870,18 +3886,18 @@
 "salesGrowthTtmPct": 73,
 "profitGrowth3yPct": 28,
 "profitGrowthTtmPct": 108,
-"qSalesYoYPct": 146.0,
-"qProfitYoYPct": 130.0,
+"qSalesYoYPct": 145.9,
+"qProfitYoYPct": 133.3,
 "debtEquity": 0.01,
 "cfo3yCr": 26,
 "pat3yCr": 46,
 "debtorDays": 85,
 "wcDays": 221,
 "promoterPct": 70.34,
-"promoterChgPts": 0.0,
+"promoterChgPts": 0,
 "pledgePct": null,
 "fiiPct": 0.45,
-"diiPct": 0.0,
+"diiPct": 0,
 "shareholders": 813,
 "shareholdersChgPct": -5.4,
 "high52": 79.4,
@@ -3890,37 +3906,36 @@
 "sym": "SHRITECH",
 "name": "Shri Techtex Ltd",
 "exchange": "NSE SME",
-"sector": "Textiles - non-woven polypropylene technical fabric",
+"sector": "Technical textiles (PP non-woven fabrics)",
 "priceAsOf": "2026-12-07",
-"listedSince": null,
+"listedSince": "2023",
 "surveillance": "",
-"thesis": "A debt-free technical-textile maker with about 25% margins whose latest half-year sales more than doubled, at about 6.4x earnings.",
-"risk": "If the H1 FY27 jump is one-off and receivables or inventory keep building, earnings quality and cash flow could disappoint.",
-"notes": "Standalone or consolidated is not labeled. The price is the 07 Dec 2026 close shown on the page, not today's. Quarter YoY is from the screener screen (H1 FY27 vs H1 FY26: sales 91 vs 37, PAT 14 vs 6 Cr). Promoter and shareholder changes are Sep 2026 vs Sep 2025. Pledge and listing year not shown. ASM/GSM not checked.",
+"thesis": "PP non-woven technical-textile maker whose H1 FY27 sales more than doubled (91 Cr vs 37 Cr) with ~20% OPM, nearly debt free and trading at a single-digit P/E.",
+"risk": "Profit growth is not turning into cash, as receivables and working capital balloon.",
+"notes": "Standalone (no consolidation label; consolidated search result exists but standard page used). Price is 07 Dec 2026 close from a stored Screener copy. Screener figures are rounded to whole crores. Half-year YoY = Sep 2026 vs Sep 2025. D/E = 1/(25+107), Sep 2026. CFO/PAT 3y = FY24-FY26. Promoter/FII/shareholder change vs Sep 2025. Pledge not shown. Listed NSE Emerge 2023 (shareholding data from Sep 2023). No ASM/GSM or SEBI news found.",
 "flags": [
-"Working capital days rose from 124 (FY25) to 221 (FY26)",
-"Operating cash flow was negative in FY26 (-3 Cr) despite PAT of 19 Cr",
-"H1 FY27 sales of 91 Cr are about double any earlier half (37-47 Cr); worth checking the source of the jump",
-"DII holding fell from 4.82% to 0"
+"Working capital days rose to 221 (FY26) from 124; FY26 operating cash flow -3 Cr despite PAT 19 Cr",
+"3y CFO 26 Cr vs PAT 46 Cr",
+"FIIs cut from 3.31% to 0.45% and DIIs from 4.82% to 0 since Sep 2023"
 ],
 "pros": [
-"Almost debt free (borrowings 1 Cr at Sep 2026, down from 32 Cr in FY23)",
-"High margins for textiles (OPM 25-28%)",
-"TTM sales 138 Cr and PAT 27 Cr, up from 84 Cr and 19 Cr in FY26"
+"Almost debt free (borrowings 1 Cr, Sep 2026)",
+"H1 FY27 sales 91 Cr vs 37 Cr a year earlier; TTM PAT 27 Cr",
+"P/E 6.36"
 ],
 "cons": [
-"Working capital is stretched and cash conversion is weak",
-"3-year sales growth only 14% before the latest jump",
-"No dividend; stock 3-year CAGR is -5%"
+"Very high working capital days (221)",
+"Negative FY26 operating cash flow",
+"Institutional holders have exited"
 ],
 "sources": [
 {
-"label": "Screener company page",
+"label": "Screener",
 "url": "https://www.screener.in/company/SHRITECH/"
 },
 {
-"label": "Screener screen: debt free high growth",
-"url": "https://www.screener.in/screens/79734/debt-free-stocks-with-high-growth/"
+"label": "NSE FY26 annual report",
+"url": "https://archives.nseindia.com/annual_reports/SME_AR_30508_SHRITECH_2025_2026_A_5706875_21082026192119.pdf"
 }
 ]
 },
@@ -3947,50 +3962,378 @@
 "debtorDays": 12.51,
 "wcDays": 100.38,
 "promoterPct": 52.46,
-"promoterChgPts": 0.0,
+"promoterChgPts": 0,
 "pledgePct": null,
 "fiiPct": 6.49,
 "diiPct": 7.57,
 "shareholders": 92,
 "shareholdersChgPct": -29.8,
 "high52": 222,
-"low52": 90.0,
+"low52": 90,
 "ret1yPct": -42,
 "sym": "544514",
 "name": "Jay Ambe Supermarkets Ltd",
 "exchange": "BSE SME",
-"sector": "Retail - grocery supermarkets (City Square Mart, Gujarat)",
+"sector": "Retailing / Diversified Retail (grocery supermarkets)",
 "priceAsOf": "2026-12-08",
-"listedSince": null,
+"listedSince": "2025",
 "surveillance": "",
-"thesis": "A regional supermarket chain growing sales about 30-50% a year with expanding margins; store additions funded by IPO money could keep growth going.",
-"risk": "Weak cash conversion and rising working capital could mean reported margins are not turning into cash, in a very illiquid stock.",
-"notes": "Standalone tables (URL consolidated). The price is from 08 Dec 2026, the latest on the page. Quarter YoY is H1 FY27 vs H1 FY26 (39.81 vs 30.56 sales; 1.91 vs 1.51 PAT). Promoter and shareholder changes are Sep 2026 vs Sep 2025. Pledge not shown. Listing year not shown on the page (the first shareholding data is Sep 2025). No ASM/GSM or adverse news found in one search. This is the weakest of the four.",
+"thesis": "Small grocery retailer scaling stores with sales doubling in two years and margins rising to ~15%; H1 FY27 sales grew 30% YoY.",
+"risk": "Inventory-heavy growth is consuming cash and debt is rising, while the share price has fallen 42% in a year.",
+"notes": "Screener (stored copy 2026-12-08); tables labelled standalone. Meta description shows mcap 86.0 Cr and P/E 16.3 vs page header 81.8 Cr / 15.5 (header used). OPM 14.86 is FY26. Promoter change and shareholder change vs Sep 2025. Pledge not shown. Listed Sep 2025 (IPO Sep 10-12 2025 per chittorgarh). Surveillance/adverse news not found (no dedicated search done).",
 "flags": [
-"Only 92 shareholders, so the stock is very illiquid",
-"Operating cash flow over 3 years is negative (-1.61 Cr) against PAT of 9.17 Cr",
-"Working capital days rose from 65 to 100 (FY25-FY26)",
-"Price is down 58% from its 52-week high (222 to 92.1) and hit a -4.99% move on 08 Dec",
-"OPM of about 15% is unusually high for grocery retail"
+"Operating cash flow negative in FY22-FY25; 3y CFO sum -1.61 Cr vs PAT 9.17 Cr",
+"Working capital days rose from 65 to 100 (FY26) for a grocery retailer",
+"Stock down 42% in 1 year and near 52-week low (92.1 vs low 90)",
+"Shareholders fell from 131 to 92 in a year; DII stake fell 11.59% to 7.57%",
+"Borrowings rose from 10.24 Cr to 15.01 Cr in H1 FY27"
 ],
 "pros": [
-"Sales 33 -> 71 Cr FY24-FY26; PAT 1.55 -> 4.87 Cr",
-"Moderate debt (D/E about 0.41)",
-"Institutional holding about 14% (FII 6.49%, DII 7.57%)"
+"Sales up from 33 Cr (FY24) to 71 Cr (FY26); TTM 81 Cr",
+"OPM improved from 2% (FY22) to ~15%",
+"P/E 15.5 on TTM profit growth of 76%"
 ],
 "cons": [
-"Cash flow is weak relative to profit",
-"Very thin shareholder base",
-"Price fell 42% over 1 year"
+"Weak cash conversion",
+"Working capital days 100",
+"Sep 2026 half: OPM fell to 12.4% from 18.7% in prior half"
 ],
 "sources": [
 {
-"label": "Screener company page",
+"label": "Screener Jay Ambe Supermarkets",
 "url": "https://www.screener.in/company/544514/"
 },
 {
-"label": "Screener screen: MCap less than 200",
-"url": "https://www.screener.in/screens/6361/mcap-with-less-than-200"
+"label": "Chittorgarh IPO",
+"url": "https://www.chittorgarh.com/ipo_subscription/jay-ambe-ipo/2286/"
+}
+]
+},
+{
+"price": 64.6,
+"mcapCr": 82.0,
+"pe": 12.0,
+"bookValue": 35.0,
+"divYieldPct": 2.32,
+"roce": 18.5,
+"roe": 15.8,
+"opmPct": 13,
+"salesTtmCr": 121.1,
+"patTtmCr": 6.9,
+"salesGrowth3yPct": 33,
+"salesGrowthTtmPct": 27,
+"profitGrowth3yPct": 70,
+"profitGrowthTtmPct": 120,
+"qSalesYoYPct": 27.5,
+"qProfitYoYPct": 16.1,
+"debtEquity": 0.2,
+"cfo3yCr": 65,
+"pat3yCr": 13,
+"debtorDays": 93,
+"wcDays": -104,
+"promoterPct": 56.94,
+"promoterChgPts": -0.68,
+"pledgePct": null,
+"fiiPct": null,
+"diiPct": null,
+"shareholders": 5707,
+"shareholdersChgPct": -3.5,
+"high52": 76.0,
+"low52": 53.8,
+"ret1yPct": 6,
+"sym": "511147",
+"name": "WSFX Global Pay",
+"exchange": "BSE",
+"sector": "Forex / remittance services (RBI AD Category II)",
+"priceAsOf": "2026-12-15",
+"listedSince": null,
+"surveillance": "",
+"thesis": "Licensed forex and remittance house whose sales grew from Rs 30 Cr (FY22) to Rs 112 Cr (FY26) with margins rising to ~13%; outbound travel and remittance volumes could keep driving growth on a cash-generative, low-debt base.",
+"risk": "Thin, volatile quarterly profits and dependence on other income mean a weak travel season or regulatory change could swing earnings sharply.",
+"notes": "Standalone figures from screener. TTM sales/PAT = sum of last 4 quarters (Dec 2025-Sep 2026). D/E uses Sep 2026 balance sheet (borrowings 9 / (13+32)). Operating CFO is large relative to PAT and may include customer/forex float movements (working capital days strongly negative). FII/DII split, pledge and listing year not found. No surveillance search done; none shown on screener page.",
+"flags": [
+"Other income Rs 5.14 Cr vs TTM net profit ~Rs 6.9 Cr (screener con)",
+"Quarterly earnings volatile: Jun 2026 PAT Rs 0.30 Cr vs Sep 2026 Rs 4.26 Cr",
+"Promoter holding down 5.49 pts over 3 years (screener con); 57.62% -> 56.94% in the last year"
+],
+"pros": [
+"Sales CAGR 33% (3y), profit CAGR 70% (3y), turned from FY22 loss",
+"Strong operating cash flow: Rs 65 Cr over FY24-26 vs Rs 13 Cr PAT",
+"Debt cut: borrowings Rs 17 Cr (Mar 2026) -> Rs 9 Cr (Sep 2026); pays ~2.3% yield"
+],
+"cons": [
+"3-year ROE only ~13.3%",
+"Large share of profit from other income",
+"Seasonal/volatile quarters; 1y stock return only 6%"
+],
+"sources": [
+{
+"label": "Screener - WSFX Global Pay",
+"url": "https://www.screener.in/company/511147/"
+}
+]
+},
+{
+"price": 43.0,
+"mcapCr": 73.6,
+"pe": 6.23,
+"bookValue": 35.3,
+"divYieldPct": 0,
+"roce": 21.6,
+"roe": 44.1,
+"opmPct": 9,
+"salesTtmCr": 232,
+"patTtmCr": 12,
+"salesGrowth3yPct": 65,
+"salesGrowthTtmPct": 31,
+"profitGrowth3yPct": 162,
+"profitGrowthTtmPct": 102,
+"qSalesYoYPct": 27.3,
+"qProfitYoYPct": 50.0,
+"debtEquity": 1.43,
+"cfo3yCr": 0,
+"pat3yCr": 16,
+"debtorDays": 15,
+"wcDays": -12,
+"promoterPct": 64.92,
+"promoterChgPts": null,
+"pledgePct": null,
+"fiiPct": 2.35,
+"diiPct": 5.75,
+"shareholders": 649,
+"shareholdersChgPct": null,
+"high52": 61.4,
+"low52": 41.0,
+"ret1yPct": null,
+"sym": "544933",
+"name": "Shakti Polytarp",
+"exchange": "BSE SME",
+"sector": "Plastics - tarpaulins and shade nets",
+"priceAsOf": "2026-12-15",
+"listedSince": "2026",
+"surveillance": "",
+"thesis": "Branded tarpaulin and shade-net maker (SHAKTI, RIO, DINOTARP) that has tripled sales in three years with improving margins; IPO money (Rs 20.88 Cr) is earmarked for new plant and machinery to add capacity.",
+"risk": "High borrowings and polymer price swings could squeeze thin margins and cash flow.",
+"notes": "Standalone. Only half-yearly results shown; TTM computed as FY26 + H1 FY27 - H1 FY26 using screener's rounded crore figures (so qProfitYoY 6 vs 4 Cr is approximate). Screener FY26 sales Rs 208 Cr vs 5paisa IPO article Rs 215.65 Cr (disagreement, likely total income vs revenue). Only one shareholding period, so promoter/shareholder change not available. 1y return not available (listed Sep 2026). Surveillance not checked separately.",
+"flags": [
+"High leverage: borrowings Rs 86 Cr vs equity Rs 60 Cr (D/E 1.43, Sep 2026)",
+"Operating cash flow FY24-26 sums to Rs 0 Cr vs Rs 16 Cr PAT (FY24 -2, FY25 -11, FY26 +13)",
+"Trading at Rs 43 vs Rs 59 IPO price (Sep 2026 listing)",
+"Screener con: company might be capitalizing interest cost"
+],
+"pros": [
+"Sales CAGR 65% (3y) from Rs 62 Cr to Rs 208 Cr; H1 FY27 sales +27%",
+"OPM expanded from 6-7% to 9% (FY26) and 11% (H1 FY27)",
+"Low P/E 6.2 and tight debtor days (15)"
+],
+"cons": [
+"Debt-heavy balance sheet",
+"Weak cash conversion until FY26",
+"Commodity plastic product with modest margins"
+],
+"sources": [
+{
+"label": "Screener - Shakti Polytarp",
+"url": "https://www.screener.in/company/544933/"
+},
+{
+"label": "5paisa - Shakti Polytarp listing",
+"url": "https://www.5paisa.com/blog/shakti-polytarp-ipo-listing"
+}
+]
+},
+{
+"price": 208,
+"mcapCr": 133,
+"pe": 15.9,
+"bookValue": 87.3,
+"divYieldPct": 0,
+"roce": 33.1,
+"roe": 39.6,
+"opmPct": 12.9,
+"salesTtmCr": 94.5,
+"patTtmCr": 8.4,
+"salesGrowth3yPct": null,
+"salesGrowthTtmPct": 50,
+"profitGrowth3yPct": null,
+"profitGrowthTtmPct": 56,
+"qSalesYoYPct": 50.9,
+"qProfitYoYPct": 72.7,
+"debtEquity": 0.47,
+"cfo3yCr": -28.9,
+"pat3yCr": 12.4,
+"debtorDays": 56.8,
+"wcDays": 66.0,
+"promoterPct": 67.17,
+"promoterChgPts": null,
+"pledgePct": null,
+"fiiPct": 11.75,
+"diiPct": null,
+"shareholders": 262,
+"shareholdersChgPct": null,
+"high52": 775,
+"low52": 188,
+"ret1yPct": null,
+"sym": "TEJA",
+"name": "Teja Engineering Industries",
+"exchange": "NSE SME",
+"sector": "Engineering services - oil & gas, power O&M",
+"priceAsOf": "2026-12-15",
+"listedSince": "2026",
+"surveillance": "",
+"thesis": "O&M, calibration and testing services for oil & gas and power plants with sales more than doubling in two years at stable ~12% margins; IPO capital supports working-capital-heavy contract growth.",
+"risk": "Growth is being funded by working capital and debt with no cash generation yet, so delays in client payments could strain the business.",
+"notes": "Standalone. qSales/qProfit = H1 Sep 2026 vs H1 Sep 2025. D/E from Sep 2026 balance sheet (26.45 / (6.42+49.58)). 3y CAGRs blank on screener. Issue price Rs 220, listing 7 Jul 2026 (5paisa). 5paisa describes the business as precision engineering components, which disagrees with screener's O&M/services description; screener's description used. high52/low52 are screener's High/Low (since listing). DII, pledge not found. Surveillance not checked separately.",
+"flags": [
+"Operating cash flow negative every year: FY24 -9.1, FY25 -13.7, FY26 -6.1 Cr (sum -28.9 vs PAT 12.4)",
+"Price collapsed from Rs 775 high to Rs 208, now below Rs 220 IPO price (listed Jul 2026 at Rs 418)",
+"Only 262 shareholders - very illiquid",
+"Company incorporated 2023, short track record"
+],
+"pros": [
+"Sales Rs 31.6 Cr (FY24) -> Rs 77.4 Cr (FY26); H1 FY27 sales +51%, PAT +73%",
+"Steady OPM ~12-13%",
+"Moderate debt (D/E 0.47 after IPO)"
+],
+"cons": [
+"Chronic negative operating cash flow",
+"Very thin float and extreme post-listing price swings",
+"No 3-year history on screener"
+],
+"sources": [
+{
+"label": "Screener - Teja Engineering",
+"url": "https://www.screener.in/company/TEJA/"
+},
+{
+"label": "5paisa - Teja Engineering listing",
+"url": "https://www.5paisa.com/news/teja-engineering-ipo-listing"
+}
+]
+},
+{
+"price": 70.8,
+"mcapCr": 151,
+"pe": 8.22,
+"bookValue": null,
+"divYieldPct": 0,
+"roce": 27.7,
+"roe": 46.3,
+"opmPct": 8,
+"salesTtmCr": 432,
+"patTtmCr": 18,
+"salesGrowth3yPct": null,
+"salesGrowthTtmPct": 14,
+"profitGrowth3yPct": null,
+"profitGrowthTtmPct": 54,
+"qSalesYoYPct": 26.7,
+"qProfitYoYPct": 25.0,
+"debtEquity": 1.95,
+"cfo3yCr": 50,
+"pat3yCr": 33,
+"debtorDays": 93,
+"wcDays": 30,
+"promoterPct": 64.91,
+"promoterChgPts": null,
+"pledgePct": null,
+"fiiPct": 10.63,
+"diiPct": 6.63,
+"shareholders": 493,
+"shareholdersChgPct": null,
+"high52": 89.0,
+"low52": 57.0,
+"ret1yPct": null,
+"sym": "GREENASIA",
+"name": "Green Asia Impex",
+"exchange": "NSE SME",
+"sector": "Seafood (shrimp) processing and export",
+"priceAsOf": "2026-12-14",
+"listedSince": null,
+"surveillance": "",
+"thesis": "Shrimp processor and exporter (plus dried chilli) with profit more than doubling from Rs 7 Cr to Rs 16 Cr in two years as margins improved, and unlike many SMEs it converts profit into operating cash.",
+"risk": "Export demand, shrimp prices and currency moves can swing thin margins while high debt magnifies any downturn.",
+"notes": "Standalone. Only half-yearly results shown; TTM computed as FY26 + H1 FY27 - H1 FY26 from screener's rounded crore figures. 3y CAGRs, book value, listing year and 1y return blank/not found. Only one shareholding period (Oct 2026), so changes not available. Surveillance not checked separately.",
+"flags": [
+"High leverage: borrowings Rs 111 Cr vs equity Rs 57 Cr (D/E 1.95, Sep 2026)",
+"Debtor days rose from 30 (FY24) to 93 (FY26)"
+],
+"pros": [
+"Positive operating cash flow every year: Rs 50 Cr over FY24-26 vs Rs 33 Cr PAT",
+"Sales Rs 317 Cr -> Rs 384 Cr (FY24-26) with OPM rising 6% -> 8%; H1 FY27 sales +27%",
+"Low P/E 8.2; FII 10.6% and DII 6.6% holding"
+],
+"cons": [
+"Heavy borrowings for a Rs 151 Cr company",
+"Low-margin export commodity business",
+"Lengthening receivables"
+],
+"sources": [
+{
+"label": "Screener - Green Asia Impex",
+"url": "https://www.screener.in/company/GREENASIA/"
+}
+]
+},
+{
+"price": 175,
+"mcapCr": 98.9,
+"pe": 8.12,
+"bookValue": 114,
+"divYieldPct": 0.86,
+"roce": 16.3,
+"roe": 13.6,
+"opmPct": 9,
+"salesTtmCr": 165.0,
+"patTtmCr": 12.2,
+"salesGrowth3yPct": 2,
+"salesGrowthTtmPct": 14,
+"profitGrowth3yPct": -13,
+"profitGrowthTtmPct": 77,
+"qSalesYoYPct": 21.3,
+"qProfitYoYPct": 198.5,
+"debtEquity": 0.09,
+"cfo3yCr": 29,
+"pat3yCr": 24,
+"debtorDays": 75,
+"wcDays": 84,
+"promoterPct": 59.66,
+"promoterChgPts": 0,
+"pledgePct": null,
+"fiiPct": null,
+"diiPct": null,
+"shareholders": 9462,
+"shareholdersChgPct": -0.9,
+"high52": 181,
+"low52": 143,
+"ret1yPct": 2,
+"sym": "513507",
+"name": "Gujarat Containers",
+"exchange": "BSE",
+"sector": "Steel barrels and industrial containers",
+"priceAsOf": "2026-12-09",
+"listedSince": null,
+"surveillance": "",
+"thesis": "Established steel-barrel maker whose last two quarters show sales up ~20% and margins back to 12-14%, putting TTM profit at a record ~Rs 12 Cr on an almost debt-free balance sheet.",
+"risk": "The recovery is recent and steel price swings could reverse margins, returning it to its flat multi-year trend.",
+"notes": "Standalone. TTM = sum of Dec 2025-Sep 2026 quarters. D/E from Sep 2026 balance sheet (6 / (6+59)). This is a recovery rather than a consistent grower; included as the fifth name with that caveat. FII/DII split, pledge and listing year not found. Surveillance not checked separately.",
+"flags": [
+"Weak multi-year growth: 3y sales CAGR 2%, 3y profit CAGR -13%",
+"ROCE fell from 32% (FY22) to 16% (FY26) while working capital days rose 32 -> 84"
+],
+"pros": [
+"Turnaround: quarterly OPM 7.1% (Sep 2025) -> 13.6% (Sep 2026), PAT Rs 1.36 -> 4.06 Cr",
+"Almost debt free (D/E 0.09); CFO Rs 29 Cr vs PAT Rs 24 Cr over FY24-26",
+"P/E 8.1, below book-value-adjusted peers; stable 59.66% promoter holding"
+],
+"cons": [
+"Long-run sales growth only ~11% (5y/10y)",
+"Working capital stretch",
+"Recovery so far only 2-3 quarters old"
+],
+"sources": [
+{
+"label": "Screener - Gujarat Containers",
+"url": "https://www.screener.in/company/513507/"
 }
 ]
 }
@@ -4134,6 +4477,34 @@
 "expUpLPct": 99.4,
 "model": "microcap-brain v1",
 "priceNow": 90.0,
+"retPct": 0.0
+},
+{
+"sym": "SHRITECH",
+"name": "Shri Techtex Ltd",
+"madeOn": "2026-12-16",
+"price": 69.2,
+"call": "STRONG GROWTH",
+"gp": 63.5,
+"score": 78.9,
+"expUp1Pct": 37.9,
+"expUpLPct": 99.4,
+"model": "microcap-brain v1",
+"priceNow": 69.2,
+"retPct": 0.0
+},
+{
+"sym": "511147",
+"name": "WSFX Global Pay",
+"madeOn": "2026-12-16",
+"price": 64.6,
+"call": "STRONG GROWTH",
+"gp": 62.8,
+"score": 75.6,
+"expUp1Pct": 41.1,
+"expUpLPct": 113.3,
+"model": "microcap-brain v1",
+"priceNow": 64.6,
 "retPct": 0.0
 }
 ]
