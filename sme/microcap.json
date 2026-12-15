@@ -7,11 +7,11 @@
 "winRatePct": null
 },
 "model": "microcap-brain v1",
-"updatedAt": "2026-12-14T23:17:29Z",
+"updatedAt": "2026-12-15T05:14:11Z",
 "by": "Claude small-cap scan",
-"notes": "Deep run: full refresh of 8 companies (Jivial, Mehul Telecom, Liotech, Kheria, Paluck, Advance Technoforge, Excellent Wires, Krupalu) with new red flags noted; added Chatterbox Technologies, Diksha Polymers and Manas Polymers; none removed.",
+"notes": "Price refresh: 11 of the 15 oldest prices updated (Quanto, Diksha, Manas, Praruh, Propshop, Airpro, Utkal, Mehul, Mopshop, Cash UR Drive, Mobilise) from dated public quote pages because screener.in served only stale cached copies; Shantidoot, Integrity, Krupalu and PDP had no newer dated price; P/E and 1-year return not re-read; none added or removed.",
 "universe": "NSE/BSE main board and SME companies under ₹200 Cr",
-"scan": "Deep run 15 Dec 04:41 IST"
+"scan": "Price refresh 15 Dec 10:41 IST"
 },
 "stocks": [
 {
@@ -215,8 +215,8 @@
 ]
 },
 {
-"price": 117,
-"mcapCr": 122,
+"price": 116.0,
+"mcapCr": 121.24,
 "pe": 11.4,
 "bookValue": 55.4,
 "divYieldPct": 0,
@@ -243,14 +243,14 @@
 "diiPct": 0.18,
 "shareholders": 349,
 "shareholdersChgPct": -36.2,
-"high52": 148,
+"high52": 148.5,
 "low52": 76.0,
 "ret1yPct": null,
 "sym": "544751",
 "name": "Mehul Telecom Ltd",
 "exchange": "BSE SME",
 "sector": "Mobile phone & electronics retail",
-"priceAsOf": "2026-12-10",
+"priceAsOf": "2026-12-14",
 "listedSince": "2026",
 "surveillance": "",
 "thesis": "Mobile-phone retail chain nearly doubled sales in FY26 and raised IPO money mainly for working capital to add inventory and stores.",
@@ -280,6 +280,10 @@
 {
 "label": "5paisa listing news",
 "url": "https://www.5paisa.com/index.php/news/mehul-telecom-ipo-listing"
+},
+{
+"label": "Business Today",
+"url": "https://www.businesstoday.in/stocks/mehul-telecom-ltd-share-price-537578"
 }
 ]
 },
@@ -416,8 +420,8 @@
 ]
 },
 {
-"price": 65.5,
-"mcapCr": 95.8,
+"price": 66.0,
+"mcapCr": 96.56,
 "pe": 10.2,
 "bookValue": 29.6,
 "divYieldPct": 0,
@@ -445,13 +449,13 @@
 "shareholders": 257,
 "shareholdersChgPct": null,
 "high52": 80.0,
-"low52": 52.4,
+"low52": 52.45,
 "ret1yPct": null,
 "sym": "PROPSHOP",
 "name": "Propshop Events and Exhibitions Ltd",
 "exchange": "NSE SME",
 "sector": "Commercial Services & Supplies / Diversified Commercial Services",
-"priceAsOf": "2026-12-09",
+"priceAsOf": "2026-12-14",
 "listedSince": "2026",
 "surveillance": "",
 "thesis": "An events and exhibitions company whose sales rose from 25.9 Cr (FY23) to 81.7 Cr TTM, with OPM up to about 16% and no debt after fresh equity in 2026.",
@@ -477,6 +481,10 @@
 {
 "label": "Screener - Propshop Events",
 "url": "https://www.screener.in/company/PROPSHOP/"
+},
+{
+"label": "Angel One",
+"url": "https://www.angelone.in/stocks/propshop-events-and-exhibitions-ltd"
 }
 ]
 },
@@ -622,8 +630,8 @@
 ]
 },
 {
-"price": 26.8,
-"mcapCr": 19.3,
+"price": 26.13,
+"mcapCr": 18.81,
 "pe": 5.9,
 "bookValue": 37.3,
 "divYieldPct": 0,
@@ -650,14 +658,14 @@
 "diiPct": 0,
 "shareholders": 813,
 "shareholdersChgPct": null,
-"high52": 137,
-"low52": 23.0,
+"high52": 137.0,
+"low52": 22.98,
 "ret1yPct": null,
 "sym": "544883",
 "name": "Mopshop Distribution Ltd",
 "exchange": "BSE SME",
 "sector": "Other Consumer Services (B2B facility-management / cleaning & hygiene supplies)",
-"priceAsOf": "2026-12-10",
+"priceAsOf": "2026-12-15",
 "listedSince": "2026",
 "surveillance": "",
 "thesis": "Sales grew from 17.6 Cr (FY22) to 48.9 Cr (FY26) supplying cleaning and hygiene consumables to facility-management clients; IPO money reduced debt.",
@@ -696,6 +704,10 @@
 {
 "label": "Chittorgarh IPO details",
 "url": "https://www.chittorgarh.com/ipo/mopshop-distribution-ipo/2769/"
+},
+{
+"label": "ICICI Direct",
+"url": "https://www.icicidirect.com/stocks/mopshop-distribution-ltd-share-price"
 }
 ]
 },
@@ -832,8 +844,8 @@
 ]
 },
 {
-"price": 90.0,
-"mcapCr": 159,
+"price": 87.0,
+"mcapCr": 153.5,
 "pe": 5.26,
 "bookValue": 83.9,
 "divYieldPct": 0.0,
@@ -860,14 +872,14 @@
 "diiPct": 5.94,
 "shareholders": 462,
 "shareholdersChgPct": -4.7,
-"high52": 191,
+"high52": 191.0,
 "low52": 80.1,
 "ret1yPct": -37,
 "sym": "CUDML",
 "name": "Cash UR Drive Marketing Ltd",
 "exchange": "NSE SME",
 "sector": "Out-of-home advertising (vehicle-wrap/transit media)",
-"priceAsOf": "2026-12-10",
+"priceAsOf": "2026-12-14",
 "listedSince": "2025",
 "surveillance": "",
 "thesis": "Sales grew from 82 Cr (FY23) to 187 Cr (FY26) with OPM expanding from 8% to 18%, as it scales vehicle-wrap and transit/outdoor ad inventory across urban and semi-urban markets; balance sheet is near debt-free after the 2025 SME IPO.",
@@ -897,6 +909,10 @@
 {
 "label": "Chittorgarh IPO",
 "url": "https://www.chittorgarh.com/ipo_subscription/cash-ur-drive-marketing-ipo/2136/"
+},
+{
+"label": "5paisa",
+"url": "https://www.5paisa.com/stocks/cudml-share-price"
 }
 ]
 },
@@ -2327,8 +2343,8 @@
 ]
 },
 {
-"price": 95.2,
-"mcapCr": 119,
+"price": 86.4,
+"mcapCr": 108,
 "pe": 19.7,
 "bookValue": 33.45,
 "divYieldPct": 0,
@@ -2355,14 +2371,14 @@
 "diiPct": null,
 "shareholders": null,
 "shareholdersChgPct": null,
-"high52": 102,
-"low52": 89.0,
+"high52": 102.0,
+"low52": 86.4,
 "ret1yPct": null,
 "sym": "AIRPRO",
 "name": "Airpro Technology India Ltd",
 "exchange": "NSE SME",
 "sector": "IT - Hardware (networking products)",
-"priceAsOf": "2026-12-09",
+"priceAsOf": "2026-12-14",
 "listedSince": "2026",
 "surveillance": "",
 "thesis": "Own-brand wired/wireless networking hardware maker whose sales grew from Rs 21 Cr (FY23) to Rs 39 Cr (FY26) with margins rising to 24%; IPO proceeds cut leverage.",
@@ -2397,12 +2413,16 @@
 {
 "label": "GMP IPO Watch listing",
 "url": "https://www.gmpipowatch.in/ipo/airpro-technology-india/listing-price"
+},
+{
+"label": "Anand Rathi",
+"url": "https://anandrathi.com/stocks/airpro-technology-india-ltd/share-price-today"
 }
 ]
 },
 {
-"price": 96.8,
-"mcapCr": 92.0,
+"price": 91.95,
+"mcapCr": 87.46,
 "pe": 22.7,
 "bookValue": 32.5,
 "divYieldPct": 0,
@@ -2429,14 +2449,14 @@
 "diiPct": 6.98,
 "shareholders": 149,
 "shareholdersChgPct": null,
-"high52": 126,
+"high52": 125.9,
 "low52": 45.0,
 "ret1yPct": null,
 "sym": "MOBILISE",
 "name": "Mobilise App Lab Ltd",
 "exchange": "NSE SME",
 "sector": "IT - Software / Software Products",
-"priceAsOf": "2026-12-10",
+"priceAsOf": "2026-12-14",
 "listedSince": "2026",
 "surveillance": "",
 "thesis": "A small, debt-free software-products company: sales grew at a 38% 3-year CAGR to 18.4 Cr in FY26, and its operating cash flow has covered its profits.",
@@ -2462,12 +2482,16 @@
 {
 "label": "Screener - Mobilise App Lab",
 "url": "https://www.screener.in/company/MOBILISE/"
+},
+{
+"label": "Business Today",
+"url": "https://www.businesstoday.in/stocks/mobilise-app-lab-ltd-mobilise-share-price-537521"
 }
 ]
 },
 {
-"price": 43.0,
-"mcapCr": 84.0,
+"price": 43.75,
+"mcapCr": 85.46,
 "pe": 10.6,
 "bookValue": 30.1,
 "divYieldPct": 0,
@@ -2501,7 +2525,7 @@
 "name": "Utkal Speciality Industries India Ltd",
 "exchange": "NSE SME",
 "sector": "Paper, Forest & Jute Products / Paper & Paper Products",
-"priceAsOf": "2026-12-09",
+"priceAsOf": "2026-12-14",
 "listedSince": "2026",
 "surveillance": "",
 "thesis": "A paper-products maker whose margins have doubled since FY23 while sales picked up (H1 FY27 +27.5% YoY), and which cut its debt after raising fresh equity in 2026.",
@@ -2526,6 +2550,10 @@
 {
 "label": "Screener - Utkal Speciality",
 "url": "https://www.screener.in/company/UTKAL/"
+},
+{
+"label": "Business Today",
+"url": "https://www.businesstoday.in/stocks/utkal-speciality-industries-india-ltd-utkal-share-price-537587"
 }
 ]
 },
@@ -3290,8 +3318,8 @@
 ]
 },
 {
-"price": 55.3,
-"mcapCr": 96.7,
+"price": 57.23,
+"mcapCr": 104.31,
 "pe": 9.17,
 "bookValue": 38.6,
 "divYieldPct": 0,
@@ -3318,14 +3346,14 @@
 "diiPct": 0.97,
 "shareholders": 393,
 "shareholdersChgPct": null,
-"high52": 67.0,
+"high52": 66.99,
 "low52": 50.2,
 "ret1yPct": null,
 "sym": "544932",
 "name": "Quanto Agroworld Ltd",
 "exchange": "BSE SME",
 "sector": "Agri / medicinal & aromatic plants (lemongrass essential oil)",
-"priceAsOf": "2026-11-27",
+"priceAsOf": "2026-12-14",
 "listedSince": "2026",
 "surveillance": "",
 "thesis": "Vertically integrated lemongrass cultivation-to-distillation supplier compounding sales ~50% and profit ~59% over 3 years at ~30% OPM with almost no debt; IPO money funds a new distillation plant and farm expansion.",
@@ -3355,12 +3383,16 @@
 {
 "label": "5paisa - Quanto Agroworld IPO listing",
 "url": "https://www.5paisa.com/blog/quanto-agroworld-ipo-listing"
+},
+{
+"label": "Kotak Neo",
+"url": "https://www.kotakneo.com/stocks/quanto-agroworld-share-price/"
 }
 ]
 },
 {
-"price": 135,
-"mcapCr": 188,
+"price": 118.1,
+"mcapCr": 165,
 "pe": 11.3,
 "bookValue": 40.8,
 "divYieldPct": 0.74,
@@ -3387,14 +3419,14 @@
 "diiPct": 4.21,
 "shareholders": 311,
 "shareholdersChgPct": -10.4,
-"high52": 189,
-"low52": 45,
+"high52": 189.0,
+"low52": 45.0,
 "ret1yPct": 192,
 "sym": "544538",
 "name": "Praruh Technologies Ltd",
 "exchange": "BSE SME",
 "sector": "IT / ICT system integration (telecom & railway networks)",
-"priceAsOf": "2026-12-08",
+"priceAsOf": "2026-12-14",
 "listedSince": null,
 "surveillance": "",
 "thesis": "Railway/telecom network integrator with RailTel and BEL empanelment whose order wins have taken TTM sales to Rs 168 Cr (3y CAGR 53%) at 36% ROCE with almost no debt.",
@@ -3432,6 +3464,10 @@
 {
 "label": "ScanX - RailTel order",
 "url": "https://scanx.trade/stock-market-news/companies/praruh-technologies-secures-38-98-crore-order-from-railtel-corporation-for-mdwdm-system-implementation/36000195"
+},
+{
+"label": "Anand Rathi",
+"url": "https://anandrathi.com/stocks/praruh-technologies-ltd/share-price-today"
 }
 ]
 },
@@ -3512,8 +3548,8 @@
 ]
 },
 {
-"price": 198,
-"mcapCr": 103,
+"price": 207.9,
+"mcapCr": 108,
 "pe": 17.1,
 "bookValue": 54.8,
 "divYieldPct": 0,
@@ -3540,14 +3576,14 @@
 "diiPct": 7.07,
 "shareholders": 101,
 "shareholdersChgPct": null,
-"high52": 207,
-"low52": 100,
+"high52": 207.9,
+"low52": 100.05,
 "ret1yPct": null,
 "sym": "544798",
 "name": "Diksha Polymers Ltd",
 "exchange": "BSE SME",
 "sector": "Plastics / PET packaging",
-"priceAsOf": "2026-11-30",
+"priceAsOf": "2026-12-08",
 "listedSince": "2026",
 "surveillance": "",
 "thesis": "A 1998-founded maker of PET bottles, preforms and caps whose sales have grown about 66% a year for 3 years with margins rising to about 15%, and H1 FY27 nearly doubled profit. IPO money cut debt to about 0.35x equity.",
@@ -3583,12 +3619,16 @@
 {
 "label": "Screener screen MCap < 200",
 "url": "https://www.screener.in/screens/6361/mcap-with-less-than-200"
+},
+{
+"label": "Business Standard",
+"url": "https://www.business-standard.com/markets/diksha-polymers-ltd-share-price-95793.html"
 }
 ]
 },
 {
-"price": 26.0,
-"mcapCr": 60.7,
+"price": 27.15,
+"mcapCr": 63.45,
 "pe": 6.01,
 "bookValue": 29.3,
 "divYieldPct": 0,
@@ -3615,14 +3655,14 @@
 "diiPct": 0,
 "shareholders": 385,
 "shareholdersChgPct": 169.2,
-"high52": 66.3,
+"high52": 60.29,
 "low52": 19.2,
 "ret1yPct": -55,
 "sym": "MPEL",
 "name": "Manas Polymers & Energies Ltd",
 "exchange": "NSE SME",
 "sector": "Plastics / PET packaging + solar power",
-"priceAsOf": "2026-12-01",
+"priceAsOf": "2026-12-15",
 "listedSince": "2025",
 "surveillance": "",
 "thesis": "Food-grade PET preform/bottle maker adding captive solar; sales more than doubled TTM with OPM above 20%, and the rights money is for working capital to support growth.",
@@ -3660,6 +3700,10 @@
 {
 "label": "Screener screen MCap < 200",
 "url": "https://www.screener.in/screens/6361/mcap-with-less-than-200"
+},
+{
+"label": "Business Today",
+"url": "https://www.businesstoday.in/stocks/manas-polymers-energies-ltd-share-price-498617"
 }
 ]
 }
@@ -3718,8 +3762,8 @@
 "expUp1Pct": 30.6,
 "expUpLPct": 76.0,
 "model": "microcap-brain v1",
-"priceNow": 43.0,
-"retPct": 0.0
+"priceNow": 43.75,
+"retPct": 1.74
 },
 {
 "sym": "544972",
