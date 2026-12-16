@@ -19,10 +19,10 @@
 },
 "model": "mbh v1",
 "asOf": "2026-12-16",
-"scan": "Morning 16 Dec (prices as of ~09:20–09:59 IST)",
-"notes": "Morning refresh: SME prices copied from SME list; main-board names keep 15 Dec values (refreshed at Close scan)",
+"scan": "Midday 16 Dec (prices as of ~12:40–12:55 IST)",
+"notes": "Midday: prices copied from SME file for 30 SME stocks (11 updated to ~12:40–12:55 IST); main-board names keep last values",
 "by": "Claude multibagger scan",
-"updatedAt": "2026-12-16T04:31:20Z"
+"updatedAt": "2026-12-16T07:30:39Z"
 },
 "winners": [
 {
@@ -1906,9 +1906,9 @@
 "sector": "Cybersecurity services",
 "listed": "2025-09-22",
 "issuePrice": 193,
-"price": 676.0,
+"price": 680.0,
 "priceAsOf": "2026-12-16",
-"chg1dPct": -4.57,
+"chg1dPct": -4.0,
 "ret1mPct": null,
 "ret3mPct": null,
 "ret6mPct": null,
@@ -1938,9 +1938,9 @@
 "pledgePct": null,
 "shareholders": 2060,
 "shareholdersChgPct": 46.41,
-"volume": 310800,
+"volume": 74700,
 "deliveryPct": 55.0,
-"tradedValueCr": 21.49,
+"tradedValueCr": 5.08,
 "surveillance": "",
 "tailwind": "",
 "migration": "",
@@ -1981,7 +1981,7 @@
 "url": "https://in.investing.com/equities/techd-cybersecurity"
 }
 ],
-"likeness": 88.3,
+"likeness": 88.2,
 "parts": {
 "growth": 9.8,
 "quality": 10.0,
@@ -1990,7 +1990,7 @@
 "owners": 9.4,
 "value": 10.0,
 "theme": null,
-"trend": 9.2
+"trend": 9.1
 },
 "dataPct": 80,
 "opRisk": 24,
@@ -2000,7 +2000,7 @@
 ],
 "orderBookToSales": null,
 "verdict": "Candidate",
-"potential2yPct": 51.4,
+"potential2yPct": 51.3,
 "rank": 5
 },
 {
@@ -2313,9 +2313,9 @@
 "sector": "Aviation - private jet charter",
 "listed": "2025-08-08",
 "issuePrice": null,
-"price": 568.05,
+"price": 573.0,
 "priceAsOf": "2026-12-16",
-"chg1dPct": -0.12,
+"chg1dPct": 0.75,
 "ret1mPct": 0.01,
 "ret3mPct": null,
 "ret6mPct": null,
@@ -2345,9 +2345,9 @@
 "pledgePct": null,
 "shareholders": 3479,
 "shareholdersChgPct": 10.94,
-"volume": 21400,
+"volume": 11600,
 "deliveryPct": 91.1,
-"tradedValueCr": 1.21,
+"tradedValueCr": 0.66,
 "surveillance": "",
 "tailwind": "Private/charter aviation growth; fleet expansion to 7 jets by Mar 2027",
 "migration": "",
@@ -2399,7 +2399,7 @@
 "url": "https://www.multibagg.ai/market-pulse/articles/flysbs-aviation-h1-results-cmwcot29b00js2rpbcjmxurjg"
 }
 ],
-"likeness": 82.9,
+"likeness": 83.0,
 "parts": {
 "growth": 8.4,
 "quality": 9.5,
@@ -2408,7 +2408,7 @@
 "owners": 6.7,
 "value": 10.0,
 "theme": 8,
-"trend": 9.8
+"trend": 10.0
 },
 "dataPct": 85,
 "opRisk": 0,
@@ -2416,7 +2416,7 @@
 "opWhy": [],
 "orderBookToSales": null,
 "verdict": "Candidate",
-"potential2yPct": 62.5,
+"potential2yPct": 62.7,
 "rank": 9
 },
 {
@@ -3894,9 +3894,9 @@
 "sector": "Solar EPC / RESCO",
 "listed": "2023-08-11",
 "issuePrice": 118,
-"price": 184.15,
+"price": 183.6,
 "priceAsOf": "2026-12-16",
-"chg1dPct": 0.44,
+"chg1dPct": 0.14,
 "ret1mPct": -23.09,
 "ret3mPct": -23.85,
 "ret6mPct": -42.41,
@@ -3926,9 +3926,9 @@
 "pledgePct": 6.39,
 "shareholders": 17429,
 "shareholdersChgPct": 14.77,
-"volume": 107630,
+"volume": 72000,
 "deliveryPct": 77.7,
-"tradedValueCr": 1.96,
+"tradedValueCr": 1.32,
 "surveillance": "",
 "tailwind": "",
 "migration": "",
@@ -4123,9 +4123,9 @@
 "sector": "Power T&D EPC",
 "listed": "2024-12-02",
 "issuePrice": 335,
-"price": 738.95,
+"price": 744.85,
 "priceAsOf": "2026-12-16",
-"chg1dPct": -0.22,
+"chg1dPct": 0.57,
 "ret1mPct": -2.69,
 "ret3mPct": -3.45,
 "ret6mPct": -12.46,
@@ -4155,9 +4155,9 @@
 "pledgePct": null,
 "shareholders": 7416,
 "shareholdersChgPct": 20.15,
-"volume": 17000,
+"volume": 5200,
 "deliveryPct": null,
-"tradedValueCr": 1.25,
+"tradedValueCr": 0.387,
 "surveillance": "",
 "tailwind": "",
 "migration": "",
@@ -4203,7 +4203,7 @@
 "url": "https://anandrathi.com/stocks/rajesh-power-services-ltd/share-price-today"
 }
 ],
-"likeness": 72.5,
+"likeness": 72.6,
 "parts": {
 "growth": 7.3,
 "quality": 6.8,
@@ -4212,7 +4212,7 @@
 "owners": 9.5,
 "value": 10.0,
 "theme": null,
-"trend": 2.5
+"trend": 2.6
 },
 "dataPct": 80,
 "opRisk": 5,
@@ -4222,7 +4222,7 @@
 ],
 "orderBookToSales": null,
 "verdict": "Candidate",
-"potential2yPct": 38.9,
+"potential2yPct": 39.1,
 "rank": 26
 },
 {
@@ -4620,9 +4620,9 @@
 "sector": "Retail fixtures / shopfitting",
 "listed": "2025-06-27",
 "issuePrice": 138,
-"price": 190.0,
+"price": 191.0,
 "priceAsOf": "2026-12-16",
-"chg1dPct": 1.01,
+"chg1dPct": 1.54,
 "ret1mPct": null,
 "ret3mPct": null,
 "ret6mPct": null,
@@ -4652,9 +4652,9 @@
 "pledgePct": null,
 "shareholders": 2182,
 "shareholdersChgPct": 27.16,
-"volume": 135500,
+"volume": 8500,
 "deliveryPct": 83.4,
-"tradedValueCr": 2.61,
+"tradedValueCr": 0.162,
 "surveillance": "",
 "tailwind": "",
 "migration": "",
@@ -4683,7 +4683,7 @@
 "url": "https://www.chittorgarh.com/ipo_faqs/safe-enterprises-retail-fixtures-ipo/2213/"
 }
 ],
-"likeness": 68.8,
+"likeness": 68.9,
 "parts": {
 "growth": 3.3,
 "quality": 10.0,
@@ -4692,7 +4692,7 @@
 "owners": 10.0,
 "value": 8.0,
 "theme": null,
-"trend": 3.2
+"trend": 3.3
 },
 "dataPct": 80,
 "opRisk": 0,
@@ -5203,9 +5203,9 @@
 "sector": "Silver & fashion jewellery retail",
 "listed": "2022-12-20",
 "issuePrice": 30,
-"price": 437.4,
-"priceAsOf": "2026-12-15",
-"chg1dPct": -1.67,
+"price": 433.85,
+"priceAsOf": "2026-12-16",
+"chg1dPct": -1.17,
 "ret1mPct": -16.61,
 "ret3mPct": -20.65,
 "ret6mPct": -42.21,
@@ -5235,9 +5235,9 @@
 "pledgePct": null,
 "shareholders": 2928,
 "shareholdersChgPct": 4.16,
-"volume": 2250,
+"volume": 11875,
 "deliveryPct": null,
-"tradedValueCr": 0.1,
+"tradedValueCr": 0.515,
 "surveillance": "",
 "tailwind": "",
 "migration": "",
@@ -5275,7 +5275,7 @@
 "url": "https://www.businesstoday.in/stocks/pngs-gargi-fashion-jewellery-ltd-share-price-366680"
 }
 ],
-"likeness": 66.9,
+"likeness": 66.8,
 "parts": {
 "growth": 6.0,
 "quality": 9.5,
@@ -5284,7 +5284,7 @@
 "owners": 9.8,
 "value": 3.1,
 "theme": null,
-"trend": 1.9
+"trend": 1.8
 },
 "dataPct": 80,
 "opRisk": 0,
@@ -5292,7 +5292,7 @@
 "opWhy": [],
 "orderBookToSales": null,
 "verdict": "Watch",
-"potential2yPct": 9.2,
+"potential2yPct": 9.1,
 "rank": 37
 },
 {
@@ -6047,9 +6047,9 @@
 "trend": 9.6
 },
 "model": "mbh v1",
-"priceNow": 568.05,
+"priceNow": 573.0,
 "asOf": "2026-12-16",
-"retPct": 0.98,
+"retPct": 1.86,
 "open": true
 },
 {
@@ -6287,9 +6287,9 @@
 "trend": 2.2
 },
 "model": "mbh v1",
-"priceNow": 184.15,
+"priceNow": 183.6,
 "asOf": "2026-12-16",
-"retPct": -0.54,
+"retPct": -0.84,
 "open": true
 },
 {
@@ -6311,9 +6311,9 @@
 "trend": 2.8
 },
 "model": "mbh v1",
-"priceNow": 738.95,
+"priceNow": 744.85,
 "asOf": "2026-12-16",
-"retPct": -1.49,
+"retPct": -0.71,
 "open": true
 },
 {
@@ -6383,9 +6383,9 @@
 "trend": 8.7
 },
 "model": "mbh v1",
-"priceNow": 676.0,
+"priceNow": 680.0,
 "asOf": "2026-12-16",
-"retPct": -2.24,
+"retPct": -1.66,
 "open": true
 },
 {
