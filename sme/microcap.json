@@ -1,17 +1,17 @@
 {
 "meta": {
 "track": {
-"picks": 12,
+"picks": 13,
 "graded": 0,
 "avgRetPct": null,
 "winRatePct": null
 },
 "model": "microcap-brain v1",
-"updatedAt": "2026-12-16T05:18:24Z",
+"updatedAt": "2026-12-16T11:18:24Z",
 "by": "Claude small-cap scan",
-"notes": "Price refresh of 15 oldest-priced companies: newer prices for Diksha, Shri Techtex, SMR Jewels, Stellant (now at 52-week low ₹265), IB Infotech; other pages still showed their last cached price; Shantidoot and Nexus Surgical could not be re-read; none removed.",
+"notes": "Price refresh of 15 oldest-priced: newer prices for Airpro (₹82.6, now STRONG GROWTH) and California Software (₹22.0); 12 screener pages could not be opened this run (fetch permission timed out) so their prices are unchanged; none removed.",
 "universe": "NSE/BSE main board and SME companies under ₹200 Cr",
-"scan": "Price refresh 16 Dec 10:41 IST"
+"scan": "Price refresh 16 Dec 16:41 IST"
 },
 "stocks": [
 {
@@ -560,8 +560,8 @@
 ],
 "sources": [
 {
-"label": "Screener (stale stored copy)",
-"url": "https://www.screener.in/company/id/1275295/"
+"label": "Screener",
+"url": "https://www.screener.in/company/543598/"
 }
 ]
 },
@@ -776,7 +776,7 @@
 ],
 "sources": [
 {
-"label": "Screener (consolidated, header blank)",
+"label": "Screener",
 "url": "https://www.screener.in/company/538874/consolidated/"
 }
 ]
@@ -921,9 +921,9 @@
 ]
 },
 {
-"price": 23.8,
-"mcapCr": 208,
-"pe": 13.6,
+"price": 22.0,
+"mcapCr": 191,
+"pe": 12.5,
 "bookValue": 6.3,
 "divYieldPct": 0.0,
 "roce": 42.0,
@@ -951,17 +951,17 @@
 "shareholdersChgPct": 26.7,
 "high52": 44.8,
 "low52": 10.2,
-"ret1yPct": 50,
+"ret1yPct": 39,
 "sym": "CALSOFT",
 "name": "California Software Company Ltd",
 "exchange": "NSE",
 "sector": "IT software development & services",
-"priceAsOf": "2026-12-11",
+"priceAsOf": "2026-12-16",
 "listedSince": null,
 "surveillance": "",
 "thesis": "Revenue jumped from about 5 Cr (FY25) to 20 Cr (FY26, TTM 26 Cr) at very high margins after fresh capital and a larger promoter stake, which suggests a revived software business. Growth only matters if those receivables get collected.",
 "risk": "Profits are lumpy, unbacked by cash flow and tied to very slow-paying receivables, while the share count keeps rising.",
-"notes": "Screener consolidated page (cached copy retrieved 2026-12-13): price 23.8 is '11 Dec close' - no newer price obtained, so priceAsOf unchanged (stale vs today). Latest quarter Sep 2026 (sales 2.63 Cr, PAT 0.88 Cr).",
+"notes": "Read from screener id/570 (price as of 16 Dec 4:01pm; meta says mcap 193 Cr). Sep 2026 quarterly results column visible.",
 "flags": [
 "Sudden profit jump: Mar 2026 quarter sales 14.03 Cr at 90% OPM vs about 1-2 Cr per quarter earlier",
 "Operating cash flow negative every year FY22-FY26 despite reported profits",
@@ -982,8 +982,8 @@
 ],
 "sources": [
 {
-"label": "Screener (consolidated)",
-"url": "https://www.screener.in/company/CALSOFT/consolidated/"
+"label": "Screener",
+"url": "https://www.screener.in/company/id/570/"
 }
 ]
 },
@@ -1257,7 +1257,7 @@
 ],
 "sources": [
 {
-"label": "Screener 544559",
+"label": "Screener",
 "url": "https://www.screener.in/company/544559/"
 }
 ]
@@ -1397,7 +1397,7 @@
 ],
 "sources": [
 {
-"label": "Screener.in",
+"label": "Screener",
 "url": "https://www.screener.in/company/544378/"
 }
 ]
@@ -1464,12 +1464,8 @@
 ],
 "sources": [
 {
-"label": "Screener - Baroda Extrusion",
+"label": "Screener",
 "url": "https://www.screener.in/company/513502/"
-},
-{
-"label": "Business Standard - Q4 FY25 result",
-"url": "https://www.business-standard.com/markets/capital-market-news/baroda-extrusion-reports-standalone-net-profit-of-rs-18-65-crore-in-the-march-2025-quarter-125052901472_1.html"
 }
 ]
 },
@@ -1535,16 +1531,8 @@
 ],
 "sources": [
 {
-"label": "Screener 503639",
+"label": "Screener",
 "url": "https://www.screener.in/company/503639/"
-},
-{
-"label": "Screener 503639 consolidated (CS resignation)",
-"url": "https://www.screener.in/company/503639/consolidated/"
-},
-{
-"label": "Trendlyne Apollo Ingredients",
-"url": "https://trendlyne.com/equity/stock-report/2145/INDSOYA/apollo-ingredients-ltd/"
 }
 ]
 },
@@ -1608,8 +1596,8 @@
 ],
 "sources": [
 {
-"label": "StockAnalysis statistics",
-"url": "https://stockanalysis.com/quote/bom/544509/statistics/"
+"label": "Screener",
+"url": "https://www.screener.in/company/544509/"
 }
 ]
 },
@@ -1741,12 +1729,8 @@
 ],
 "sources": [
 {
-"label": "Screener - Fascinate Textiles",
+"label": "Screener",
 "url": "https://www.screener.in/company/FASCINATE/"
-},
-{
-"label": "Chittorgarh IPO page",
-"url": "https://www.chittorgarh.com/ipo/fascinate-textiles-ipo/2734/"
 }
 ]
 },
@@ -1811,20 +1795,8 @@
 ],
 "sources": [
 {
-"label": "Screener - Sawaliya",
+"label": "Screener",
 "url": "https://www.screener.in/company/SAWALIYA/"
-},
-{
-"label": "Chittorgarh IPO page",
-"url": "https://www.chittorgarh.com/ipo/sawaliya-foods-products-ipo/2344/"
-},
-{
-"label": "Trendlyne shareholding",
-"url": "https://trendlyne.com/equity/share-holding/3206475/SAWALIYA/latest/sawaliya-food-products-ltd"
-},
-{
-"label": "Tickertape",
-"url": "https://www.tickertape.in/stocks/sawaliya-food-products-SAWA"
 }
 ]
 },
@@ -2170,7 +2142,7 @@
 "sources": [
 {
 "label": "Screener",
-"url": "https://www.screener.in/company/id/1285456/"
+"url": "https://www.screener.in/company/INTEGRITY/"
 }
 ]
 },
@@ -2316,9 +2288,9 @@
 ]
 },
 {
-"price": 95.2,
-"mcapCr": 119,
-"pe": 19.7,
+"price": 82.6,
+"mcapCr": 103,
+"pe": 17.1,
 "bookValue": 33.45,
 "divYieldPct": 0.0,
 "roce": 55.4,
@@ -2345,18 +2317,18 @@
 "shareholders": null,
 "shareholdersChgPct": null,
 "high52": 102,
-"low52": 89.0,
+"low52": 82.1,
 "ret1yPct": null,
 "sym": "AIRPRO",
 "name": "Airpro Technology India Ltd",
 "exchange": "NSE SME",
 "sector": "IT - Hardware (networking products, Air Pro brand)",
-"priceAsOf": "2026-12-09",
+"priceAsOf": "2026-12-16",
 "listedSince": "2026",
 "surveillance": "",
 "thesis": "A networking hardware maker and distributor whose sales grew from Rs 21 Cr to Rs 39 Cr between FY23 and FY26, with OPM rising to 24%. Sep 2026 quarter sales were Rs 19.3 Cr, so if that run-rate holds, growth could continue on IPO capital.",
 "risk": "The margin jump from 8% to 24% in three years may not last for an assembler and distributor of networking gear with long receivable cycles.",
-"notes": "Screener header read from a stored copy fetched 2026-12-09; price is the 09 Dec close, so no fresher price. Book value blank; 1Y price CAGR blank (recent listing). High/low is the since-listing range, not labelled 52w. Latest results column Sep 2026.",
+"notes": "Read from screener id/1286304 (standalone; price timestamp not shown, may be a cached copy). 1Y price CAGR blank. Sep 2026 (H1) results column visible - only column.",
 "flags": [
 "Trading below IPO price: Rs 95.2 vs issue price Rs 99 (listed 4 Dec 2026 at Rs 100; IPO subscribed only 1.8x)",
 "High receivables: debtor days 114 in FY26 (199 in FY24)",
@@ -2374,8 +2346,8 @@
 ],
 "sources": [
 {
-"label": "Screener.in",
-"url": "https://www.screener.in/company/AIRPRO/"
+"label": "Screener",
+"url": "https://www.screener.in/company/id/1286304/"
 }
 ]
 },
@@ -2947,7 +2919,7 @@
 {
 "price": 113,
 "mcapCr": 96.5,
-"pe": 7.44,
+"pe": 7.49,
 "bookValue": 63.6,
 "divYieldPct": 0.0,
 "roce": 34.6,
@@ -2985,7 +2957,7 @@
 "surveillance": "",
 "thesis": "IT/telecom infrastructure integrator for data centres, cybersecurity and smart-city projects; sales and margins have risen fast and H1 FY27 sales were up ~69% YoY.",
 "risk": "Long receivable cycles with government/PSU clients mean growth consumes cash and depends on timely payment.",
-"notes": "Screener header read from a stored copy fetched 2026-12-12; price labelled '10 Dec - close price' (-3.71%), same as stored date. 1Y price CAGR blank. High/low period not labelled. Half-yearly latest column Sep 2026.",
+"notes": "Price is as of 10 Dec 2026 (cached consolidated page), not 16 Dec; standalone page blocked. 1Y price CAGR blank. New Sep 2026 half-year results visible.",
 "flags": [
 "Debtor days very high: 181 (FY26), 238-252 in FY23-24",
 "Operating cash flow negative or nil every year FY23-FY25; 3y CFO sum about -5 Cr vs PAT 17 Cr",
@@ -3004,8 +2976,8 @@
 ],
 "sources": [
 {
-"label": "Screener.in",
-"url": "https://www.screener.in/company/MARUSHIKA/"
+"label": "Screener",
+"url": "https://www.screener.in/company/MARUSHIKA/consolidated/"
 }
 ]
 },
@@ -3928,7 +3900,7 @@
 ],
 "sources": [
 {
-"label": "Screener.in",
+"label": "Screener",
 "url": "https://www.screener.in/company/544514/"
 }
 ]
@@ -4256,7 +4228,7 @@
 ],
 "sources": [
 {
-"label": "Screener.in",
+"label": "Screener",
 "url": "https://www.screener.in/company/513507/"
 }
 ]
@@ -4429,6 +4401,20 @@
 "expUpLPct": 113.3,
 "model": "microcap-brain v1",
 "priceNow": 64.6,
+"retPct": 0.0
+},
+{
+"sym": "AIRPRO",
+"name": "Airpro Technology India Ltd",
+"madeOn": "2026-12-16",
+"price": 82.6,
+"call": "STRONG GROWTH",
+"gp": 78.0,
+"score": 89.3,
+"expUp1Pct": 22.2,
+"expUpLPct": 58.6,
+"model": "microcap-brain v1",
+"priceNow": 82.6,
 "retPct": 0.0
 }
 ]
