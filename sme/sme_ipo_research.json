@@ -1,52 +1,10 @@
 {
 "ipos": [
 {
-"ipo": "ajpack",
-"name": "A J Packaging",
-"exchange": "NSE SME",
-"status": "Listed 8 Dec",
-"open": "2026-12-01",
-"close": "2026-12-03",
-"allotment": "2026-12-04",
-"listing": "2026-12-08",
-"priceLow": 175,
-"priceHigh": 180,
-"lot": 800,
-"minRetail": 288000,
-"issueCr": 54.0,
-"freshCr": 49.5,
-"ofsCr": 4.5,
-"leadManager": "D & A Financial Services Pvt Ltd",
-"marketMaker": "R. K. Stockholding (P) Ltd",
-"registrar": "MUFG Intime India",
-"gmp": 13,
-"gmpAlt": "Final ₹13 investorgain (7 Dec and 8 Dec 9:41 AM); peak ₹26 on 30 Nov–1 Dec",
-"subTotal": 28.71,
-"subAsOf": "Final, 3 Dec",
-"mcapCr": 189.09,
-"pePost": 23.9,
-"pePeer": "6.6x–70x (Rajeshwari 6.6, Shetron 26.1, Kaira 69.8)",
-"debtEquity": 1.69,
-"roe": 17.79,
-"roce": 17.41,
-"promoterPre": 92.72,
-"promoterPost": 66.07,
-"sector": "Metal tin containers & printed sheets",
-"verdict": "NEUTRAL",
-"fundamentals": 5,
-"valuation": 5,
-"management": 4,
-"growth": 6,
-"sentiment": 5,
-"manipulationRisk": 4,
-"gmpPct": 7.22,
-"sharesCr": 1.0505
-},
-{
 "ipo": "aditya",
 "name": "Aditya Creative Ornaments",
 "exchange": "NSE SME",
-"status": "Closed · lists 16 Dec",
+"status": "Listed 16 Dec",
 "open": "2026-12-09",
 "close": "2026-12-11",
 "allotment": "2026-12-14",
@@ -61,7 +19,7 @@
 "marketMaker": "SKSE Securities Ltd",
 "registrar": "Integrated Registry Management Services Pvt Ltd",
 "gmp": 0.5,
-"gmpAlt": "₹0.5 investorgain (15 Dec) vs ₹0.5 alphave",
+"gmpAlt": "₹0.5 final investorgain (16 Dec 9:37 AM); listed at ₹105.90 (−0.09%) on NSE SME, ₹102.05 at 10:12 AM (HDFC Sky); day close not found",
 "subTotal": 1.49,
 "subAsOf": "Final, 11 Dec (ipoguru 1.49x; chittorgarh/investorgain last showed 1.43x at 5:55 PM)",
 "sharesCr": 1.7976,
@@ -103,9 +61,9 @@
 "marketMaker": "Hem Finlease Pvt Ltd",
 "registrar": "Cameo Corporate Services Ltd",
 "gmp": 0,
-"gmpAlt": "₹0 investorgain (15 Dec) vs ₹0 ipomarket and alphave",
-"subTotal": 1.43,
-"subAsOf": "Day 1, 15 Dec 5:40 PM IST (chittorgarh; investorgain 1.42x). Anchor book 14 Dec: ₹16.10 Cr from 10 funds at ₹118",
+"gmpAlt": "₹0 investorgain (16 Dec 6:36 PM, not quoting)",
+"subTotal": 1.5,
+"subAsOf": "Day 2, 16 Dec 5:55 PM IST (investorgain live report)",
 "sharesCr": 1.78096,
 "mcapCr": 210.15,
 "pePost": 12.71,
@@ -229,9 +187,9 @@
 "marketMaker": null,
 "registrar": "Bigshare Services Pvt Ltd",
 "gmp": 25,
-"gmpAlt": "₹25 investorgain (15 Dec) vs ₹25 ipomarket and ipogreymarketpremium; alphave ₹25",
-"subTotal": 0.33,
-"subAsOf": "Day 1, 15 Dec evening (investorgain 0.33x; chittorgarh 0.32x at 2:55 PM)",
+"gmpAlt": "₹25 investorgain (16 Dec 6:37 PM)",
+"subTotal": 0.43,
+"subAsOf": "Day 2, 16 Dec 5:55 PM IST (investorgain live report)",
 "sharesCr": 1.14288,
 "mcapCr": 221.72,
 "pePost": null,
@@ -271,7 +229,7 @@
 "marketMaker": "Giriraj Stock Broking",
 "registrar": "Bigshare Services",
 "gmp": 1,
-"gmpAlt": "₹1 investorgain (15 Dec; was ₹34 on 14 Dec) vs ₹1 ipogreymarketpremium; ipogyani ₹15.5 (6:46 PM); ipomarket ₹25 (10:30 AM, older)",
+"gmpAlt": "₹1 investorgain (16 Dec 6:37 PM; was ₹34 on 14 Dec); ipogyani ₹15.5 (15 Dec 6:46 PM)",
 "subTotal": 2.18,
 "subAsOf": "Day 3, 15 Dec 5:19 PM IST (HDFC Sky; investorgain 2.18x). Exchange final figures not yet confirmed",
 "sharesCr": 1.5291,
@@ -313,9 +271,9 @@
 "marketMaker": "Anant Securities",
 "registrar": "KFin Technologies Ltd",
 "gmp": 8,
-"gmpAlt": "₹8 investorgain (15 Dec 6:02 PM, first quote) vs ₹8 ipogreymarketpremium; ipomarket ₹0 (7:32 AM)",
-"subTotal": 0.98,
-"subAsOf": "Day 1, 15 Dec evening (investorgain 0.98x; ipoguru 0.5x at 1:22 PM). Fixed price, no QIB portion (QIB shown as 0)",
+"gmpAlt": "₹8 investorgain (16 Dec 6:37 PM)",
+"subTotal": 4.68,
+"subAsOf": "Day 2, 16 Dec 5:55 PM IST (investorgain live report). Fixed price, no QIB portion (QIB shown as 0)",
 "sharesCr": 0.79536,
 "mcapCr": 61.24,
 "pePost": 14.72,
@@ -424,7 +382,7 @@
 "ipo": "sobo",
 "name": "Sobo Films Holding",
 "exchange": "BSE SME",
-"status": "Closed · lists 16 Dec",
+"status": "Listed 16 Dec",
 "open": "2026-12-09",
 "close": "2026-12-11",
 "allotment": "2026-12-14",
@@ -439,7 +397,7 @@
 "marketMaker": "Comfort Securities Ltd",
 "registrar": "Bigshare Services Pvt Ltd",
 "gmp": 1,
-"gmpAlt": "₹1 investorgain (15 Dec) vs ₹1 alphave",
+"gmpAlt": "₹1 final investorgain (16 Dec 9:37 AM); listed on BSE SME 16 Dec — listing price not found in sources checked by 7 PM IST",
 "subTotal": 1.5,
 "subAsOf": "Final, 11 Dec (ipoguru 1.5x; HDFC Sky 1.44x at 5:19 PM)",
 "sharesCr": 1.1442,
@@ -566,9 +524,9 @@
 "marketMaker": "Aryaman Capital Markets Ltd",
 "registrar": "MUFG Intime India Pvt Ltd",
 "gmp": 0,
-"gmpAlt": "₹0 investorgain (15 Dec); ipoguru: grey market not quoting; ipomarket ₹0",
-"subTotal": 0.67,
-"subAsOf": "Day 1, 15 Dec 4:48 PM IST (chittorgarh; investorgain shows 0.59x)",
+"gmpAlt": "₹0 investorgain (16 Dec 6:36 PM, not quoting)",
+"subTotal": 0.9,
+"subAsOf": "Day 2, 16 Dec 5:55 PM IST (investorgain live report)",
 "mcapCr": 140.96,
 "pePost": 19.8,
 "pePeer": "Aten Papers & Foam 2.7x, Shreenath Paper Products 9.0x (Chanakya); RHP names no listed peers; ipoguru cites industry 5.8x",
@@ -607,7 +565,7 @@
 "marketMaker": "Allwin Securities Ltd",
 "registrar": "Bigshare Services Pvt Ltd",
 "gmp": 0,
-"gmpAlt": "₹0 investorgain (15 Dec); ipomarket ₹0",
+"gmpAlt": "₹0 investorgain (16 Dec 6:34 PM, not quoting)",
 "subTotal": null,
 "subAsOf": "Not open yet",
 "mcapCr": 247.98,
@@ -649,7 +607,7 @@
 "marketMaker": "Pune E Stock Broking Ltd",
 "registrar": "Bigshare Services Pvt Ltd",
 "gmp": 0,
-"gmpAlt": "₹0 investorgain (15 Dec); ipomarket ₹0",
+"gmpAlt": "₹0 investorgain (16 Dec 6:34 PM, not quoting)",
 "subTotal": null,
 "subAsOf": "Not open yet",
 "mcapCr": 71.32,
@@ -671,49 +629,93 @@
 "sharesCr": 0.95092,
 "gmpPct": 0.0,
 "minRetail": 240000
+},
+{
+"ipo": "neptune",
+"name": "Neptune Holidays",
+"exchange": "BSE SME",
+"status": "Opens 21 Dec",
+"open": "2026-12-21",
+"close": "2026-12-23",
+"allotment": "2026-12-24",
+"listing": "2026-12-29",
+"priceLow": 68,
+"priceHigh": 72,
+"lot": 1600,
+"issueCr": 33.18,
+"freshCr": 26.68,
+"ofsCr": 6.5,
+"leadManager": "Smart Horizon Capital Advisors Pvt Ltd",
+"marketMaker": "Shreni Shares Ltd",
+"registrar": "Bigshare Services Pvt Ltd",
+"gmp": 0,
+"gmpAlt": "₹0 investorgain (16 Dec, not quoting yet); ipoguru and ipoplatform show no GMP yet",
+"subTotal": null,
+"subAsOf": "Not open yet",
+"mcapCr": 120.18,
+"pePost": 118.99,
+"pePeer": "Sector average 15.66x (ipoplatform, SME travel peers such as UHM Vacation, Helloji Holidays, Travelstack Tech, Waterways Leisure Tourism); listed peers Easy Trip Planners, Le Travenues (ixigo), Thomas Cook India, industry P/E 51.45x, range 17.19–116.47x (ipoguru, DRHP)",
+"debtEquity": 1.1,
+"roe": 15.52,
+"roce": 9.69,
+"promoterPre": 100.0,
+"promoterPost": 71.55,
+"sector": "Travel & tourism – B2B tour packages, MICE/weddings, hotel/air/cab bookings (Kolkata-based)",
+"verdict": "AVOID",
+"fundamentals": 3,
+"valuation": 2,
+"management": 4,
+"growth": 3,
+"sentiment": 2,
+"manipulationRisk": 3,
+"sharesCr": 1.6691825,
+"gmpPct": 0.0,
+"minRetail": 230400
+},
+{
+"ipo": "ecofuel",
+"name": "Ecofuel Systems (India) Ltd",
+"exchange": "NSE SME",
+"status": "Opens 21 Dec",
+"open": "2026-12-21",
+"close": "2026-12-23",
+"allotment": "2026-12-24",
+"listing": "2026-12-29",
+"priceLow": 102,
+"priceHigh": 108,
+"lot": 1200,
+"issueCr": 64.83,
+"freshCr": 64.83,
+"ofsCr": 0.0,
+"leadManager": "Arihant Capital Markets Ltd",
+"marketMaker": "Nikunj Stock Brokers Ltd",
+"registrar": "Skyline Financial Services Pvt Ltd",
+"gmp": 0,
+"gmpAlt": "₹0 investorgain (16 Dec, not quoting yet); ipoguru ₹0; a2zipo ₹0; unp.me ₹0/unquoted",
+"subTotal": null,
+"subAsOf": "Not open yet",
+"mcapCr": 234.88,
+"pePost": null,
+"pePeer": "FY26 PAT not found, so post-issue P/E on FY26 not computable; 19.22x FY25 PAT (Chanakya), 18.09x annualised Sep-24 (Chittorgarh, stale). No direct listed peer (Chanakya); Chittorgarh auto-components SME IPO median P/E 14.25x; ipoplatform sector avg 19.51x",
+"debtEquity": 0.17,
+"roe": 17.19,
+"roce": 21.09,
+"promoterPre": 98.28,
+"promoterPost": 71.16,
+"sector": "Alternate-fuel (LPG/CNG/LNG) vehicle conversion kits – exclusive India distributor of Landi Renzo's LOVATO kits, retrofitting and testing (Mumbai)",
+"verdict": "AVOID",
+"fundamentals": 4,
+"valuation": 4,
+"management": 4,
+"growth": 5,
+"sentiment": 3,
+"manipulationRisk": 5,
+"sharesCr": 2.17482,
+"gmpPct": 0.0,
+"minRetail": 259200
 }
 ],
 "financials": [
-{
-"ipo": "ajpack",
-"period": "FY24",
-"revenueCr": 210.03,
-"ebitdaCr": 18.69,
-"patCr": 3.78,
-"netWorthCr": 26.7,
-"borrowingsCr": 70.13,
-"cfoCr": 16.17
-},
-{
-"ipo": "ajpack",
-"period": "FY25",
-"revenueCr": 193.46,
-"ebitdaCr": 21.47,
-"patCr": 5.12,
-"netWorthCr": 37.33,
-"borrowingsCr": 69.79,
-"cfoCr": 13.03
-},
-{
-"ipo": "ajpack",
-"period": "FY26",
-"revenueCr": 223.03,
-"ebitdaCr": 26.63,
-"patCr": 7.91,
-"netWorthCr": 44.46,
-"borrowingsCr": 75.0,
-"cfoCr": 15.75
-},
-{
-"ipo": "ajpack",
-"period": "Q1 Jun-26",
-"revenueCr": 78.86,
-"ebitdaCr": 8.66,
-"patCr": 3.49,
-"netWorthCr": 47.95,
-"borrowingsCr": 70.69,
-"cfoCr": 2.23
-},
 {
 "ipo": "aditya",
 "period": "FY24",
@@ -1303,89 +1305,89 @@
 "netWorthCr": 18.69,
 "borrowingsCr": 1.06,
 "cfoCr": null
+},
+{
+"ipo": "neptune",
+"period": "FY24",
+"revenueCr": 101.95,
+"ebitdaCr": 12.74,
+"patCr": 8.11,
+"netWorthCr": 21.99,
+"borrowingsCr": 18.84,
+"cfoCr": null
+},
+{
+"ipo": "neptune",
+"period": "FY25",
+"revenueCr": 122.79,
+"ebitdaCr": 11.39,
+"patCr": 6.13,
+"netWorthCr": 27.21,
+"borrowingsCr": 19.47,
+"cfoCr": null
+},
+{
+"ipo": "neptune",
+"period": "FY26",
+"revenueCr": 121.21,
+"ebitdaCr": 4.75,
+"patCr": 1.01,
+"netWorthCr": 28.96,
+"borrowingsCr": 20.52,
+"cfoCr": null
+},
+{
+"ipo": "neptune",
+"period": "Q1 Jun-26",
+"revenueCr": 57.88,
+"ebitdaCr": 7.06,
+"patCr": 4.87,
+"netWorthCr": 33.83,
+"borrowingsCr": 37.32,
+"cfoCr": null
+},
+{
+"ipo": "ecofuel",
+"period": "FY24",
+"revenueCr": 75.72,
+"ebitdaCr": 11.97,
+"patCr": 7.36,
+"netWorthCr": 58.81,
+"borrowingsCr": 19.13,
+"cfoCr": -1.01
+},
+{
+"ipo": "ecofuel",
+"period": "FY25",
+"revenueCr": 81.03,
+"ebitdaCr": 18.05,
+"patCr": 12.22,
+"netWorthCr": 71.03,
+"borrowingsCr": 11.82,
+"cfoCr": -4.51
+},
+{
+"ipo": "ecofuel",
+"period": "FY26",
+"revenueCr": 95.06,
+"ebitdaCr": null,
+"patCr": null,
+"netWorthCr": null,
+"borrowingsCr": null,
+"cfoCr": null
+},
+{
+"ipo": "ecofuel",
+"period": "H1 Sep-26",
+"revenueCr": 74.41,
+"ebitdaCr": null,
+"patCr": null,
+"netWorthCr": null,
+"borrowingsCr": null,
+"cfoCr": null
 }
 ],
 "gmp": [
-{
-"ipo": "ajpack",
-"date": "2026-11-20",
-"gmp": 0
-},
-{
-"ipo": "ajpack",
-"date": "2026-11-23",
-"gmp": 20
-},
-{
-"ipo": "ajpack",
-"date": "2026-11-24",
-"gmp": 18
-},
-{
-"ipo": "ajpack",
-"date": "2026-11-25",
-"gmp": 24
-},
-{
-"ipo": "ajpack",
-"date": "2026-11-26",
-"gmp": 24
-},
-{
-"ipo": "ajpack",
-"date": "2026-11-27",
-"gmp": 24
-},
-{
-"ipo": "ajpack",
-"date": "2026-11-28",
-"gmp": 24
-},
-{
-"ipo": "ajpack",
-"date": "2026-11-29",
-"gmp": 24
-},
-{
-"ipo": "ajpack",
-"date": "2026-11-30",
-"gmp": 26
-},
-{
-"ipo": "ajpack",
-"date": "2026-12-01",
-"gmp": 26
-},
-{
-"ipo": "ajpack",
-"date": "2026-12-02",
-"gmp": 21
-},
-{
-"ipo": "ajpack",
-"date": "2026-12-03",
-"gmp": 14
-},
-{
-"ipo": "ajpack",
-"date": "2026-12-04",
-"gmp": 8
-},
-{
-"ipo": "ajpack",
-"date": "2026-12-05",
-"gmp": 8
-},
-{
-"ipo": "ajpack",
-"date": "2026-12-06",
-"gmp": 10
-},
-{
-"ipo": "ajpack",
-"date": "2026-12-07",
-"gmp": 13
-},
 {
 "ipo": "aditya",
 "date": "2026-12-09",
@@ -1795,33 +1797,54 @@
 "ipo": "apar",
 "date": "2026-12-15",
 "gmp": 0
+},
+{
+"ipo": "alps",
+"date": "2026-12-16",
+"gmp": 0
+},
+{
+"ipo": "dasra",
+"date": "2026-12-16",
+"gmp": 25
+},
+{
+"ipo": "metatech",
+"date": "2026-12-16",
+"gmp": 8
+},
+{
+"ipo": "paptech",
+"date": "2026-12-16",
+"gmp": 0
+},
+{
+"ipo": "govindah",
+"date": "2026-12-16",
+"gmp": 1
+},
+{
+"ipo": "harit",
+"date": "2026-12-16",
+"gmp": 0
+},
+{
+"ipo": "apar",
+"date": "2026-12-16",
+"gmp": 0
+},
+{
+"ipo": "neptune",
+"date": "2026-12-16",
+"gmp": 0
+},
+{
+"ipo": "ecofuel",
+"date": "2026-12-16",
+"gmp": 0
 }
 ],
 "subscription": [
-{
-"ipo": "ajpack",
-"day": "Day 1 (1 Dec)",
-"qib": 11.65,
-"nii": 2.01,
-"retail": 2.59,
-"total": 5.02
-},
-{
-"ipo": "ajpack",
-"day": "Day 2 (2 Dec)",
-"qib": 11.65,
-"nii": 5.91,
-"retail": 7.5,
-"total": 8.33
-},
-{
-"ipo": "ajpack",
-"day": "Day 3 final (3 Dec)",
-"qib": 21.15,
-"nii": 40.59,
-"retail": 27.86,
-"total": 28.71
-},
 {
 "ipo": "aditya",
 "day": "Day 1 (9 Dec, 5 PM)",
@@ -2069,79 +2092,41 @@
 "nii": 0.67,
 "retail": 0.33,
 "total": 0.5
+},
+{
+"ipo": "alps",
+"day": "Day 2 (16 Dec, 5:55 PM)",
+"qib": 4.5,
+"nii": 0.46,
+"retail": 0.32,
+"total": 1.5
+},
+{
+"ipo": "dasra",
+"day": "Day 2 (16 Dec, 5:55 PM)",
+"qib": 3.76,
+"nii": 0.95,
+"retail": 0.24,
+"total": 0.43
+},
+{
+"ipo": "metatech",
+"day": "Day 2 (16 Dec, 5:55 PM)",
+"qib": 0.0,
+"nii": 5.28,
+"retail": 4.08,
+"total": 4.68
+},
+{
+"ipo": "paptech",
+"day": "Day 2 (16 Dec, 5:55 PM)",
+"qib": 1.06,
+"nii": 1.62,
+"retail": 0.16,
+"total": 0.9
 }
 ],
 "profile": [
-{
-"ipo": "ajpack",
-"key": "business",
-"text": "Hyderabad maker (since 1995) of 3-piece printed metal tin containers (50 g–5 kg) and printed/lacquered tin sheets for food, coffee, ghee, FMCG and paint companies. Plants in Hyderabad (10,000 MT) and Ghaziabad (5,000 MT); utilisation 58% in FY26, 67% in Q1 FY27. Star Export House, EOU."
-},
-{
-"ipo": "ajpack",
-"key": "customers",
-"text": "CCL Products, Haldiram's, Marico, Asian Paints, Mrs. Bectors, Indus Coffee, Modigold and others. Top 10 = 66% of FY26 revenue, 77% in Q1 FY27; no long-term contracts. Top 10 suppliers ≈80% of purchases. Telangana 59%, UP 29%, Maharashtra 12% of FY26 sales."
-},
-{
-"ipo": "ajpack",
-"key": "moat",
-"text": "Weak to moderate: 30-year record, blue-chip customers, plants in south and north. But cans are a commodity driven by tinplate prices, net margin only ≈3.5–4.4%, and capacity is under-used."
-},
-{
-"ipo": "ajpack",
-"key": "debt",
-"text": "Borrowings ₹75.0 Cr at Mar-26 (D/E 1.69x), ₹70.7 Cr at Jun-26 (1.47x). EBITDA/interest 2.73x FY26 (calculated). ₹7 Cr of IPO money repays debt. Inventory ₹86 Cr (141 days) ≈1.9x net worth."
-},
-{
-"ipo": "ajpack",
-"key": "management",
-"text": "Agarwal family: Chairman Ajay Agarwal (66, 30+ yrs), MD Nitin Agarwal (40, Manchester master's). Auditor Chowdary & Rao. Promoter group 92.72% → 66.07%; no pledge. Pays ₹0.50/share dividend yearly."
-},
-{
-"ipo": "ajpack",
-"key": "relatedParty",
-"text": "Large two-way trade with promoter firm A J Cans (same business): FY26 sales ₹26.6 Cr and purchases ₹27.2 Cr (≈12% of revenue each way). Factory I leased from a promoter-group firm (₹36 lakh/yr). ₹1.82 Cr promoter loans (Jun-26). Pre-IPO shares sold at ₹115 (Jan 2025–Jan 2026); OFS seller's cost ₹10.08."
-},
-{
-"ipo": "ajpack",
-"key": "legal",
-"text": "Company: 10 tax, 1 regulatory, 1 civil case (₹2.13 Cr). Promoter: 2 criminal and 14 tax cases (₹0.81 Cr). Section 441 compounding application (Feb 2026); late GST payments. Contingent: disputed GST ₹1.10 Cr, LCs ₹3.66 Cr."
-},
-{
-"ipo": "ajpack",
-"key": "market",
-"text": "Market share not disclosed. Listed peers: Rajeshwari Cans (P/E 6.6x), Shetron (26.1x), Kaira Can (69.8x); RHP industry average 34x. Revenue CAGR 17.4% FY21–26."
-},
-{
-"ipo": "ajpack",
-"key": "industry",
-"text": "Demand from packaged food, coffee, ghee/oil, FMCG and paints, plus premium gift tins; plastic-reduction push favours recyclable metal. Steel/aluminium Quality Control Orders can raise tinplate costs; raw material ≈73% of income. RHP market data is from a company-paid D&B report."
-},
-{
-"ipo": "ajpack",
-"key": "bull",
-"text": "FY29 revenue ≈₹365 Cr, PAT ≈₹18 Cr: 18% CAGR, utilisation to ≈80%, PAT margin ≈5%."
-},
-{
-"ipo": "ajpack",
-"key": "base",
-"text": "FY29 revenue ≈₹300 Cr, PAT ≈₹12 Cr: 10% CAGR with FMCG demand, PAT margin ≈4%."
-},
-{
-"ipo": "ajpack",
-"key": "bear",
-"text": "FY29 revenue ≈₹240 Cr, PAT ≈₹6 Cr: loss of 1–2 top customers, tinplate spike, margin back to ≈2.5%."
-},
-{
-"ipo": "ajpack",
-"key": "profitJump",
-"text": "YES — PAT 3.78 → 5.12 → 7.91 Cr (FY26 +55%); Q1 FY27 annualises to ≈₹14 Cr (+76%) while FY25 revenue fell 8%. Working-capital ask assumes receivable days jump from ≈15–21 to 45."
-},
-{
-"ipo": "ajpack",
-"key": "reservation",
-"text": "QIB 50% (anchors up to 60% of it), NII 15%, Retail 35%; market maker 1,50,400 shares. Anchor bidding 30 Nov."
-},
 {
 "ipo": "aditya",
 "key": "business",
@@ -3191,93 +3176,149 @@
 "ipo": "apar",
 "key": "reservation",
 "text": "24,99,200 fresh shares; market maker Pune E Stock Broking 1,20,000; net offer 23,79,200. Chittorgarh split: QIB 11,84,000 (49.76%, incl. anchor 7,10,400), NII 3,60,000 (15.13%), individuals 8,35,200 (35.10%). Retail minimum is 2 lots = 3,200 shares = ₹2,40,000 (Chanakya, Chittorgarh); multibagg shows ₹1,20,000 for one lot."
+},
+{
+"ipo": "neptune",
+"key": "business",
+"text": "Kolkata tour operator set up in February 2009. Its main business is B2B: it pre-buys hotel nights, cabs, airline seats and charter flights (mainly for Bhutan, East and North-East India and Rajasthan) and sells packages, MICE events and weddings to travel agents and corporates. A subsidiary, Neptune Tours & Travels, sells B2C holidays. Sources disagree on the subsidiary: ipoguru calls it wholly owned, while ipoplatform says 71.96%. It does not own hotels, planes or vehicles. It had 84 staff in Feb 2026 (ipoguru), against 121 in Jan 2025 (older DRHP)."
+},
+{
+"ipo": "neptune",
+"key": "customers",
+"text": "Mostly travel agents (68% of H1 FY26 revenue), then corporates (17%) and direct customers (5%). Customer concentration is moderate: the top customer was 14.08% and the top 10 were 23.84% of H1 FY26 revenue (19.55% in FY25). Supplier concentration is higher and rising: the top 10 suppliers were 50.12% of purchases in H1 FY26, up from 36.49% in FY25. Domestic packages are about 63% of revenue."
+},
+{
+"ipo": "neptune",
+"key": "moat",
+"text": "Weak. Pre-booked inventory and agent relationships in Bhutan and the North-East help, but B2B travel is a low-margin, price-competitive trading business with easy entry. Pre-buying inventory also carries working-capital and unsold-inventory risk."
+},
+{
+"ipo": "neptune",
+"key": "profitJump",
+"text": "YES, and it is erratic. PAT went 8.11 Cr (FY24) → 6.13 Cr (FY25) → 1.01 Cr (FY26), then Q1 Jun-26 alone showed 4.87 Cr, almost 5x the whole of FY26, on 57.88 Cr income (Chittorgarh). H1 Sep-25 PAT was 2.02 Cr, which implies H2 FY26 was loss-making. FY24 PAT is 8.11 Cr in the latest DRHP (ipoguru) but 9.33 Cr in the older, withdrawn filing (ipoplatform/kotak/indiaipo). Operating cash flow was negative (−1.38 Cr) in H1 FY26. FY24–FY26 CFO was not found."
+},
+{
+"ipo": "neptune",
+"key": "debt",
+"text": "Debt is rising, mostly short-term bank overdrafts: borrowings were 18.84 Cr (FY24), 19.47 Cr (FY25), 20.52 Cr (FY26) and 37.32 Cr at Jun-26, so D/E is 1.10x (Chittorgarh). About 19.86 Cr of the fresh issue (company 6.56 Cr plus 13.30 Cr routed via the subsidiary) is earmarked to repay borrowings (ipoguru/indiaipo, latest DRHP)."
+},
+{
+"ipo": "neptune",
+"key": "market",
+"text": "At ₹72 the post-issue market cap is about ₹120.18 Cr (1,66,91,825 shares; Chittorgarh also shows ₹120.18 Cr, ipoplatform ₹119.17 Cr). That is about 118.99x FY26 PAT. Chittorgarh shows P/E 93.51x on EPS ₹0.77. ipoplatform's 9.92x P/E appears to use the old FY24 EPS of ₹7.26, and it is misleading. On annualised Q1 FY27 PAT (4.87×4) the P/E would be about 6x, but one strong seasonal quarter is not a reliable base."
+},
+{
+"ipo": "neptune",
+"key": "management",
+"text": "Promoters are the Bhatter family (Chandra Prakash Bhatter, Chairman & MD; Dinesh Kumar Bhatter; Santoshi Bhatter) plus group firms Novelty Merchants, Neptune Aviations, Neptune Leisure & Holidays and Chandresh Investment Consultants LLP. Holding is 100% pre-issue and 71.55% post-issue per Chittorgarh. ipoguru says 94.11% promoter group pre-issue, and ipoplatform says 72.16% post-issue. Eight promoter-side sellers in the OFS have average costs of only ₹0.09–₹2.57 per share. Auditor not found."
+},
+{
+"ipo": "neptune",
+"key": "relatedParty",
+"text": "Several promoter-group companies carry the Neptune name (Neptune Aviations, Neptune Leisure & Holidays), and the B2C subsidiary is partly or wholly owned. That makes related-party dealings likely, but amounts were not found in the sources read. ₹13.30 Cr of IPO money passes to the subsidiary to repay its loans."
+},
+{
+"ipo": "neptune",
+"key": "legal",
+"text": "Two tax cases total about ₹4.22 Cr, including a ₹3.45 Cr GST demand before the Sikkim High Court (ipoguru). An earlier offer document was filed in Mar 2025 and withdrawn on 24 Jul 2025 (indiaipo). That version was a fresh-only 48 lakh share issue under Horizon Management. The company refiled in Mar 2026 with an OFS and a different lead manager. No promoter criminal cases were found in the sources read."
+},
+{
+"ipo": "neptune",
+"key": "industry",
+"text": "Indian domestic and outbound tourism is growing, and the North-East and Bhutan are rising destinations. B2B package wholesaling is fragmented, seasonal and thin-margin, and it competes with online platforms (MakeMyTrip, EaseMyTrip, ixigo) and large operators such as Thomas Cook. Demand is cyclical, and disruptions (weather, border, health) hit quickly."
+},
+{
+"ipo": "neptune",
+"key": "bull",
+"text": "Analyst estimate: FY29 income ≈₹170 Cr and PAT ≈₹10 Cr. This assumes the Q1 FY27 margin recovery holds, growth runs at about 12% a year, and IPO-funded debt repayment cuts interest costs."
+},
+{
+"ipo": "neptune",
+"key": "base",
+"text": "Analyst estimate: FY29 income ≈₹145 Cr and PAT ≈₹5 Cr. This assumes growth of about 6% a year and a PAT margin near the FY25–H1 FY26 level of 3–4%."
+},
+{
+"ipo": "neptune",
+"key": "bear",
+"text": "Analyst estimate: FY29 income ≈₹115 Cr and PAT ≈₹1 Cr or a loss. This assumes revenue stays flat as in FY25–FY26, overdraft debt keeps rising, and margins stay near the FY26 level (~1%)."
+},
+{
+"ipo": "neptune",
+"key": "reservation",
+"text": "Total issue 46,08,000 shares (fresh 37,05,600 + OFS 9,02,400) = ₹33.18 Cr at ₹72. Chittorgarh shows ₹30.53 Cr excluding the market-maker portion. Chittorgarh split: market maker (Shreni Shares) 3,68,000; anchor 0; QIB 44,800; NII 10,59,200; retail 31,36,000. The QIB portion is unusually tiny and there is no anchor book. The retail minimum is 2 lots = 3,200 shares = ₹2,30,400."
+},
+{
+"ipo": "ecofuel",
+"key": "business",
+"text": "Mumbai company set up in 2003 that trades, distributes, fits and tests LPG, CNG and LNG conversion kits for three-wheelers, cars and heavy vehicles. Its core asset is exclusive Indian distribution of the Italian LOVATO brand made by Landi Renzo SpA (since 2012). It sells through dealers and retrofit centres and to OEMs, fleets and government tenders, and has a cylinder subsidiary, Ecofuel Cylinders Pvt Ltd. 62 employees as of 30 Sep 2026 (Chittorgarh)."
+},
+{
+"ipo": "ecofuel",
+"key": "customers",
+"text": "Top 10 customers were 59.92% of FY25 operating revenue (Chanakya, from the draft). Tender-based orders make payments lumpy. Supplier side is even more concentrated: kits come mainly from one foreign supplier, Landi Renzo; a supplier concentration figure was not found."
+},
+{
+"ipo": "ecofuel",
+"key": "moat",
+"text": "Narrow and borrowed: the moat is the Landi Renzo/LOVATO exclusivity, which the draft says runs only until 31 Dec 2026 — two days after listing — and no renewal could be verified (Chanakya, hdfcsky, multibagg). Without it the company is a kit trader facing low-cost unorganised rivals and the slow shift from ICE retrofits to EVs."
+},
+{
+"ipo": "ecofuel",
+"key": "profitJump",
+"text": "YES — PAT went 1.76 → 7.36 → 12.22 Cr (FY23–FY25) and EBITDA margin rose from ~8–10% to ~22% (ipoplatform 22.28%, Chanakya 21.60%, draft KPI table 25.60%). Operating cash flow was negative every year (FY25 −4.51 Cr vs 12.22 Cr PAT, per Chanakya; Kotak's older filing showed FY24 CFO +1.90 Cr). FY26 and H1 Sep-26 profit not found; only revenue is shown (95.06 Cr FY26, 74.41 Cr H1, Chittorgarh) — H1 revenue is already 78% of full FY26, a sharp acceleration just before the IPO. History is also volatile: FY22 total income was 166.46 Cr before collapsing to 47.98 Cr in FY23."
+},
+{
+"ipo": "ecofuel",
+"key": "debt",
+"text": "Moderate and falling: borrowings 19.13 Cr (FY24) to 11.82 Cr (FY25), D/E 0.17x (ipoplatform); hdfcsky gives FY25 borrowings 11.76 Cr. Latest (Sep-26) debt not found. No IPO money goes to repay debt, but promoters regularly lend to and take back unsecured loans from the company."
+},
+{
+"ipo": "ecofuel",
+"key": "market",
+"text": "At ₹108 the post-issue market cap is ₹234.88 Cr on 2,17,48,161 shares. That is 19.22x FY25 PAT (Chanakya); P/E on FY26 PAT could not be computed because FY26 PAT was not found. Chittorgarh's 18.09x/22.36x figures are based on stale FY24/Sep-24 data. Auto-component SME IPO peers had a median P/E of 14.25x (Chittorgarh); ROE 17.19% and ROCE 21.09% for FY25 (ipoplatform; Chittorgarh shows FY24 13.76%/15.03%)."
+},
+{
+"ipo": "ecofuel",
+"key": "management",
+"text": "Promoters Virendra Maneklal Vora (MD), Vibha Virendra Vora and Nemin Virendra Vora hold 98.28% before and about 71.16% after the issue (Chittorgarh/hdfcsky/Chanakya; ipocentral/ipoplatform show 98.69% pre). Their average cost is about ₹1.9 per share (Nemin: nil) versus ₹108 issue price, helped by a 4:17 bonus issue in Sep 2024. Auditor per draft: Vishal & Co.; promoter cost certified by Vishal H Shah & Associates."
+},
+{
+"ipo": "ecofuel",
+"key": "relatedParty",
+"text": "Draft shows sales to and purchases from Odysse Electric Vehicles Pvt Ltd, a related party: sales 4.32 Cr and purchases 3.13 Cr in FY25 (FY23 sales 7.84 Cr). Promoters lease premises to the company, draw remuneration, and lend/withdraw large unsecured loans each year. ₹10.50 Cr of IPO money will be lent to the subsidiary Ecofuel Cylinders."
+},
+{
+"ipo": "ecofuel",
+"key": "legal",
+"text": "Per the draft: company has 19 tax cases (~₹0.57 Cr). Promoters face 1 criminal case (₹0.50 Cr), 1 material civil case (~₹1.10 Cr) and 25 tax cases (~₹0.69 Cr), and have filed 2 criminal cases (₹5.53 Cr). Updated RHP figures not found."
+},
+{
+"ipo": "ecofuel",
+"key": "industry",
+"text": "Gas-conversion kits ride on CNG/LPG price gaps against petrol/diesel and on government clean-fuel push, plus LNG for heavy trucks. Demand is policy-driven (emission norms, type approvals) and faces long-term pressure from factory-fitted CNG vehicles and EVs. The market is fragmented with cheap unorganised fitters."
+},
+{
+"ipo": "ecofuel",
+"key": "bull",
+"text": "Analyst estimate: FY29 revenue ≈₹150 Cr and PAT ≈₹20 Cr — LOVATO exclusivity renewed on similar terms, LNG truck retrofits and cylinders scale up, margins near FY25 levels."
+},
+{
+"ipo": "ecofuel",
+"key": "base",
+"text": "Analyst estimate: FY29 revenue ≈₹120 Cr and PAT ≈₹12–14 Cr — modest growth, margins drift back toward mid-teens EBITDA, working capital keeps cash flow weak."
+},
+{
+"ipo": "ecofuel",
+"key": "bear",
+"text": "Analyst estimate: FY29 revenue ≈₹60–70 Cr and PAT ≈₹2–4 Cr — Landi Renzo exclusivity lapses or turns non-exclusive, OEM-fitted CNG and EVs shrink retrofits, profit falls back toward FY23 levels."
+},
+{
+"ipo": "ecofuel",
+"key": "reservation",
+"text": "60,02,400 fresh shares; market maker Nikunj Stock Brokers 3,01,200; net offer 57,01,200. Chittorgarh/Chanakya split: QIB 58,800 (1.03%), NII 19,94,400 (34.98%), individuals 36,48,000 (63.99%); anchor portion not mentioned. Multibagg instead shows the standard 50/15/35 split. Individual minimum 2 lots = 2,400 shares = ₹2,59,200 (Chittorgarh, Chanakya); multibagg shows ₹1,29,600 for 1 lot and torusdigital lists a 2,400-share lot."
 }
 ],
 "lists": [
-{
-"ipo": "ajpack",
-"kind": "reason",
-"n": 1,
-"text": "Real, long-running business: blue-chip customers, positive operating cash flow every year, ROE ≈18%; pre-issue P/E 17.7x is below the RHP peer average of 34x."
-},
-{
-"ipo": "ajpack",
-"kind": "reason",
-"n": 2,
-"text": "Earnings quality is uncertain: 23.9x post-issue P/E vs 6.6x for Rajeshwari Cans, pre-IPO profit spike, large two-way trade with promoter firm A J Cans, 141 inventory days."
-},
-{
-"ipo": "ajpack",
-"kind": "reason",
-"n": 3,
-"text": "Listing upside is modest (GMP ₹18–24, 10–13%) and the lead manager's last SME IPO fell ≈58% in 90 days — wait for anchor names and QIB/NII subscription before deciding."
-},
-{
-"ipo": "ajpack",
-"kind": "risk",
-"n": 1,
-"text": "Customer and regional concentration: top 10 = 77% of revenue with no contracts; Telangana ≈59% of sales."
-},
-{
-"ipo": "ajpack",
-"kind": "risk",
-"n": 2,
-"text": "Tinplate price swings and steel QCOs: raw material ≈73% of income on a 3.5–4.4% net margin."
-},
-{
-"ipo": "ajpack",
-"kind": "risk",
-"n": 3,
-"text": "Working-capital load and leverage (₹75 Cr debt, ₹86 Cr inventory) plus related-party flows and promoter criminal cases."
-},
-{
-"ipo": "ajpack",
-"kind": "flag",
-"n": 1,
-"text": "Lead manager's only recent SME IPO (Alpine Texworld) listed flat and is down 58%"
-},
-{
-"ipo": "ajpack",
-"kind": "flag",
-"n": 2,
-"text": "PAT +55% in FY26 and Q1 FY27 annualised +76% just before the IPO"
-},
-{
-"ipo": "ajpack",
-"kind": "flag",
-"n": 3,
-"text": "≈₹27 Cr each way of trade with same-business promoter firm A J Cans"
-},
-{
-"ipo": "ajpack",
-"kind": "flag",
-"n": 4,
-"text": "Working-capital plan assumes receivable days triple"
-},
-{
-"ipo": "ajpack",
-"kind": "flag",
-"n": 5,
-"text": "Inventory 141 days, ≈1.9x net worth"
-},
-{
-"ipo": "ajpack",
-"kind": "flag",
-"n": 6,
-"text": "Pre-IPO investors bought at ₹115; IPO price ₹180 (+57%)"
-},
-{
-"ipo": "ajpack",
-"kind": "flag",
-"n": 7,
-"text": "2 criminal cases against promoter; Section 441 compounding; late GST"
-},
-{
-"ipo": "ajpack",
-"kind": "flag",
-"n": 8,
-"text": "Top 10 customers 77% and top 10 suppliers 80%"
-},
 {
 "ipo": "aditya",
 "kind": "reason",
@@ -4645,29 +4686,231 @@
 "kind": "flag",
 "n": 7,
 "text": "₹3.71 Cr for unidentified acquisitions/GCP plus ≈₹4.83 Cr not explained in the sources"
+},
+{
+"ipo": "neptune",
+"kind": "reason",
+"n": 1,
+"text": "Valuation is very rich on full-year earnings: about 118.99x FY26 PAT of ₹1.01 Cr (Chittorgarh P/E 93.5x), and the 9.9x figure on some sites uses stale FY24 EPS."
+},
+{
+"ipo": "neptune",
+"kind": "reason",
+"n": 2,
+"text": "Profits fell for two straight years (PAT 8.11 → 6.13 → 1.01 Cr) on flat revenue, then one pre-IPO quarter (Q1 Jun-26) suddenly showed PAT 4.87 Cr."
+},
+{
+"ipo": "neptune",
+"kind": "reason",
+"n": 3,
+"text": "Borrowings nearly doubled in one quarter (20.52 → 37.32 Cr), and most fresh money goes to repaying debt rather than growth."
+},
+{
+"ipo": "neptune",
+"kind": "reason",
+"n": 4,
+"text": "Promoters sell ₹6.5 Cr via OFS at a cost of ₹0.09–2.57/share, the earlier DRHP was withdrawn, and the deal has no anchor book and a tiny QIB portion."
+},
+{
+"ipo": "neptune",
+"kind": "reason",
+"n": 5,
+"text": "GMP is ₹0 and the SME market is cool, so there is little listing-gain case."
+},
+{
+"ipo": "neptune",
+"kind": "risk",
+"n": 1,
+"text": "Thin-margin, seasonal B2B travel trading with rising supplier concentration (top 10 suppliers 50% of purchases)."
+},
+{
+"ipo": "neptune",
+"kind": "risk",
+"n": 2,
+"text": "Negative operating cash flow (H1 FY26) and growing overdraft-funded working capital."
+},
+{
+"ipo": "neptune",
+"kind": "risk",
+"n": 3,
+"text": "₹4.22 Cr of tax disputes, including a ₹3.45 Cr GST demand in the Sikkim High Court."
+},
+{
+"ipo": "neptune",
+"kind": "risk",
+"n": 4,
+"text": "Travel demand is cyclical and sensitive to weather, border or health disruptions in Bhutan and the North-East."
+},
+{
+"ipo": "neptune",
+"kind": "risk",
+"n": 5,
+"text": "Source figures disagree (FY24 PAT 8.11 vs 9.33 Cr; subsidiary 100% vs 71.96% owned; promoter pre-issue 100% vs 94.11%)."
+},
+{
+"ipo": "neptune",
+"kind": "flag",
+"n": 1,
+"text": "Sudden profit jump before IPO: Q1 Jun-26 PAT 4.87 Cr vs full-year FY26 PAT 1.01 Cr (H2 FY26 implied loss)"
+},
+{
+"ipo": "neptune",
+"kind": "flag",
+"n": 2,
+"text": "Earlier offer document withdrawn (24 Jul 2025 per indiaipo) and refiled with a changed structure (OFS added) and a new lead manager"
+},
+{
+"ipo": "neptune",
+"kind": "flag",
+"n": 3,
+"text": "OFS by promoter-group sellers at an average cost of ₹0.09–₹2.57 vs ₹72 issue price"
+},
+{
+"ipo": "neptune",
+"kind": "flag",
+"n": 4,
+"text": "Lead manager Smart Horizon Capital Advisors (formerly Shreni Capital Advisors per indiaipo) and market maker Shreni Shares appear to be linked (same group name); not confirmed"
+},
+{
+"ipo": "neptune",
+"kind": "flag",
+"n": 5,
+"text": "No anchor investors and a QIB portion of only 44,800 shares, so retail carries the issue"
+},
+{
+"ipo": "neptune",
+"kind": "flag",
+"n": 6,
+"text": "Small float: about 28% of a ~₹120 Cr company, a ₹33 Cr issue that is easy to move"
+},
+{
+"ipo": "neptune",
+"kind": "flag",
+"n": 7,
+"text": "Borrowings jumped 20.52 → 37.32 Cr in Q1 FY27, and IPO money is mainly for debt repayment, including ₹13.30 Cr routed through the subsidiary"
+},
+{
+"ipo": "neptune",
+"kind": "flag",
+"n": 8,
+"text": "Related-party risk: several promoter-group firms share the Neptune name, and the related-party transaction amounts were not found"
+},
+{
+"ipo": "neptune",
+"kind": "flag",
+"n": 9,
+"text": "ipoplatform shows a misleading 9.92x P/E based on old FY24 EPS"
+},
+{
+"ipo": "ecofuel",
+"kind": "reason",
+"n": 1,
+"text": "The key LOVATO/Landi Renzo exclusive agreement is stated to expire on 31 Dec 2026, right after listing, and renewal is not confirmed."
+},
+{
+"ipo": "ecofuel",
+"kind": "reason",
+"n": 2,
+"text": "Operating cash flow was negative in FY23, FY24 and FY25 despite rising profits; FY25 CFO was −4.51 Cr against 12.22 Cr PAT."
+},
+{
+"ipo": "ecofuel",
+"kind": "reason",
+"n": 3,
+"text": "FY26 and H1 Sep-26 profits were not found in any source, so the ~19x P/E rests on FY25 earnings only."
+},
+{
+"ipo": "ecofuel",
+"kind": "reason",
+"n": 4,
+"text": "Issue is ~64% reserved for individuals with almost no QIB portion, GMP is ₹0 and the SME market is cool."
+},
+{
+"ipo": "ecofuel",
+"kind": "reason",
+"n": 5,
+"text": "Lead manager Arihant has a reasonable but small SME record (5 issues), which does not offset the business risks."
+},
+{
+"ipo": "ecofuel",
+"kind": "risk",
+"n": 1,
+"text": "Dependence on one Italian supplier (Landi Renzo) and its exclusivity contract."
+},
+{
+"ipo": "ecofuel",
+"kind": "risk",
+"n": 2,
+"text": "Heavy working-capital needs and negative cash flow; ₹17–19 Cr of IPO money goes to working capital."
+},
+{
+"ipo": "ecofuel",
+"kind": "risk",
+"n": 3,
+"text": "Top 10 customers were ~60% of FY25 revenue; tender payments are lumpy."
+},
+{
+"ipo": "ecofuel",
+"kind": "risk",
+"n": 4,
+"text": "Long-term demand threat from factory-fitted CNG vehicles and EVs; regulatory approvals must be renewed."
+},
+{
+"ipo": "ecofuel",
+"kind": "risk",
+"n": 5,
+"text": "Very volatile revenue history (FY22 total income 166 Cr, FY23 48 Cr)."
+},
+{
+"ipo": "ecofuel",
+"kind": "flag",
+"n": 1,
+"text": "Sudden profit jump before IPO: PAT 1.76 → 7.36 → 12.22 Cr (FY23–FY25), EBITDA margin ~8–10% → ~22%, while operating cash flow stayed negative"
+},
+{
+"ipo": "ecofuel",
+"kind": "flag",
+"n": 2,
+"text": "Revenue acceleration just before IPO: H1 Sep-26 revenue 74.41 Cr is already 78% of full FY26 (95.06 Cr); matching profit figures not found"
+},
+{
+"ipo": "ecofuel",
+"kind": "flag",
+"n": 3,
+"text": "4:17 bonus issue in Sep 2024 before the IPO; promoters' average cost ≈₹1.9/share (one promoter nil) vs ₹108 issue price"
+},
+{
+"ipo": "ecofuel",
+"kind": "flag",
+"n": 4,
+"text": "Related-party sales/purchases with Odysse Electric Vehicles (FY25 sales 4.32 Cr, purchases 3.13 Cr) and recurring promoter unsecured loans"
+},
+{
+"ipo": "ecofuel",
+"kind": "flag",
+"n": 5,
+"text": "₹10.50 Cr of proceeds lent to a subsidiary, and GCP/issue-expense amount (~₹24 Cr implied remainder) not disclosed"
+},
+{
+"ipo": "ecofuel",
+"kind": "flag",
+"n": 6,
+"text": "Promoter criminal case (₹0.50 Cr), material civil case (~₹1.10 Cr) and 25 tax cases; company has 19 tax cases"
+},
+{
+"ipo": "ecofuel",
+"kind": "flag",
+"n": 7,
+"text": "Source data inconsistent: Chittorgarh/a2zipo still show Sep-24 financials; EBITDA margin varies 21.6%–25.6% across sources; working-capital object shown as 17.02 or 19.00 Cr"
+},
+{
+"ipo": "ecofuel",
+"kind": "flag",
+"n": 8,
+"text": "Nearly no QIB allocation (1.03%) — issue relies on individual/HNI money"
 }
 ],
 "objects": [
-{
-"ipo": "ajpack",
-"use": "Working capital",
-"cr": 29.3
-},
-{
-"ipo": "ajpack",
-"use": "Repay borrowings",
-"cr": 7.0
-},
-{
-"ipo": "ajpack",
-"use": "General corporate purposes & issue costs (implied)",
-"cr": 13.2
-},
-{
-"ipo": "ajpack",
-"use": "OFS to Ranjani Agarwal",
-"cr": 4.5
-},
 {
 "ipo": "aditya",
 "use": "Working capital",
@@ -4912,15 +5155,49 @@
 "ipo": "apar",
 "use": "Issue expenses / not explained in sources (implied remainder)",
 "cr": 4.83
+},
+{
+"ipo": "neptune",
+"use": "Repayment/prepayment of company borrowings",
+"cr": 6.56
+},
+{
+"ipo": "neptune",
+"use": "Investment in subsidiary Neptune Tours & Travels to repay its borrowings",
+"cr": 13.3
+},
+{
+"ipo": "neptune",
+"use": "General corporate purposes & issue expenses (amount not stated; implied remainder of fresh issue)",
+"cr": 6.82
+},
+{
+"ipo": "neptune",
+"use": "OFS by promoter group (8 selling shareholders, 9,02,400 shares)",
+"cr": 6.5
+},
+{
+"ipo": "ecofuel",
+"use": "Capex: purchase of vehicles, modification, development and approval costs (12.98 Cr per Chanakya/ipoplatform)",
+"cr": 12.99
+},
+{
+"ipo": "ecofuel",
+"use": "Working capital of the company (19.00 Cr per ipoplatform/Chanakya/hdfcsky DRHP)",
+"cr": 17.02
+},
+{
+"ipo": "ecofuel",
+"use": "Loan to subsidiary Ecofuel Cylinders Pvt Ltd for working capital",
+"cr": 10.5
+},
+{
+"ipo": "ecofuel",
+"use": "General corporate purposes & issue expenses (amount not disclosed; implied remainder)",
+"cr": 24.32
 }
 ],
 "leadTrack": [
-{
-"ipo": "ajpack",
-"issue": "Alpine Texworld (Jul 2026)",
-"listingGainPct": 0.0,
-"currentReturnPct": -58.12
-},
 {
 "ipo": "alps",
 "issue": "HGS (India) (Nov 2026)",
@@ -5184,69 +5461,63 @@
 "issue": "Prime Cable Industries (Sep 2025)",
 "listingGainPct": null,
 "currentReturnPct": 63.73
+},
+{
+"ipo": "neptune",
+"issue": "Carver Roboweld (Nov 2026)",
+"listingGainPct": 12.5,
+"currentReturnPct": 37.75
+},
+{
+"ipo": "neptune",
+"issue": "Wiscon Industries (Nov 2026)",
+"listingGainPct": 0.0,
+"currentReturnPct": 10.32
+},
+{
+"ipo": "neptune",
+"issue": "Unitec Fibres (Sep 2026)",
+"listingGainPct": 2.27,
+"currentReturnPct": 9.09
+},
+{
+"ipo": "neptune",
+"issue": "Infrax Renewable (Sep 2026)",
+"listingGainPct": 0.0,
+"currentReturnPct": 53.85
+},
+{
+"ipo": "ecofuel",
+"issue": "Smarten Power Systems (Jul 2025)",
+"listingGainPct": 44.0,
+"currentReturnPct": -8.05
+},
+{
+"ipo": "ecofuel",
+"issue": "Balaji Phosphates (Mar 2025)",
+"listingGainPct": 7.14,
+"currentReturnPct": 87.14
+},
+{
+"ipo": "ecofuel",
+"issue": "Organic Recycling Systems (Oct 2023)",
+"listingGainPct": 7.5,
+"currentReturnPct": 9.65
+},
+{
+"ipo": "ecofuel",
+"issue": "Spectrum Electrical Industries (Oct 2018)",
+"listingGainPct": null,
+"currentReturnPct": 5258.31
+},
+{
+"ipo": "ecofuel",
+"issue": "Nitiraj Engineers (Mar 2017)",
+"listingGainPct": null,
+"currentReturnPct": 80.64
 }
 ],
 "links": [
-{
-"ipo": "ajpack",
-"label": "RHP (18 Nov 2026)",
-"url": "https://tl-media.trendlyne.com/IPO/rhp-files/260720e25bb7427b81dd1ae71f9dcc77/A-J-Packaging.pdf"
-},
-{
-"ipo": "ajpack",
-"label": "DRHP on NSE",
-"url": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_30032026183242_DRHP_AJPackagingLtd_300326.pdf"
-},
-{
-"ipo": "ajpack",
-"label": "Chittorgarh IPO page",
-"url": "https://www.chittorgarh.com/ipo/a-j-packaging-ipo/2978/"
-},
-{
-"ipo": "ajpack",
-"label": "Chittorgarh peers",
-"url": "https://www.chittorgarh.com/ipo-recommendation/a-j-packaging-ipo/2978/"
-},
-{
-"ipo": "ajpack",
-"label": "Kotak Neo",
-"url": "https://www.kotakneo.com/ipo/a-j-packaging-ipo/"
-},
-{
-"ipo": "ajpack",
-"label": "Trendlyne",
-"url": "https://trendlyne.com/ipo/detail/2723/a-j-packaging-ltd/"
-},
-{
-"ipo": "ajpack",
-"label": "Chanakya Nipothi review",
-"url": "https://chanakyanipothi.com/sme-ipo-watch/aj-packaging-ipo-review/"
-},
-{
-"ipo": "ajpack",
-"label": "ipomarket IPO page",
-"url": "https://www.ipomarket.in/ipo/a-j-packaging-sme-ipo"
-},
-{
-"ipo": "ajpack",
-"label": "Investorgain GMP",
-"url": "https://www.investorgain.com/gmp/a-j-packaging-ipo/2247/"
-},
-{
-"ipo": "ajpack",
-"label": "ipoplatform lead-manager tracker",
-"url": "https://www.ipoplatform.com/sme-brlm-performance"
-},
-{
-"ipo": "ajpack",
-"label": "HDFC Sky day 3 subscription",
-"url": "https://hdfcsky.com/news/a-j-packaging-ipo-subscription-status-day-3"
-},
-{
-"ipo": "ajpack",
-"label": "IPOGyani listing data (listed at ₹200)",
-"url": "https://ipogyani.com/listed-ipo/2026/a-j-packaging"
-},
 {
 "ipo": "aditya",
 "label": "Chittorgarh IPO page",
@@ -6236,6 +6507,241 @@
 "ipo": "motheragri",
 "label": "Value Research: Mother Agri price",
 "url": "https://www.valueresearchonline.com/stocks/374875/mother-agri-food-ltd/"
+},
+{
+"ipo": "neptune",
+"label": "ipoguru IPO page (DRHP)",
+"url": "https://www.ipoguru.in/ipo/neptune-holidays-sme-ipo"
+},
+{
+"ipo": "neptune",
+"label": "ipoplatform IPO page",
+"url": "https://www.ipoplatform.com/ipo/neptune-holidays-ipo/4005"
+},
+{
+"ipo": "neptune",
+"label": "ipoplatform review page",
+"url": "https://www.ipoplatform.com/ipo/review/neptune-holidays-ipo/4005"
+},
+{
+"ipo": "neptune",
+"label": "ipoplatform financial report",
+"url": "https://www.ipoplatform.com/ipo/financial-report/neptune-holidays-ipo/4005"
+},
+{
+"ipo": "neptune",
+"label": "Kotak Neo IPO page (old DRHP)",
+"url": "https://www.kotakneo.com/ipo/neptune-holidays-ltd-ipo"
+},
+{
+"ipo": "neptune",
+"label": "Business Standard IPO page",
+"url": "https://www.business-standard.com/markets/ipo/neptune-holidays-ltd-ipo-94566"
+},
+{
+"ipo": "neptune",
+"label": "Chittorgarh IPO page (old DRHP version)",
+"url": "https://www.chittorgarh.com/ipo/smr-jewels-ipo/2044/"
+},
+{
+"ipo": "neptune",
+"label": "Chittorgarh compare page (RHP data)",
+"url": "https://www.chittorgarh.com/compare/neptune-holidays-ipo-vs-shreenath-paper-ipo/83/"
+},
+{
+"ipo": "neptune",
+"label": "Chittorgarh allotment page",
+"url": "https://www.chittorgarh.com/ipo_allotment_status/neptune-holidays-ipo/2044/"
+},
+{
+"ipo": "neptune",
+"label": "indiaipo IPO page",
+"url": "https://www.indiaipo.in/ipo-blogs/neptune-holidays-ipo"
+},
+{
+"ipo": "neptune",
+"label": "Choice India IPO page",
+"url": "https://choiceindia.com/ipo/neptune-holidays-ipo"
+},
+{
+"ipo": "neptune",
+"label": "Lead manager record (ipoplatform)",
+"url": "https://www.ipoplatform.com/merchant-banker/smart-horizon-capital-advisors-private-limited/102"
+},
+{
+"ipo": "neptune",
+"label": "Lead manager record (ipomarket)",
+"url": "https://www.ipomarket.in/merchant-bankers/smart-horizon-capital-advisors"
+},
+{
+"ipo": "neptune",
+"label": "Lead manager record (Chittorgarh, empty)",
+"url": "https://www.chittorgarh.com/report/ipo-lead-manager-vs-listing-gain/99/sme/172/"
+},
+{
+"ipo": "neptune",
+"label": "Carver Roboweld listing",
+"url": "https://www.gmpipowatch.in/news/carver-roboweld-ipo-listing-price-gain"
+},
+{
+"ipo": "neptune",
+"label": "Wiscon Industries listing",
+"url": "https://www.5paisa.com/blog/wiscon-industries-ipo-listing"
+},
+{
+"ipo": "neptune",
+"label": "Unitec Fibres listing",
+"url": "https://www.5paisa.com/blog/unitec-fibres-ipo-listing"
+},
+{
+"ipo": "neptune",
+"label": "Infrax Renewable listing",
+"url": "https://www.5paisa.com/blog/infrax-renewable-ipo-listing"
+},
+{
+"ipo": "ecofuel",
+"label": "Chittorgarh IPO page",
+"url": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/"
+},
+{
+"ipo": "ecofuel",
+"label": "Chittorgarh FAQ page",
+"url": "https://www.chittorgarh.com/ipo_faqs/ecofuel-systems-india-ipo/2060/"
+},
+{
+"ipo": "ecofuel",
+"label": "Chittorgarh compare page",
+"url": "https://www.chittorgarh.com/compare/ecofuel-systems-india-ipo-vs-everestims-technologies-ipo/83/"
+},
+{
+"ipo": "ecofuel",
+"label": "Chanakya review",
+"url": "https://chanakyanipothi.com/sme-ipo-watch/ecofuel-systems-india-ipo-review/"
+},
+{
+"ipo": "ecofuel",
+"label": "ipoguru IPO page",
+"url": "https://www.ipoguru.in/ipo/ecofuel-systems-india-sme-ipo"
+},
+{
+"ipo": "ecofuel",
+"label": "ipoplatform IPO page",
+"url": "https://www.ipoplatform.com/ipo/ecofuel-systems-india-limited/4009"
+},
+{
+"ipo": "ecofuel",
+"label": "ipoplatform financial report",
+"url": "https://www.ipoplatform.com/ipo/financial-report/ecofuel-systems-india-ipo/4009"
+},
+{
+"ipo": "ecofuel",
+"label": "ipoplatform review page",
+"url": "https://www.ipoplatform.com/ipo/review/ecofuel-systems-india-ipo/4009"
+},
+{
+"ipo": "ecofuel",
+"label": "ipocentral DRHP news",
+"url": "https://ipocentral.in/eco-fuel-systems-submits-issue-papers/?rand=12352"
+},
+{
+"ipo": "ecofuel",
+"label": "multibagg issue note",
+"url": "https://www.multibagg.ai/market-pulse/articles/ipo/eco-fuel-systems-india-ipo"
+},
+{
+"ipo": "ecofuel",
+"label": "a2zipo IPO page",
+"url": "https://www.a2zipo.com/ipo/ecofuel-systems-india-ipo/377"
+},
+{
+"ipo": "ecofuel",
+"label": "unp.me discussion thread",
+"url": "https://unp.me/threads/ecofuel-systems-india-ipo-dates-21-23-dec.384267/"
+},
+{
+"ipo": "ecofuel",
+"label": "torusdigital IPO page",
+"url": "https://www.torusdigital.com/ipo/eco-fuel-systems-india-ltd-ipo"
+},
+{
+"ipo": "ecofuel",
+"label": "Kotak Neo IPO page",
+"url": "https://www.kotakneo.com/ipo/eco-fuel-systems-india-ltd-ipo/"
+},
+{
+"ipo": "ecofuel",
+"label": "Kotak Securities IPO page",
+"url": "https://www.kotaksecurities.com/ipo/eco-fuel-systems-india-ltd-ipo"
+},
+{
+"ipo": "ecofuel",
+"label": "Business Standard IPO page",
+"url": "https://www.business-standard.com/markets/ipo/eco-fuel-systems-india-ltd-ipo-81099"
+},
+{
+"ipo": "ecofuel",
+"label": "HDFC Sky DRHP news",
+"url": "https://hdfcsky.com/news/eco-fuel-systems-india-files-drhp-for-nse-emerge-ipo"
+},
+{
+"ipo": "ecofuel",
+"label": "DRHP (Arihant Capital)",
+"url": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf"
+},
+{
+"ipo": "ecofuel",
+"label": "Lead manager record (ipoplatform)",
+"url": "https://www.ipoplatform.com/merchant-banker/arihant-capital-markets-limited/26"
+},
+{
+"ipo": "ecofuel",
+"label": "Lead manager record (ipopremium)",
+"url": "https://www.ipopremium.in/view/lead-manager/14/arihant-capital-markets-ltd"
+},
+{
+"ipo": "ecofuel",
+"label": "Lead manager record (Chittorgarh, empty table)",
+"url": "https://www.chittorgarh.com/report/ipo-lead-manager-vs-listing-gain/99/sme/86/?year=2025"
+},
+{
+"ipo": "aditya",
+"label": "HDFC Sky: Aditya Creative Ornaments NSE debut",
+"url": "https://hdfcsky.com/news/aditya-creative-ornaments-shares-fall-0-09-percent-on-nse-debut"
+},
+{
+"ipo": "aditya",
+"label": "investorgain SME GMP performance tracker 2026",
+"url": "https://www.investorgain.com/report/ipo-gmp-performance-tracker/377/sme/?year=2026"
+},
+{
+"ipo": "alps",
+"label": "investorgain live subscription report",
+"url": "https://www.investorgain.com/report/ipo-subscription-live/333/all/"
+},
+{
+"ipo": "dasra",
+"label": "investorgain live subscription report",
+"url": "https://www.investorgain.com/report/ipo-subscription-live/333/all/"
+},
+{
+"ipo": "paptech",
+"label": "investorgain live subscription report",
+"url": "https://www.investorgain.com/report/ipo-subscription-live/333/all/"
+},
+{
+"ipo": "metatech",
+"label": "investorgain live subscription report",
+"url": "https://www.investorgain.com/report/ipo-subscription-live/333/all/"
+},
+{
+"ipo": "neptune",
+"label": "investorgain live IPO GMP",
+"url": "https://investorgain.com/report/live-ipo-gmp/331/?page=1&sort=IPOasc"
+},
+{
+"ipo": "ecofuel",
+"label": "investorgain live IPO GMP",
+"url": "https://investorgain.com/report/live-ipo-gmp/331/?page=1&sort=IPOasc"
 }
 ],
 "tracking": [
@@ -6244,12 +6750,6 @@
 "date": "2026-12-10",
 "open": 96.0,
 "close": 100.8
-},
-{
-"ipo": "ajpack",
-"date": "2026-12-08",
-"open": 200.0,
-"close": 210.0
 },
 {
 "ipo": "balajeetapes",
@@ -9588,6 +10088,27 @@
 "listingClosePct": 1.21,
 "returnNowPct": 1.21,
 "sourceUrl": "https://www.chittorgarh.com/ipo/airpro-technology-ipo/3161/"
+},
+{
+"name": "A J Packaging",
+"exchange": "NSE SME",
+"listingDate": "2026-12-08",
+"issuePrice": 180,
+"issueSizeCr": 54.0,
+"ofsPct": 8.33,
+"leadManager": "D & A Financial Services Pvt Ltd",
+"sector": "Metal tin containers & printed sheets",
+"finalGmpPct": 7.22,
+"gmpPeakPct": 14.44,
+"subTotal": 28.71,
+"subQib": 21.15,
+"subNii": 40.59,
+"subRetail": 27.86,
+"postIssuePe": 23.9,
+"listingOpenPct": 11.11,
+"listingClosePct": 16.67,
+"returnNowPct": 16.67,
+"sourceUrl": "https://www.chittorgarh.com/ipo/a-j-packaging-ipo/2978/"
 }
 ],
 "themes": [
@@ -9685,28 +10206,28 @@
 "market": [
 {
 "key": "today",
-"value": "2026-12-15",
+"value": "2026-12-16",
 "src": "Run date"
 },
 {
 "key": "indiaMood",
-"value": -0.15,
-"src": "World Market Brain snapshot 2026-12-15 12:00 UTC (investor sentiment, India, -1..1)"
+"value": -0.6,
+"src": "World Market Brain snapshot 2026-12-16 12:00 UTC (investor sentiment, India, -1..1)"
 },
 {
 "key": "indiaVix",
 "value": 14.7,
-"src": "World Market Brain snapshot 2026-12-15 12:00 UTC: India VIX 14.70 (HDFC Sky, marked stale)"
+"src": "World Market Brain snapshot 2026-12-16 12:00 UTC: India VIX 14.70 (HDFC Sky, as of 15 Dec, marked stale)"
 },
 {
 "key": "niftyChgPct",
-"value": -0.12,
-"src": "World Market Brain snapshot 2026-12-15 12:00 UTC: Nifty 50 close 15 Dec 25,900.6 (Business Standard)"
+"value": -0.9,
+"src": "World Market Brain snapshot 2026-12-16 12:00 UTC: Nifty 50 close 16 Dec 25,666.7 (Business Standard)"
 },
 {
 "key": "fiiCr",
-"value": 1741.99,
-"src": "World Market Brain snapshot 2026-12-15 12:00 UTC: India FII net flow"
+"value": 1068.2,
+"src": "World Market Brain snapshot 2026-12-16 12:00 UTC: India FII net flow"
 }
 ],
 "calls": [
@@ -9742,7 +10263,9 @@
 "suggestion": "NEUTRAL",
 "expectedListingPct": 11.8,
 "gmpPct": 13.3,
-"pAboveIssue": 84
+"pAboveIssue": 84,
+"name": "A J Packaging",
+"actualListingPct": 11.11
 },
 {
 "ipo": "watrana",
@@ -10217,11 +10740,165 @@
 "expectedListingPct": -1.8,
 "gmpPct": 0,
 "pAboveIssue": 45
+},
+{
+"ipo": "aditya",
+"name": "Aditya Creative Ornaments",
+"madeOn": "2026-12-16",
+"stage": "After subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -4.7,
+"gmpPct": 0.5,
+"pAboveIssue": 26
+},
+{
+"ipo": "alps",
+"name": "Alps Digital Devices",
+"madeOn": "2026-12-16",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -4.3,
+"gmpPct": 0,
+"pAboveIssue": 29
+},
+{
+"ipo": "cloudint",
+"name": "Cloud Interiors",
+"madeOn": "2026-12-16",
+"stage": "After subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -6.6,
+"gmpPct": 0,
+"pAboveIssue": 21
+},
+{
+"ipo": "dasra",
+"name": "Dasra Healthcare",
+"madeOn": "2026-12-16",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "NEUTRAL",
+"expectedListingPct": 8.6,
+"gmpPct": 12.9,
+"pAboveIssue": 81
+},
+{
+"ipo": "govindah",
+"name": "Govindah Nutrition",
+"madeOn": "2026-12-16",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -4.3,
+"gmpPct": 0.6,
+"pAboveIssue": 29
+},
+{
+"ipo": "metatech",
+"name": "Meta Tech Ventures",
+"madeOn": "2026-12-16",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "NEUTRAL",
+"expectedListingPct": 6.9,
+"gmpPct": 10.4,
+"pAboveIssue": 79
+},
+{
+"ipo": "motheragri",
+"name": "Mother Agri Food",
+"madeOn": "2026-12-16",
+"stage": "After subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -5.4,
+"gmpPct": 0,
+"pAboveIssue": 25
+},
+{
+"ipo": "shreyas",
+"name": "Shreyas Fabtech",
+"madeOn": "2026-12-16",
+"stage": "After subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": 0.5,
+"gmpPct": 2.9,
+"pAboveIssue": 63
+},
+{
+"ipo": "sobo",
+"name": "Sobo Films Holding",
+"madeOn": "2026-12-16",
+"stage": "After subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -3.9,
+"gmpPct": 1.2,
+"pAboveIssue": 30
+},
+{
+"ipo": "paptech",
+"name": "Paptech Corp",
+"madeOn": "2026-12-16",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -3.6,
+"gmpPct": 0,
+"pAboveIssue": 34
+},
+{
+"ipo": "harit",
+"name": "Harit Industries",
+"madeOn": "2026-12-16",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -3.7,
+"gmpPct": 0,
+"pAboveIssue": 33
+},
+{
+"ipo": "apar",
+"name": "Apar Advertisers",
+"madeOn": "2026-12-16",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -2.9,
+"gmpPct": 0,
+"pAboveIssue": 36
+},
+{
+"ipo": "neptune",
+"name": "Neptune Holidays",
+"madeOn": "2026-12-16",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -9.6,
+"gmpPct": 0,
+"pAboveIssue": 19
+},
+{
+"ipo": "ecofuel",
+"name": "Ecofuel Systems (India) Ltd",
+"madeOn": "2026-12-16",
+"stage": "Before final subscription",
+"model": "sme-brain v2",
+"suggestion": "AVOID",
+"expectedListingPct": -5.7,
+"gmpPct": 0,
+"pAboveIssue": 24
 }
 ],
 "meta": {
-"updatedAt": "2026-12-15T13:18:50Z",
+"updatedAt": "2026-12-16T13:23:32Z",
 "by": "Claude daily SME research",
-"notes": "Govindah closed at 2.18x but investorgain GMP fell from ₹34 to ₹1 (ipogyani ₹15.5). Mother Agri listed 15 Dec at ₹45 (+7.1%), hit ₹47.25. Day 1: Alps 1.43x (₹16.1 Cr anchors), Paptech 0.67x, Meta Tech 0.98x with first GMP ₹8, Dasra 0.33x GMP ₹25. No new IPOs. Market inputs from 15 Dec snapshot."
+"notes": "Aditya listed 16 Dec at ₹105.90 (−0.09%); Sobo Films listed 16 Dec (price not found). New: Neptune Holidays (BSE, 21–23 Dec) and Ecofuel Systems (NSE, 21–23 Dec), both AVOID. Day 2: Meta Tech 4.68x, Alps 1.5x, Paptech 0.9x, Dasra 0.43x (GMP ₹25)."
 }
 }
